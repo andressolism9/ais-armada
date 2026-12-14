@@ -88,6 +88,8 @@ main{display:grid;grid-template-columns:minmax(0,1fr) 360px;min-height:0}
 #app.noDepth .d200,#app.noDepth .d1000,#app.noDepth .d3000{fill:var(--sea);stroke:none}
 #app.noRiv .riv{display:none}
 #app.noGrid .grat,#app.noGrid #glab{display:none}
+.pland{fill:var(--land);fill-opacity:1;stroke:none}.psea{fill:var(--sea);fill-opacity:1;stroke:none}.pcst{stroke:var(--coast);stroke-width:1.2;fill:none}.pqy{stroke:var(--chblk);stroke-width:1.4;fill:none}
+#app.noPto .leaflet-pto-pane{display:none}
 #app.no-bn .c-bn,#app.no-ban .c-ban,#app.no-ap .c-ap,#app.no-pv .c-pv,#app.no-ant .c-ant,#app.no-pu .c-pu{display:none!important}
 /* escala S-52 */
 #nm{position:absolute;left:52px;bottom:40px;z-index:450;font-size:11px;color:var(--chblk);display:flex;align-items:flex-end;gap:4px;pointer-events:none}
@@ -277,6 +279,7 @@ details summary{cursor:pointer;min-height:40px;display:flex;align-items:center;f
       <h3>Capas</h3>
       <label class="opt"><input type="checkbox" data-c="noDepth">Profundidades (isóbatas 200, 1000 y 3000 m)</label>
       <label class="opt"><input type="checkbox" data-c="noRiv">Ríos y lagos</label>
+      <label class="opt"><input type="checkbox" data-c="noPto"><span>Detalle de puertos<small>Muelles, dársenas y escolleras de OpenStreetMap; aparece al acercarse</small></span></label>
       <label class="opt"><input type="checkbox" data-c="noGrid">Grilla de latitud y longitud</label>
       <label class="opt"><input type="checkbox" data-c="noLim">Límites marítimos (líneas de base, 12, 24 y 200 mn, plataforma)</label>
       <label class="opt"><input type="checkbox" data-c="noCtx">Otros buques de la zona (en gris, desde zoom regional)</label>
@@ -297,7 +300,7 @@ details summary{cursor:pointer;min-height:40px;display:flex;align-items:center;f
       <form id="extra"><input id="mmsiIn" inputmode="numeric" pattern="[0-9]{9}" placeholder="9 dígitos, ej. 701000001" aria-label="MMSI"><button type="submit" class="btn">Agregar</button></form>
       <ul id="mine"></ul>
       <h3>Fuente</h3>
-      <p id="attr">Datos: Open Waters AIS.</p>
+      <p id="attr">Datos: Open Waters AIS. Contornos de puertos: © colaboradores de OpenStreetMap (ODbL).</p>
       <p class="disc">Posiciones de estaciones costeras: mar adentro hay huecos y muchos buques navegan con el AIS apagado. Colores y símbolos aproximados a IHO S-52. No apto para navegación.</p>
     </div>
   </div>
@@ -439,9 +442,28 @@ function fmtEta(e){if(!e)return '';const m=/^(\d\d)-(\d\d) (\d\d):(\d\d)/.exec(e
 function okImo(i){return i&&![1000000,1111111,1234567,0].includes(+i)&&String(i).length===7}
 
 /* ---------- carta ---------- */
-const map=L.map('map',{zoomControl:false,attributionControl:false,minZoom:3,maxZoom:13,zoomSnap:.5,maxBounds:[[-82,-92],[-8,-28]],maxBoundsViscosity:.8}).setView([-43,-60],4);
-const C=window.CHART,gj=(g,c)=>L.geoJSON({type:'Feature',geometry:g},{className:c,interactive:false}).addTo(map);
+const map=L.map('map',{zoomControl:false,attributionControl:false,minZoom:3,maxZoom:17,zoomSnap:.5,maxBounds:[[-82,-92],[-8,-28]],maxBoundsViscosity:.8}).setView([-43,-60],4);
+map.createPane('carta').style.zIndex=390;map.createPane('pto').style.zIndex=395;
+const C=window.CHART,gj=(g,c)=>L.geoJSON({type:'Feature',geometry:g},{className:c,interactive:false,pane:'carta'}).addTo(map);
 gj(C.d200,'d200');gj(C.d1000,'d1000');gj(C.d3000,'d3000');gj(C.land,'land');gj(C.lakes,'lake');gj(C.rivers,'riv');
+/* detalle portuario: contornos de OpenStreetMap (puertos.json), visibles desde zoom 10 */
+const pto=L.layerGroup().addTo(map);
+function ptoZoom(){map.getPane('pto').style.display=map.getZoom()>=10?'':'none'}
+map.on('zoomend',ptoZoom);ptoZoom();
+fetch('puertos.json').then(r=>r.ok?r.json():null).then(d=>{
+  if(!d||!d.areas)return;
+  const o={pane:'pto',interactive:false},ll=p=>[p[1],p[0]];
+  for(const a of d.areas){
+    const [s,w,n,e]=a.b,t=1e-4;
+    const edge=(p,q)=>(Math.abs(p[0]-q[0])<1e-9&&(Math.abs(p[0]-w)<t||Math.abs(p[0]-e)<t))||(Math.abs(p[1]-q[1])<1e-9&&(Math.abs(p[1]-s)<t||Math.abs(p[1]-n)<t));
+    L.rectangle([[s,w],[n,e]],{...o,className:'psea'}).addTo(pto);
+    if(a.land.length)L.polygon(a.land.map(pl=>pl.map(r=>r.map(ll))),{...o,className:'pland'}).addTo(pto);
+    const cl=[];
+    for(const pl of a.land)for(const r of pl){let cur=[];for(let i=0;i<r.length;i++){if(i&&edge(r[i-1],r[i])){if(cur.length>1)cl.push(cur);cur=[]}cur.push(ll(r[i]))}if(cur.length>1)cl.push(cur)}
+    if(cl.length)L.polyline(cl,{...o,className:'pcst'}).addTo(pto);
+    if(a.q&&a.q.length)L.polyline(a.q.map(l=>l.map(ll)),{...o,className:'pqy'}).addTo(pto);
+  }
+}).catch(()=>{});
 const LIMN={limb:'Líneas de base rectas (Ley 23.968)',lim12:'Límite exterior del mar territorial (12 mn)',lim24:'Límite exterior de la zona contigua (24 mn)',limz:'Límite exterior de la zona económica exclusiva (200 mn)',limc:'Límite exterior de la plataforma continental'};
 for(const k of ['limb','limc','limz','lim24','lim12'])if(C[k])L.geoJSON({type:'Feature',geometry:C[k]},{className:k,interactive:true,weight:12}).bindTooltip(LIMN[k],{sticky:true}).addTo(map);
 const grat=L.layerGroup().addTo(map),places=L.layerGroup().addTo(map),trackG=L.layerGroup().addTo(map),markers=L.layerGroup().addTo(map),lblLayer=L.layerGroup().addTo(map);
@@ -461,7 +483,7 @@ PORTS.forEach(p=>{
 });
 function pxPerNm(la){la=Math.max(-80,Math.min(80,la));const a=map.latLngToContainerPoint([la-.5,0]),b=map.latLngToContainerPoint([la+.5,0]);return Math.abs(b.y-a.y)/60}
 function drawGrid(){
-  grat.clearLayers();const z=map.getZoom(),st=z>=9?0.25:z>=7?1:z>=5?2:5,b=map.getBounds(),sz=map.getSize();
+  grat.clearLayers();const z=map.getZoom(),st=z>=15?1/60:z>=13?2/60:z>=11?5/60:z>=9?0.25:z>=7?1:z>=5?2:5,b=map.getBounds(),sz=map.getSize();
   const fmt=(v,p,n)=>{const a=Math.abs(v),d=Math.floor(a+1e-9),m=Math.round((a-d)*60);return d+'°'+(m?String(m).padStart(2,'0')+"'":'')+' '+(v<0?n:p)};
   let h='';
   for(let la=Math.ceil(b.getSouth()/st)*st;la<=b.getNorth();la+=st){L.polyline([[la,b.getWest()-5],[la,b.getEast()+5]],{className:'grat',interactive:false}).addTo(grat);const y=map.latLngToContainerPoint([la,b.getWest()]).y;if(y>20&&y<sz.y-70)h+=`<span style="left:4px;top:${Math.round(y-8)}px">${fmt(la,'N','S')}</span>`}
@@ -516,7 +538,7 @@ function placeLabels(){
 map.on('zoomend moveend resize',placeLabels);
 
 /* ---------- paleta y capas ---------- */
-const CL=['noDepth','noRiv','noGrid','noLim','noCtx','no-bn','no-ban','no-ap','no-pv','no-ant','no-pu'];
+const CL=['noDepth','noRiv','noGrid','noPto','noLim','noCtx','no-bn','no-ban','no-ap','no-pv','no-ant','no-pu'];
 let cs=Object.assign({style:'auto',off:[]},ls.get('chart',{}));if(!['auto','dia','crep','noche'].includes(cs.style))cs.style='auto';
 const mq=matchMedia('(prefers-color-scheme: dark)');
 function resolvePal(){if(cs.style!=='auto')return cs.style;const t=document.documentElement.dataset.theme;return t==='dark'?'noche':t==='light'?'dia':(mq.matches?'noche':'dia')}
@@ -537,7 +559,7 @@ for(const b of document.querySelectorAll('.pal button'))b.addEventListener('clic
 for(const b of document.querySelectorAll('[data-c]'))b.addEventListener('change',()=>{cs.off=cs.off.filter(c=>c!==b.dataset.c);if(!b.checked)cs.off.push(b.dataset.c);applyChart();if(b.dataset.c==='noCtx'){renderCtx();fetchCtx(true)}});
 $('vecm').value=String(VEC_MIN);$('vecm').addEventListener('change',e=>{VEC_MIN=+e.target.value;ls.set('vec',VEC_MIN);render()});
 $('gop').innerHTML+=Object.entries(CATS).map(([k,[n]])=>`<optgroup label="${esc(n)}">`+PORTS.map((p,i)=>p[4]===k?`<option value="${i}">${esc(p[0])}</option>`:'').join('')+'</optgroup>').join('');
-$('gop').addEventListener('change',e=>{const p=PORTS[+e.target.value];if(!p)return;map.setView([p[1],p[2]],p[4]==='ant'?9:12);setCursor(L.latLng(p[1],p[2]));if(mobile())openSheet(false)});
+$('gop').addEventListener('change',e=>{const p=PORTS[+e.target.value];if(!p)return;map.setView([p[1],p[2]],{ant:12,ban:12}[p[4]]||14);setCursor(L.latLng(p[1],p[2]));if(mobile())openSheet(false)});
 function osmLink(){const c=map.getCenter(),z=Math.min(17,Math.max(6,Math.round(map.getZoom())+1));$('osm').href=`https://map.openseamap.org/?zoom=${z}&lat=${c.lat.toFixed(4)}&lon=${c.lng.toFixed(4)}&layers=BFTFFTTFFTF0FFFFFFFFFF`}
 map.on('moveend',osmLink);
 
