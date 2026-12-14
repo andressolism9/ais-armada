@@ -1,0 +1,84 @@
+# ARA Spiro (P-43)
+# https://es.wikipedia.org/wiki/ARA_Spiro_(P-43)
+{{Ficha de barco
+| nombre = ARA Spiro (P-43)
+| imagen = ARASpiroP43.jpg
+| titulo = La corbeta ARA Spiro en la [[Base Naval Puerto Belgrano]]
+| tamaño = 
+| banderas = {{Bandera|Argentina|naval|tamaño=48px}}
+| astillero = [[Astilleros y Fábricas Navales del Estado|AFNE]] [[Astillero Río Santiago|Río Santiago]] ([[Ensenada (Argentina)|Ensenada]], Argentina)
+| clase =  [[MEKO 140]]
+| tipo = [[Corbeta]]
+| operador = no
+| ordenado = 1 de agosto de 1979
+| iniciado = 8 de octubre de 1982
+| botado = 24 de junio de 1983
+| asignado = 26 de noviembre de 1987 (afirmación del pabellón argentino)<br />9 de mayo de 1988 (incorporación a la [[Flota de Mar]])
+| destino = En servicio, asignada en la División de Corbetas, con asiento en la [[Base Naval de Puerto Belgrano]]
+| desplazamiento = 1790&nbsp;[[tonelada|t]] a plena carga
+| eslora = 91,2&nbsp;[[Metro|m]]
+| manga = 11,1&nbsp;m
+| calado = 4,5&nbsp;m
+| armamento =• 1 [[cañón (artillería)|cañón]] Oto Melara de 76&nbsp;mm<br/>• 2 montajes dobles de cañones Breda Bofors de 40&nbsp;mm/70<br/>• 2 [[ametralladora]]s de 12,7&nbsp;mm<br/>• 4 lanzadores de [[misil]]es MM-38 [[Exocet]] (SSM)<br/>• 2 lanzadores triples de tubos lanzatorpedos ILAS 3/324&nbsp;mm (utiliza [[torpedo]]s Whitehead AS-244)
+| aeronaves = 1 helicóptero ligero 
+| propulsion =• 2 [[motor diésel|motores diésel]] Semt-Pielstick 16&nbsp;PC2-5&nbsp;V&nbsp;400<br/>• 2 [[Hélice (dispositivo)|hélices]]
+| potencia = 20&nbsp;400&nbsp;[[Caballo de fuerza|HP]]
+| velocidad = 27&nbsp;[[nudo (unidad)|nudos]]
+| autonomía = 4000&nbsp;[[milla náutica|mn]] a 18&nbsp;nudos
+| tripulación = 100
+}}
+
+La corbeta '''ARA Spiro (P-43)''' ('''COSO''') es una [[corbeta]] multipropósito [[MEKO 140]] de la [[Armada Argentina]] construida en el [[Astillero Río Santiago]] (del [[Astilleros y Fábricas Navales del Estado|AFNE]]), situado en [[Ensenada]], [[Argentina]], con licencia y materiales provistos por el astillero [[Blohm + Voss]] de [[Alemania Occidental]].
+
+== Historia ==
+
+La construcción de este buque fue autorizada por el decreto N.º&nbsp;2310/79 del 1 de agosto de 1979. La corbeta ARA Spiro fue botada el 24 de junio de 1983 siendo su madrina la señora Laura I.L. Poole de [[Rubén Oscar Franco|Franco]]. Se incorporó a la 2.ª División de Corbetas el 9 de mayo de 1988. Recibió su pabellón de guerra el 26 de noviembre de 1987, donado por la Colectividad Helénica de Buenos Aires.
+
+== Servicio operativo ==
+Desde que fue incorporado a la 2.ª División de Corbetas —actual División de Corbetas— el buque, participa activamente en ejercitaciones —llamadas Etapas de Mar— con el resto de los buques de la Flota de Mar, la División de Patrullado Marítimo, la Fuerza de Submarinos y aviones y helicópteros de la Aviación Naval. También ha tomado parte en numerosas operaciones navales con unidades de otros países.
+
+=== Operativo Alfil ===
+
+{{AP|Operativo Alfil}}
+
+En 1990, la corbeta ARA Spiro participó, con un [[helicóptero]] [[Alouette III]] a bordo, y junto al destructor [[ARA Almirante Brown (D-10)|ARA ''Almirante Brown'']], del bloqueo impuesto a [[Irak]] por las [[Naciones Unidas]], en el marco de la resolución N.º&nbsp;661 del Consejo de Seguridad. En esta misión, denominada [[Operativo Alfil]], los dos buques conformaron el GT&nbsp;88.0, un Grupo Naval Destacado a las órdenes del [[capitán de navío]] Eduardo Alfredo Rosenthal, y partieron para sumarse a la coalición internacional el 25 de septiembre de 1990. Las áreas de operaciones fueron el golfo de Omán, el estrecho de Hormuz y el golfo Pérsico, lugares en los cuales interceptaron 761 buques mercantes y participaron en 17 misiones de escolta. Tras haber actuado en la Campaña del [[golfo Pérsico]], Operación Escudo del Desierto y Tormenta del Desierto, regresaron a la [[Argentina]] el 25 de abril de 1991.
+
+=== Actualidad ===
+El 4 de septiembre de 1991, capturó a los buques pesqueros [[España|españoles]] Navegantes y Urbain por infringir las leyes de pesca de [[Argentina]]. El 18 de abril de 1994 capturó por violar dichas leyes al pesquero [[Corea del Sur|surcoreano]] Petero 301.
+
+Durante 1998, integró el ejercicio combinado [[UNITAS]]. Al año siguiente escoltó al destructor [[ARA Heroína (D-12)|ARA Heroína]] en el [[Estrecho de Magallanes]], el cual transportaba al presidente [[Carlos Menem|Menem]], próximo a darse un abrazo simbólico con el presidente [[Eduardo Frei Ruiz-Tagle|Frei]] en señal de mejores relaciones bilaterales con [[Chile]], a bordo del destructor ''Blanco Encalada''.<ref>http://www.lanacion.com.ar/128138</ref>
+
+El 5 de febrero de 2000, capturó al pesquero [[Taiwan|taiwanés]] Hou Chun 101, luego de 12 horas de persecución y disparos intimidatorios, con apoyo de un helicóptero.<ref>{{Cita web |url=http://www.lanacion.com.ar/4361-capturaron-un-buque-que-pescaba-ilegalmente |título=Copia archivada |fechaacceso=26 de mayo de 2011 |fechaarchivo=4 de marzo de 2016 |urlarchivo=https://web.archive.org/web/20160304061816/http://www.lanacion.com.ar/4361-capturaron-un-buque-que-pescaba-ilegalmente |deadurl=yes }}</ref> Meses más tarde volvió a participar del [[UNITAS]].
+
+La década de 2000 tuvo a esta unidad en diversas maniobras internacionales: en 2002 navegó hasta [[Sudáfrica]] para participar en el ejercicio [[Atlasur]] junto con su gemela [[ARA Robinson (P-45)|ARA Robinson]].<ref>{{Cita web |url=http://www.lanacion.com.ar/387263-costosas-maniobras-navales-en-sudafrica |título=Copia archivada |fechaacceso=26 de mayo de 2011 |fechaarchivo=19 de octubre de 2016 |urlarchivo=https://web.archive.org/web/20161019000634/http://www.lanacion.com.ar/387263-costosas-maniobras-navales-en-sudafrica |deadurl=yes }}</ref> En el [[Gringo-Gaucho]] de 2004 acompañó al portaaviones {{USS|Ronald Reagan|CVN-76}} en sus maniobras aeronavales. El ejercicio combinado [[UNITAS]] tuvo una vez más como protagonista a la corbeta Spiro en 2007. El [[Fraterno]] la tuvo en sus ediciones 2004 y 2008.
+
+=== Década de 2010 ===
+Las actividades operativas son variadas. La participación en ejercicios conjuntos y combinados es constante, realizando despliegues en diferentes puntos del [[mar argentino]] y del extranjero.<ref>{{cita web |url=http://www.gacetamarinera.com.ar/nota.asp?idNota=2361 |título=Copia archivada |fechaacceso=4 de diciembre de 2011 |urlarchivo=https://web.archive.org/web/20160305011044/http://www.gacetamarinera.com.ar/nota.asp?idNota=2361 |fechaarchivo=5 de marzo de 2016 }}</ref><ref>{{cita web |url=http://www.gacetamarinera.com.ar/nota.asp?idNota=2432&idSec=7 |título=Copia archivada |fechaacceso=14 de agosto de 2015 |urlarchivo=https://web.archive.org/web/20160312065320/http://www.gacetamarinera.com.ar/nota.asp?idNota=2432&idSec=7 |fechaarchivo=12 de marzo de 2016 }}</ref><ref>{{enlace roto|1=http://www.gacetamarinera.com.ar/nota.asp?idNota=2825&idSec=7 |2=http://www.gacetamarinera.com.ar/nota.asp?idNota=2825&idSec=7 |bot=InternetArchiveBot }}</ref>
+
+=== Década de 2020 ===
+Participó de los ejercicios navales realizado con unidades de la [[Flota de Mar]] en el [[mar Argentino]] durante 2024.<ref>{{Cita web|url=https://www.zona-militar.com/2024/10/27/con-el-despliegue-de-destructores-corbetas-y-patrulleros-la-armada-argentina-completo-la-5ta-etapa-de-mar/|título=Con el despliegue de destructores, corbetas y patrulleros, la Armada Argentina completó la 5ta Etapa de Mar|fecha=27 de octubre de 2024|sitioweb=Zona Militar}}</ref>
+
+== Su nombre ==
+
+Es el segundo buque de la [[Armada Argentina]] que lleva este nombre, en homenaje al marino [[Samuel Spiro]] de la escuadra del [[Guillermo Brown|Almirante Brown]] que murió en el [[Combate de Arroyo de la China]] del 28 de marzo de 1814 al hacer volar su buque, la balandra Carmen, antes que rendirlo al enemigo. 
+
+Su antecesor fue el [[ARA Spiro (M-13)|patrullero Spiro]] (1938)
+
+== Véase también ==
+{{Portal|Fuerzas Armadas argentinas}}
+* [[Anexo:Buques de guerra de Argentina]]
+== Referencias ==
+{{listaref}}
+
+== Enlaces externos ==
+{{commonscat|ARA Spiro (P-43)}}
+* [http://www.histarmar.com.ar/Armada%20Argentina/ArmadaHoy/SpiroMeko140.htm Historia y Arqueología Marítima ARA Spiro]
+* [http://www.ara.mil.ar  Sitio Oficial Armada Argentina]
+
+{{Control de autoridades}}
+{{ORDENAR:Spiro (P-43), ARA}}
+[[Categoría:Corbetas MEKO-140]]
+[[Categoría:Buques de guerra de Argentina en servicio]]
+[[Categoría:División de Corbetas]]
+[[Categoría:Barcos de 1987]]
+[[Categoría:Barcos construidos en Argentina]]

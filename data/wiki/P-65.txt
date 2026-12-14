@@ -1,0 +1,49 @@
+# ARA Punta Mogotes (P-65)
+# https://es.wikipedia.org/wiki/ARA_Punta_Mogotes_(P-65)
+{{Ficha de barco
+| nombre = ARA Punta Mogotes (P-65)<br>USCGC Point Hobart (WPB-82377)
+| banderas = [[Archivo:Ensign of the United States Coast Guard.svg|48px]] [[Archivo:Naval jack of Argentina.svg|48px|Argentina]]
+| astillero = [[United States Coast Guard Yard]] ([[Baltimore]], [[Maryland]], [[Estados Unidos]])
+| clase = [[Clase Point|Point]]
+| tipo = [[Buque patrullero|Patrullero]]
+| asignado = {{bandera|Estados Unidos}} 1970<br>{{bandera|Argentina}} 1999
+| baja = {{bandera|Estados Unidos}} 1999
+| destino = En servicio
+| desplazamiento = 26,5 t
+| eslora = 25,6 m
+| manga = 5,4 m
+| calado = 1,7 m
+| velocidad = 22 nudos
+| armamento = 4 ametralladoras de 12,7&nbsp;mm
+| radares = dos de navegación
+|tripulación = 8 a 10 hombres
+|imagen=ARA Rio Santiago (P-66).jpg}}
+La lancha patrullera '''ARA Punta Mogotes (P-65)''' ('''LPPM''') es una unidad naval de la [[Armada Argentina]] con asiento en la [[Base Naval Mar del Plata]] y asignada a la [[División Patrullado Marítimo]].<ref>{{Cita web |url=http://www.ara.mil.ar/pag.asp?idItem=202 |título=Copia archivada |fechaacceso=24 de mayo de 2011 |fechaarchivo=6 de diciembre de 2010 |urlarchivo=https://web.archive.org/web/20101206181837/http://www.ara.mil.ar/pag.asp?idItem=202 |deadurl=yes }}</ref><ref>{{Cita web|url=https://www.argentina.gob.ar/armada/superficie/organizacion|título=Unidades de superficie|sitioweb=Armada Argentina}}</ref>
+
+Originalmente fue botada como '''USCGC Point Hobart (WPB-82377)''' y asignado a la [[Guardia Costera de los Estados Unidos]] en 1970.<ref name=uscg>{{Cita web|url=http://shipbuildinghistory.com/shipyards/public/coastguardyard.htm|título=U. S. COAST GUARD YARD|idioma=en|sitioweb=shipbuildinghistory.com}}</ref>
+
+== Servicio operativo ==
+=== Estados Unidos ===
+Prestó servicios de búsqueda y rescate para la [[Guardia Costera de Estados Unidos]] como USCGC ''Point Hobart'' (WPB-82377), para luego pasar a formar parte de la [[Armada Argentina]].<ref>http://www.histarmar.com.ar/Armada%20Argentina/ArmadaHoy/RioSantiagoP66.htm Histarmar</ref>
+
+=== Argentina ===
+
+Participa en adiestramientos de cadetes de los diferentes institutos de formación militar de Argentina, así como una importante colaboración en el entrenamiento de la [[Agrupación de Buzos Tácticos]]. También se ocupa del control de tránsito marítimo en torno al [[Puerto de Mar del Plata]], apoyo a regatas oceánicas y navegaciones institucionales en general.
+
+==== Década de 2010 ====
+Las actividades operativas son variadas. La participación en ejercicios conjuntos y combinados es constante, realizando los apoyos desde su base de operaciones, la [[Base Naval Mar del Plata]]. Además, la Punta Mogotes es una importante plataforma para el adiestramiento de supervivencia en el mar de aviadores militares.
+
+En 2011 brindó colaboración con el rescate del velero suizo ''Mirabaud'' en el [[Océano Atlántico]], el cual consistió en asumir la escolta de éste a unas 20 millas de [[Mar del Plata]], momento en el que esta acción fuera traspasada por la corbeta [[ARA Granville (P-33)]].<ref>http://www.lacapitalmdp.com/noticias/La-Ciudad/2011/03/19/176874.htm</ref>
+
+En 2014 apoyó las pruebas de mar realizadas por el submarino [[ARA Salta (S-31)|''Salta'']], además de colaborar frecuentemente en los ejercicios ''SARSUB''.<ref>{{cita web |url=http://www.gacetamarinera.com.ar/nota.asp?idNota=7163 |título=Copia archivada |fechaacceso=30 de marzo de 2015 |urlarchivo=https://web.archive.org/web/20150402112105/http://www.gacetamarinera.com.ar/nota.asp?idNota=7163 |fechaarchivo=2 de abril de 2015 }}</ref>
+
+Durante marzo de 2015, la patrullera reaprovisionó de agua y víveres a la corbeta [[ARA Drummond (P-31)|''Drummond'']], afectada a la operación de búsqueda de sobrevivientes tras el hundimiento del pesquero ''San Jorge I'' en cercanías de [[Villa Gesell]].<ref>{{cita web |url=http://www.gacetamarinera.com.ar/nota.asp?idNota=7732 |título=Copia archivada |fechaacceso=1 de abril de 2015 |urlarchivo=https://web.archive.org/web/20150402114032/http://www.gacetamarinera.com.ar/nota.asp?idNota=7732 |fechaarchivo=2 de abril de 2015 }}</ref>
+== Véase también ==
+* [[Anexo:Buques de guerra de Argentina]]
+== Referencias ==
+{{listaref}}
+{{Control de autoridades}}
+{{ORDENAR:Punta Mogotes (P-65), ARA}}
+[[Categoría:Patrulleros de la clase Point de Argentina]]
+[[Categoría:Buques de guerra de Argentina en servicio]]
+[[Categoría:División de Patrullado Marítimo]]

@@ -1,0 +1,114 @@
+# ARA Patagonia (B-1)
+# https://es.wikipedia.org/wiki/ARA_Patagonia_(B-1)
+{{Ficha de barco
+|nombre      = ARA Patagonia (B-1)<br>Durance (A629)
+|imagen      = US Navy 070504-N-8861F-015 The Argentine supply ship ARA Patagonia (B 1) participates in exercises alongside dock landing ship USS Pearl Harbor (LSD 52) to mark the beginning of UNITAS.jpg
+|título      = El ''Patagonia'' en ejercicios con la [[Armada de los Estados Unidos]].
+|tamaño      = 
+|banderas    = {{bandera|Francia|naval|tamaño=48px}}{{bandera|Argentina|naval|tamaño=48px}}
+|astillero   = [[Arsenal de Brest]] ([[Brest]], [[Francia]])
+|clase       = [[Clase Durance|Durance]]
+|tipo        = [[Buque de aprovisionamiento logístico]]
+|operador    = no
+|autorizado  = 
+|iniciado    = 12 de diciembre de 1973
+|botado      = 6 de septiembre de 1975
+|asignado    = {{bandera|Francia}} 12 de abril de 1977<br>{{bandera|Argentina}} 12 de julio de 1999 (recibido)<br>{{bandera|Argentina}} 12 de julio de 1999 (afirmación del Pabellón Argentino)<br>{{bandera|Argentina}} 9 de julio de 2000 (incorporación a la [[Flota de Mar]])
+|baja        = 
+|destino     = En servicio
+|costo = US$ 4 300 000
+<!-- características generales -->
+|desplazamiento = 17 800 [[tonelada|t]] a plena carga<br>11 300 t a carga media<br>7805 t a mínima carga
+|tonelaje_de_peso_muerto  = 
+|tonelaje    = 
+|arqueo      = 
+|eslora      = 157,8 [[metro|m]]<ref name="Historia y Arqueología Marítima">{{cita web|título=Buque Logístico A.R.A. "Patagonia"|url=http://www.histarmar.com.ar/Armada%20Argentina/ArmadaHoy/Patagonia.htm|obra=Historia y Arqueología Marítima|fechaacceso=6 de enero de 2020}}</ref>
+|manga       = 21,23 m
+|puntal      = 
+|calado      = 8,65 m
+|calado_aéreo= 
+|cubiertas   = 
+|aparejo     = 
+|blindaje    = 
+|armamento   = 2 cañones [[Bofors 40 mm]] en montajes simples, uno a proa y otro a popa<br>4 ametralladoras 12,7 mm<br>2 lanzadores de misiles antiaéreos [[RBS-70]], uno por banda
+|guerra_electrónica = 
+|propulsión  = 2 motores diésel Semt-Pielstick 12PC 2.2V 400 Diésel
+|potencia    = 12 000 [[Caballo de fuerza|HP]]
+|velocidad   = 15 [[nudo (unidad)|nudos]]
+|sensores    = 
+|autonomía   = 
+|tripulación = 164
+|tropas      = 
+|capacidad   = 9 600 000 [[litro|l]]
+|aeronaves   = 1 helicóptero
+|equipamiento_aeronaves = 1 hangar de helicóptero
+|omi         =
+|mmsi        =
+|indicativo_llamada =
+|notas       = 
+}}
+El buque logístico '''ARA Patagonia (B-1)''' ('''LGPA''') es un buque de aprovisionamiento incorporado por la [[Armada Argentina]] el 9 de julio de 2000, originalmente construido como '''Durance (A629)''' para la ''[[Marina Nacional francesa|Marine nationale]]'', como cabeza de serie de los buques de aprovisionamiento de la [[clase Durance]]. Fue puesto en gradas en 1973, botado en 1975 y asignado en 1977.<ref>{{Cita web|url=https://www.argentina.gob.ar/armada/superficie/unidades/buque-logistico/buque-logistico-ara-patagonia-b-1|título=Buque Logístico ARA "Patagonia" (B-1)|sitioweb=Armada Argentina}}</ref>
+
+El buque logístico brinda a la [[Flota de Mar|FLOMAR]] las capacidades de abastecimiento en el mar (RAS) y descarga vertical de cargas (VERTREP) con los helicópteros navales de la Armada. Su capacidad de combustible es {{esd|9 600 000}} litros.<ref name=patagonia /><ref>{{Cita web|url=https://www.argentina.gob.ar/noticias/el-buque-logistico-ara-patagonia-realizo-una-navegacion-de-prueba-de-maquinas-y|título=El buque logístico ARA “Patagonia” realizó una navegación de prueba de máquinas y adiestramiento en el mar|fecha=21 de octubre de 2023|sitioweb=Armada Argentina}}</ref>
+
+== Historia ==
+Fue construido por el [[Arsenal de Brest]]; fue puesto en gradas en 1973, botado en 1975 (6 de septiembre) y asignado en 1977 como ''Pétrolier revitailleur d´escadre'' (BRE). Fue de baja en 1997 (5 de diciembre) con {{esd|559 939 mn}} recorridos; y en 1999 fue vendido a Argentina como ARA Patagonia. El 12 de julio se izó el pabellón
+
+El 12 de julio de 1999 flameó en su mástil por primera vez la [[bandera de Argentina|bandera nacional argentina]]. Luego de 47 días de navegación arribó a la boya 11 de la Ría de [[Bahía Blanca]], entrando, finalmente, el 29 de agosto de ese año a su nuevo apostadero, la [[Base Naval Puerto Belgrano]]. Inmediatamente pasó a dique seco en el [[Arsenal Naval Puerto Belgrano]] para realizar las tareas de reacondicionamiento general del casco y el recorrido de los motores [[Gasóleo|diésel]], generadores y equipos electro-hidráulicos. Navegó, operativamente, por primera vez el 13 de junio de 2000.
+
+== Servicio operativo ==
+
+[[Archivo:B1ARAPatagonia.jpg|miniaturadeimagen|izquierda|El ''Patagonia'' en marcha cerca de [[Mar del Plata]]]]
+
+Está asignado al Comando Naval Anfibio y Logístico (COAL) y su apostadero en encuentra en la Base Naval [[Puerto Belgrano]], Punta Alta, [[provincia de Buenos Aires]].
+El empleo del '''ARA Patagonia (B-1)''' en la [[Armada Argentina]] se asocia a dos típicas técnicas logísticas: RAS y VERTEP, para las que fue específicamente desarrollado. RAS (''Replenishment at Sea'') es la maniobra de transferencia de combustibles o líquidos desde una nave a otra mientras se encuentran navegando. El diseño de la clase ''Durance'' incluyó la construcción de una plataforma para la operación de helicópteros, en trabajos [[VERTREP]] (''VERTical REPlenishment'') que consiste en la carga transportadas por la eslinga de [[helicóptero]]s. 
+Desde su incorporación al Comando Naval Anfibio y Logístico, el LPGA participa en las ejercitaciones con el resto de los buques de la Flota de Mar, la División de Patrullado Marítimo, la Fuerza de Submarinos y aviones y helicópteros de la Aviación Naval. También ha tomado parte en numerosas operaciones navales con unidades de otros países.
+
+[[Archivo:ARA Patagonia.jpg|thumb|left|200px|ARA ''Patagonia'' en [[Ushuaia]], [[Provincia de Tierra del Fuego, Antártida e Islas del Atlántico Sur|Tierra del Fuego]], [[Argentina]]]]
+Ha Participado en las campañas antárticas de verano, reabasteciendo en la base naval de Ushuaia, a los buques de la armada argentina que forman parte de ella, fundamentalmente el rompehielos [[ARA Almirante Irízar|ARA ''Almirante Irízar'']] y al buque oceanográfico [[ARA Puerto Deseado (Q-20)|ARA ''Puerto Deseado'']].
+
+A bordo del ''Patagonia'' celebraron en 2005 unos 30 congresistas argentinos y chilenos el 20.º aniversario del [[Tratado de Paz y Amistad entre Argentina y Chile|Tratado de Paz y Amistad]] entre ambos países.
+
+En septiembre de 2006 participó, junto con el destructor [[ARA La Argentina (D-11)|ARA ''La Argentina'']] y la corbeta [[ARA Espora (P-41)|ARA ''Espora'']], del ejercicio combinado Integración con la [[Armada de Chile]] en aguas del [[océano Pacífico]].<ref>https://www.eldiariodelfindelmundo.com/noticias/leer/6214/finalizo-el-ejercicio-combinado-integracion.html</ref>
+
+Entre sus despliegues, la unidad integró las ediciones 2000, 2003, 2007 y 2008 del ejercicio combinado [[UNITAS]], así como las ediciones 2006 y 2008 del [[Fraterno]].
+
+=== Década de 2010 ===
+La unidad continúa su participación en ejercicios conjuntos y combinados.
+
+Brindó apoyo a los buques escuela que participaron de la [[Regata Bicentenario Velas Sudamérica 2010]] durante un largo trayecto en aguas de [[Brasil]] y [[Argentina]].
+
+Durante 2014 el buque se vio sometido a importantes reparaciones en el Dique de Carena N.º 2 del Arsenal Naval Puerto Belgrano, las cuales le permitieron mantener el nivel operativo.<ref>{{cita web |url=http://www.gacetamarinera.com.ar/nota.asp?idNota=6763 |título=Copia archivada |fechaacceso=30 de marzo de 2015 |urlarchivo=https://web.archive.org/web/20150402115958/http://www.gacetamarinera.com.ar/nota.asp?idNota=6763 |fechaarchivo=2 de abril de 2015 }}</ref>
+
+En 2017 formó parte de la misión de búsqueda del submarino [[ARA San Juan (S-42)|ARA San Juan]].<ref name=patagonia>{{Cita web|url=https://www.zona-militar.com/2024/09/08/la-armada-argentina-alista-al-ara-patagonia-para-apoyar-a-la-proxima-campana-antartica-de-verano/|título=El buque logístico ARA Patagonia de la Armada Argentina se alista para apoyar a la próxima Campaña Antártica de Verano|fecha=8 de septiembre de 2024|sitioweb=Zona Militar}}</ref>
+
+=== Década de 2020 ===
+A fines de 2022 comenzó un proceso de mantenimiento general en el [[Arsenal Naval Puerto Belgrano|arsenal naval de Puerto Belgrano]] y [[Tandanor]] concluido en 2024 y a mediados de ese año comenzó las pruebas operativas en el mar.<ref name=patagonia />
+
+En septiembre de 2024 participó del ejercicio conjunto "Aonikenk" llevado a cabo en [[Base Naval de Infantería de Marina Baterías|Baterías]] y [[Base Naval Puerto Belgrano|Puerto Belgrano]] junto con unidades de la Marina y de las otras Fuerzas Armadas.<ref>{{Cita web|url=https://www.argentina.gob.ar/noticias/la-armada-argentina-participo-del-ejercicio-conjunto-aonikenk|título=La Armada Argentina participó del ejercicio conjunto Aonikenk|fecha=26 de septiembre de 2024|sitioweb=Armada Argentina}}</ref>
+
+Luego de algunos años volvió a participar de la [[Campañas antárticas de Argentina|Campaña Antártica de Verano]] (CAV). Así, el 16 de enero de 2025 zarpó del apostadero naval de la [[Buenos Aires|ciudad de Buenos Aires]] para participar de la tercera etapa de la CAV 2024-2025 y abastecer las bases antárticas.<ref>{{Cita web|url=https://www.zona-militar.com/2025/01/14/el-buque-logistico-ara-patagonia-de-la-armada-argentina-se-alista-para-participar-en-la-campana-antartica-de-verano/|título=El buque logístico ARA Patagonia de la Armada Argentina se alista para participar en la Campaña Antártica de Verano|fecha=14 de enero de 2025|sitioweb=Zona Militar}}</ref>
+
+== Otros datos del buque ==
+* '''Altura de puente''': 15,68 m
+* '''Altura de palo''': 29,4 m
+* '''Pórtico de proa''': 25,76 m
+* '''Principales Sistemas de Reabastecimiento''': cuatro estaciones (dos por bandas) de combustible de 600 m³/[[h]] con equipos SYTAR de tensión automática y sistema PROBE de conexión; dos estaciones de reabastecimiento de combustible en flecha; una estación de traspaso de carga pesada de 1,7 t con sistema de tensión automática; dos estaciones de reabastecimiento de cargas livianas hasta 300 kg.
+* '''Capacidad de carga''': 9.600 [[Tonelada|t]] de combustible (Fuel Oil, [[Gasóleo|Gas Oil]], JP-4 y [[JP-5]]); 140 m³ de agua potable, 150 toneladas de víveres distribuidos entre cuatro cámaras frigoríficas y cuatro depósitos a temperatura ambiente; 150 toneladas de municiones y 50 t de repuestos y consumibles.
+
+=== Sensores ===
+* '''Principales Sistemas Electrónicos''': radar de navegación Racal Decca II RM 1229, en Banda I/X de 25 kW potencia máxima. Sistema IFF ELR-3. Equipo de Control de Silencio Electrónico CER 8. Sistema UHF TRBM-8 y TRBM-11 de 25 W. Sistema VHF TRBM-14 Guerre, TRSP-6 y TRBP-16- Sistema AM Collins 618M-2D. Sistema de navegación MF/HF radiogoniométrico Plath. Sistema EGA: baliza EPIRB SERPE Kannad de 406 MHz, COSPAS SARSAT y SOLAS-SMS SM. Sistema Data Link Link-ARA y Link Gaucho. Sistema MINIACCO (Proyecto SIAG A-69)
+== Véase también ==
+* [[Anexo:Buques auxiliares de Argentina]]
+== Referencias ==
+{{listaref}}
+
+== Enlaces externos ==
+{{commonscat|ARA Patagonia}}
+
+{{Control de autoridades}}
+{{ORDENAR:Patagonia (B-1), ARA}}
+[[Categoría:Buques auxiliares de Argentina]]
+[[Categoría:Argentina en 1999]]
+[[Categoría:Buques de guerra de Argentina en servicio]]
+[[Categoría:Comando Naval Anfibio y Logístico]]

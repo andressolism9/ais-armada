@@ -1,0 +1,87 @@
+# ARA Storni (P-53)
+# https://es.wikipedia.org/wiki/ARA_Storni_(P-53)
+{{Ficha de barco
+| nombre = Patrullero Oceánico ARA "Storni" (P-53)
+| imagen = 
+| tamaño = 
+| título = 
+| banderas = {{Bandera|Argentina|naval|tamaño=48px}}
+| astillero = [[Naval Group]], en el astillero [[Astillero Kership|Kership]] de [[Concarneau]], Francia
+| clase = [[Clase Gowind|OPV-87]]
+| tipo = [[Buque patrullero|OPV]]
+| autorizado = 2018
+| iniciado = 
+| botado = 10 de mayo de 2021
+| asignado = 29 de octubre de 2021 (afirmación del Pabellón Nacional)
+| destino = En servicio con la [[División Patrullado Marítimo]], [[Base Naval Mar del Plata]]
+| desplazamiento = 1650 t
+| eslora =87 m 
+| manga =13,6 m
+| calado = 3,8 m
+| sensores =Sistema de combate Polaris
+Radar de búsqueda de superficie banda L Terma Scanter 6002
+Radar de búsqueda de aire y superficie banda L Terma Scanter 4102
+Sagem EOMS (Sistema Multi-sensor Electro-Óptico) NG
+Unidad de medida inercial Sagem SIGMA 40D
+Sistema de ayuda de aterrizaje visual de helicóptero LinkSrechts 
+| armamento =1 cañón automático [[MK44 Bushmaster II]] de 30 mm y 2 ametralladoras de 12,7mm 
+| propulsión =2 motores diésel V16 Anglo Belgian Corporation 
+| potencia =5,6 MW 
+| velocidad =21 nudos (39 km/h) 
+| autonomía =8000 [[Milla náutica|mn]] 
+| tripulación = 
+|guerra_electrónica=LW ESM [[Inteligencia de señales|COMINT]] Thales Altesse & Vigile<br>Thales Altesse y Vigile
+Lacroix Defensa y Seguridad Sylena|aeronaves=1 helicóptero de hasta 10 toneladas<br>UAV Schiebel Camcopter S-100|equipamiento_aeronaves=Helipuerto y hangar|notas=Puede llevar 2 [[Embarcación semirrígida|botes semirrígidos]].}}
+
+El '''Patrullero Oceánico ARA "Storni" (P-53)''' (también llamado ARA [[Segundo Storni|Almirante Storni]]) es el tercero de los cuatro OPV de la [[clase Gowind|clase OPV-87]] de la [[Armada Argentina]]. Fue puesto en gradas en 2019, botado en mayo de 2021 y asignado en octubre del mismo año.<ref name="dup-0-5">{{Cita web|url=https://www.argentina.gob.ar/armada/patrullero-oceanico-ara-storni-p-53|título=Patrullero Oceánico ARA "Storni" (P-53)}}</ref><ref name=entrega>{{Cita noticia|título=Fue entregado a la Armada Argentina el patrullero oceánico ARA “Storni”|url=https://gacetamarinera.com.ar/fue-entregado-a-la-armada-argentina-el-patrullero-oceanico-ara-storni/|fecha=15 de octubre de 2021|periódico=Gaceta Marinera}}</ref> División Patrullado Marítimo, '''[[Base Naval Mar del Plata]]''' 
+
+El ARA “Storni” está clasificado por [https://www.imo.org/es/ourwork/safety/pages/polar-code.aspx Código Polar] [https://wwwcdn.imo.org/localresources/en/OurWork/Safety/Documents/Polar%20Code%20Ship%20Safety%20-%20Infographic_SPANISH.pdf] y certificado por la compañía [https://marine-offshore.bureauveritas.com/magazine/bureau-veritas-develops-polar-code-guidelines Bureau Veritas] para navegar en zonas de hielo de hasta 40 centímetros de espesor.
+
+El objetivo del proyecto de incorporación de los patrulleros está orientado mejorar la vigilancia y control de los espacios marítimos<ref>{{Cita web|url=https://www.argentina.gob.ar/armada/intereses-maritimos/espacios|título=Nuevos espacios marítimos, como la Zona Económica Exclusiva, la Plataforma Continental y los Fondos Marinos l paulatino desarrollo de los Intereses Marítimos generó un crecimiento paralelo de las reglas del Derecho Internacional y Nacional. Así, en 1982, en la Tercera Conferencia Internacional sobre el Derecho del Mar se firmó la Convención de las Naciones Unidas sobre el Derecho del Mar, aprobada en nuestro país por la Ley Nº 24.543.}}</ref> con medios navales de superficie en el área oceánica de interés nacional en la [[Zona Económica Exclusiva de la República Argentina]],[https://www.ign.gob.ar/capas-sig/metadata/zona_economica_exclusiva_argentina.pdf] a los efectos de preservar los recursos vivos y no vivos del mar.
+
+El buque fue diseñado para cumplir, además, con las siguientes misiones en el [[Mar Argentino]]<ref>{{Cita web|url=https://www.argentina.gob.ar/armada/intereses-maritimos/mar-argentino|título=Con el nombre de Mar Argentino se conoce al sector del Océano Atlántico Sudoccidental que cubre la porción menos profunda del margen continental argentino. Se trata de una denominación histórica y cultural, y no implica, por tanto, una referencia a los espacios marítimos de soberanía o jurisdicción de la República Argentina.}}</ref> y en la Zona Económica Exclusiva: protección y control del comercio marítimo y ribereño; operaciones marítimas de búsqueda y rescate; operaciones de apoyo a la comunidad; apoyo médico en áreas marítimas y ribereñas; operaciones con helicópteros de exploración; operaciones de apoyo a buzos; protección y apoyo a unidades menores; y presencia naval.<ref>{{Cita web|url=https://www.argentina.gob.ar/armada/intereses-maritimos|título=Intereses Marítimos: "La República Argentina es un país marítimo y su Armada apoya la consolidación de una necesaria conciencia marítima."}}</ref>
+
+El buque lleva el nombre del tucumano [[Segundo Storni|Almirante Segundo Rosa Storni]], pionero en la formulación de una política marítima nacional. A principio del siglo pasado, [[Segundo Storni|Storni]] <ref>{{Cita web|url=https://www.argentina.gob.ar/armada/intereses-maritimos/almirante-storni|título=Almirante Storni}}</ref>observó los puntos marítimos estratégicos que se mantienen hasta hoy en plena vigencia: las Islas Malvinas,<ref>{{Cita web|url=https://ide.ign.gob.ar/portal/apps/MapJournal/index.html?appid=88ebb23ca07544ba9dfe9383584991f5|título=La Cuestión Malvinas constituye el único conflicto de soberanía territorial no resuelto de la República Argentina.}}</ref><ref>{{Cita web|url=https://www.argentina.gob.ar/noticias/el-ign-presento-una-edicion-especial-de-cartografia-sobre-las-islas-malvinas|título=El IGN presentó una edición especial de cartografía sobre las Islas Malvinas}}</ref><ref>{{Cita web|url=https://www.ign.gob.ar/odc-13-lopez|título=Producción cartográfica y soberanía: el proyecto cartografía de Malvinas a escala 1: 250 000}}</ref> la [[Antártida Argentina]]<ref>{{Cita web|url=https://antartida-anida.ign.gob.ar/static/atlas-antartida-web/|título=ATLAS DE LA ANTÁRTIDA ARGENTINA · Historia antártica argentina · Bases antárticas, transporte y logística · Geomorfología · Oceanografía · Glaciología.}}</ref>[https://antartida-anida.ign.gob.ar/static/atlas-antartida-web/], el Mar Territorial y las pesquerías y la plataforma continental,<ref>{{Cita web|url=https://pampazul.gob.ar/iniciativa/fundamentos/|título=La Argentina cuenta con un litoral marítimo de 4.725 km. de longitud, que se suman a los 11.325 km de las costas de la Antártida Argentina e islas australes. De los 6.683.000 km.2 que representan los espacios marítimos argentinos continentales, insulares y antárticos, la plataforma continental argentina sólo del continente americano e insular ocupa 3.744.000 km2, lo que equivale al 56% de los espacios marítimos totales. Su Zona Económica Exclusiva alberga pesquerías comerciales, cuencas hidrocarburíferas y yacimientos minerales de gran relevancia económica. Asimismo, el Mar Patagónico es una importante fuente potencial de energía marina. Impulsar la exploración sistemática y la gestión sustentable de este patrimonio constituye un objetivo nacional de carácter estratégico.}}</ref> enfatizando en el desarrollo de la Defensa Nacional, el Derecho del Mar, la explotación sustentable de los recursos naturales,<ref>{{Cita web|url=https://www.argentina.gob.ar/armada/intereses-maritimos/recursos|título=Recursos Marinos: el océano no sólo ofrece la riqueza de peces, moluscos, crustáceos y otras especies animales comestibles, sino también sus algas marinas, aprovechables tanto para la alimentación como para usos terapéuticos e industriales. Adicionalmente, las plataformas continentales se presentan como muy importantes reservorios de petróleo y de gas.}}</ref> la industria naval<ref>{{Cita web|url=https://www.argentina.gob.ar/armada/intereses-maritimos/industria-naval|título=La industria naval abarca dos grandes ramas: la construcción de buques, que se lleva a cabo en establecimientos denominados “astilleros”, y la reparación de los mismos, que se realiza en talleres con instalaciones y equipamiento adecuado. En la Argentina, el incentivo para el desarrollo de la industria naval se originó en la necesidad del descubrimiento y de la colonización. El primer antecedente se puede encontrar en 1520 cuando Magallanes establece un taller de reparaciones en la ría San Julián. Siete años más tarde se instaló un astillero en el Fuerte Sancti Spiritu, en Santa Fe.}}</ref> y la Marina Mercante nacional.<ref>{{Cita web|url=https://www.argentina.gob.ar/armada/intereses-maritimos/marina-mercante|título=Marina Mercante}}</ref>[https://www.argentina.gob.ar/armada/intereses-maritimos/almirante-storni]<ref>{{Cita web|url=https://www.argentina.gob.ar/armada/intereses-maritimos/almirante-storni|título=Almirante Storni: A principio del siglo pasado, Storni observó los puntos marítimos estratégicos que se mantienen hasta hoy en plena vigencia: las Islas Malvinas, la Antártida Argentina, el Mar Territorial y las pesquerías y la plataforma continental, enfatizando en el desarrollo de la Defensa Nacional, el Derecho del Mar, la explotación sustentable de los recursos naturales, la industria naval y la Marina Mercante nacional.}}</ref>
+
+== Construcción ==
+Es parte de un ''pack'' de cuatro OPV adquirido en [[Francia]] en 2018.<ref>{{Cita noticia|título=Argentina cierra la compra de cuatro OPV a Francia|apellidos=Valiente|nombre=Irene|url=https://www.infodefensa.com/latam/2018/07/03/noticia-argentina-cierra-compra-cuatro-francia.html|fecha=3 de julio de 2018|fechaacceso=20 de noviembre de 2020|periódico=Infodefensa.com|ubicación=Buenos Aires}}</ref> Su constructor [[Naval Group]] <ref>{{Cita web|url=https://www.naval-group.com/en/naval-group-launches-ara-storni-third-argentine-offshore-patrol-vessel|título=Naval Group launches A.R.A. Storni, the third Argentine Offshore Patrol Vessel}}</ref> llevó a cabo su botadura el 6 de julio de 2020 en [[Lanester]].<ref>{{Cita noticia|título=Naval Group bota los cascos de los dos nuevos OPV para la Armada Argentina|url=https://www.zona-militar.com/2020/07/07/naval-group-bota-los-cascos-de-los-dos-nuevos-opv-para-la-armada-argentina/|fecha=7 de julio de 2020|fechaacceso=20 de noviembre de 2020|periódico=Zona Militar}}</ref> Fue después trasladado a [[Concarneau]].<ref>{{Cita noticia|título=Naval Group bota al buque argentino ARA Piedrabuena|apellidos=Mary|nombre=Gonzalo|url=https://www.infodefensa.com/latam/2020/10/06/noticia-naval-group-buque-argentino-piedrabuena.html|fecha=6 de octubre de 2020|fechaacceso=20 de noviembre de 2020|periódico=Infodefensa.com|ubicación=Buenos Aires}}</ref> Fue asignado el 15 de octubre de 2021.<ref name=entrega /> Fue izado el pabellón nacional el 29 de octubre de 2021.<ref name="dup-0-43">{{Cita web|url=https://www.argentina.gob.ar/armada/patrullero-oceanico-ara-storni-p-53|título=Patrullero Oceánico ARA "Storni" (P-53)|sitioweb=Armada Argentina}}</ref> Zarpó el 10 de noviembre y arribó al apostadero naval de Buenos Aires el 3 de diciembre.<ref name="dup-0-43" />
+=== Características ===
+{{Extracto|Clase Gowind|Argentina}}
+Es el segundo buque de la Armada Argentina que llevará el nombre del ministro de Marina vicealmirante [[Segundo Storni|Segundo Rosa Storni]]. El primero fue el destructor clase Fletcher [[ARA Almirante Storni (D-24)|ARA Almirante Storni]] de 1971.<ref>{{Cita web|url=http://www.histarmar.com.ar/Armada%20Argentina/Buques1900a1970/DDAlmStorni-1971.htm|título=Destructor A.R.A. "Almirante Storni" D-24 - 1971|fechaacceso=20 de noviembre de 2020|sitioweb=Historia y Arqueología Marítima}}</ref>
+
+== El escudo heráldico del Patrullero Oceánico A.R.A. “STORNI”<ref name="dup-0-5" /> ==
+El escudo heráldico del Patrullero Oceánico A.R.A. “STORNI” es de forma española moderna, sostenido por un ancla antigua de tipo almirantazgo con su cepo de madera y su caña y uñas en color Sable.
+
+Está timbrado por una Corona Naval en metal Oro, formada por popas y arboladuras con velas alternadas al estilo de antiguos navíos y llevando en su diadema la sigla A.R.A., como símbolo de su actividad y pertenencia naval y marítima.
+
+El campo del escudo es medio partido y cortado determinando cuatro campos: dos superiores y dos inferiores.
+
+En el campo de jefe carga sobre fondo Azur el emblema de la Armada Argentina en Oro, que consiste en un ancla con cepo, arganeo y cabo entrelazado, que se halla surmontada por un sol radiante y cruzada por detrás por una pica con un gorro frigio en su extremo diestro.
+
+Esto indica que el buque pertenece a la Armada de la República Argentina y forma parte de su Flota. Porta una estrella de Oro alrededor de este símbolo en ese campo; ello indica que al actual lo precedió un buque con el mismo nombre.
+
+El campo superior izquierdo o siniestro está partido en dos de manera horizontal; en la parte superior de este, sobre fondo Azur se ubica la Cruz del Sur y en la parte inferior se ubica, sobre fondo Plata, un Galgo.
+
+Estos son los principales elementos del escudo heráldico del último buque en ostentar el nombre en cuestión; el destructor A.R.A. “ALMIRANTE STORNI”.
+
+En el campo inferior diestro aparece la figura del Grifo rampante en color Sable sobre fondo en metal Plata; este animal mitológico es símbolo y representa la grandeza y a la vez la vigilancia y custodia.
+
+En sus patas delanteras empuña una espada apuntando hacia arriba entendida como instrumento militar. Finalmente, a sus pies aparece una Cornucopia en color Natural, representando las riquezas que el mar y sus actividades entregan; en ello se reflejan las ideas del Vicealmirante [[Segundo Storni|Segundo R. Storni]].
+
+En el campo inferior siniestro se yergue una Torre - Faro en metal Plata sobre fondo Azur; este elemento evoca la seguridad, protección y guía a los navegantes, pero también representa la luz como símbolo de las ideas plasmado en los tres ases, con la significancia del concepto de las tres las columnas que, para STORNI, forman la base del poder naval: producciones, transportes propios y mercados, expresadas en sus conferencias sobre los “Intereses Argentinos en el Mar” en el año 1916.
+
+En este mismo campo y, junto a la Torre - Faro, aparece de fondo la línea del horizonte de tierra en color Sínople (verde), representativo de la unión entre las actividades e interrelaciones dados en ambos dominios, los cuales han sido puestos de relieve por el mencionado Almirante para nuestra Nación.
+
+== Véase también ==
+* {{Portal|Fuerzas Armadas argentinas}}
+* [[ARA Bouchard (P-51)]]
+* [[ARA Piedrabuena (P-52)]]
+* [[ARA Contraalmirante Cordero (P-54)]]
+== Referencias ==
+{{Listaref}}
+{{Control de autoridades}}
+{{ORDENAR:Storni (P-53), ARA}}
+[[Categoría:Buques de la clase Gowind de Argentina]]
+[[Categoría:Barcos de 2021]]
+[[Categoría:Barcos construidos en Lorient]]
+[[Categoría:Epónimos de Segundo Storni]]

@@ -1,0 +1,42 @@
+# ARA Zurubí (P-55)
+# https://es.wikipedia.org/wiki/ARA_Zurub%C3%AD_(P-55)
+{{Ficha de barco
+| nombre = ARA Surubí (P-55) - LPZ
+| banderas = [[Archivo:Naval jack of Argentina.svg|48px|Argentina]]
+| astillero = Talleres Arsenal Base Naval Río Santiago
+| clase = Lancha patrullera
+| ordenado = 14 de octubre de 1939
+| asignado = 7 de febrero de 1946
+| destino = en servicio
+| desplazamiento = 33 [[Tonelada|t]]
+| eslora = 22 m
+| manga = 4,2 m
+| puntal = 1,4 m
+| calado = 
+| propulsión = 2 motores Deutz de 8 cilindros en v.
+|velocidad = 10 [[Nudo (unidad)|nudos]]
+| tripulacion = 1 oficial y 3 tripulantes.
+}}
+
+El  '''ARA''' '''''Surubí (P-55)''''' es una lancha patrullera de la [[Armada Argentina]] construida en 1939 y entregada en 1946. Fue destinada a la [[Base Naval de Río Santiago]], y a la [[Escuela Naval Militar (Argentina)|Escuela Naval Militar]], cumpliendo tareas en el [[Río de la Plata]]. En 1944 fue destinada a la [[Base Naval Ushuaia]] junto al remolcador '''ARA Olco''', navegando más de 1.500 millas náuticas para arribar a su destino comandada por el teniente de corbeta [[Ernesto Manuel Campos]]. Permaneció cumpliendo servicios en el [[canal Beagle]] hasta fines de 1985, cuando fue retirada. Uno de los tripulante de la Surubi cumpliendo sevicio en el canal de Beagle fue Domingo Rogelio Davi.  
+
+El 12 de octubre de 1993 fue puesta nuevamente en servicio y declarada de interés histórico provincial ([[Provincia de Tierra del Fuego, Antártida e Islas del Atlántico Sur]]) por decreto N° 2359/93, y municipal ([[Ushuaia]]) por decreto N° 980/93, cumpliendo funciones de patrullaje marítimo basada en Ushuaia. Su velocidad máxima es de 10 nudos.
+
+En el anverso del billete de cien [[Peso Ley 18.188|pesos ley 18.188]], vigente de 1970 a 1983, aparece la lancha ''Surubí'' en la [[bahía de Ushuaia]].<ref>{{Cita web |url=http://www.ara.mil.ar/pag.asp?idItem=401 |título=Lancha Patrullera Clase "Zurubí" |fechaacceso=14 de mayo de 2011 |urlarchivo=https://web.archive.org/web/20110621233130/http://www.ara.mil.ar/pag.asp?idItem=401 |fechaarchivo=21 de junio de 2011 }}</ref>
+
+== Su nombre ==
+Es el primer buque de la Armada Argentina que lleva el nombre de este pez de los ríos de [[Argentina]] (el [[Pseudoplatystoma|surubí]]).
+
+== Actualidad ==
+Además de sus funciones de patrullaje en el Canal de Beagle, realiza paseos institucionales y apoyo a regatas.
+
+Desde 2009, la lancha ''Surubí'' tiene la particularidad de ser comandada por personal de sexo femenino, siendo el primer caso el correspondiente a la guardiamarina Bibbó.<ref>{{cita web |url=http://www.gacetamarinera.com.ar/nota.asp?idNota=812&idSec=12 |título=Copia archivada |fechaacceso=20 de febrero de 2016 |urlarchivo=https://web.archive.org/web/20160301050901/http://www.gacetamarinera.com.ar/nota.asp?idNota=812&idSec=12 |fechaarchivo=1 de marzo de 2016 }} Gaceta Marinera</ref>
+
+== Referencias ==
+{{listaref}}
+
+{{Control de autoridades}}
+[[Categoría:Buques de guerra de Argentina en servicio|Surubi]]
+[[Categoría:Patrulleros de Argentina|Surubi]]
+[[Categoría:Agrupación Lanchas Rápidas]]
+[[Categoría:Barcos construidos en Argentina]]

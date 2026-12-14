@@ -1,0 +1,55 @@
+# ARA Concepción del Uruguay (P-64)
+# https://es.wikipedia.org/wiki/ARA_Concepci%C3%B3n_del_Uruguay_(P-64)
+{{Ficha de barco
+| nombre = ARA Concepción del Uruguay (P-64)
+| imagen = 
+| titulo = 
+| tamaño = 
+| banderas = {{bandera|Argentina|naval|tamaño=48px}}
+| astillero = [[Israel Aircraft Industries|IAI]] Ramta
+| clase = [[Clase Dabur|Dabur]]
+| tipo = Lancha rápida
+| operador = no
+| ordenado = 
+| iniciado = 
+| botado = 
+| asignado = 23 de abril de 1979 {{small|(afirmación de pabellón)}}
+| destino = En servicio en la Agrupación Lanchas Rápidas APLA, [[Base Naval Ushuaia]]
+| desplazamiento = 39 [[tonelada|t]] a plena carga
+| sensores = Radar Decca 101
+| eslora = 19,8 [[metro|m]]
+| manga = 5,5 m
+| calado = 1,8 m
+| armamento =  •2 ametralladoras Oerlikon 20 mm<br />•2 ametralladoras MGS 12.7 mm
+| propulsión = •2 motores GM 12 V-71 TA diésel<br />•2 hélices
+| potencia = 840 [[caballo de vapor|CV]]
+| velocidad = 19 [[nudo (unidad)|nudos]]
+| autonomía = 450 [[milla náutica|millas]] náuticas a 20 nudos
+| tripulación = 8 hombres
+}}
+La lancha '''ARA Concepción del Uruguay (P-64)''' es una de las cuatro lanchas de la [[clase Dabur]] de la [[Armada Argentina|marina de guerra de Argentina]]. Fue asignada en 1979 y es parte de la [[Agrupación Lanchas Rápidas]] con apostadero en la [[Base Naval Ushuaia|base naval de Ushuaia]].
+
+== Construcción y servicio operativo ==
+Fue construida por [[Israel Aircraft Industries]] (IAI)<ref>{{Cita web|url=https://www.histarmar.com.ar/Armada%20Argentina/ArmadaHoy/Baradero.htm|título=Lanchas Patrulleras Rápidas Clase A.R.A. "Baradero"|sitioweb=www.histarmar.com.ar}}</ref> siendo asignada en 1979.<ref name=ara /> Su nombre ARA ''Concepción del Uruguay'' honra a la ciudad de [[Concepción del Uruguay]], [[provincia de Entre Ríos]].<ref name=ara>{{Cita web|url=https://www.argentina.gob.ar/armada/superficie/unidades/lanchas-rapidas/lancha-patrullera-rapida-ara-concepcion-del-uruguay-p-64|título=Lancha Patrullera Rápida ARA "Concepción del Uruguay" (P-64)|sitioweb=www.argentina.gob.ar}}</ref>
+
+En 1978, tras un breve paso por el Área Naval Fluvial y, por las tensiones con [[Chile]], fue trasladada en el transcurso del mismo año a la ciudad de [[Ushuaia]], perteneciente al Área Naval Austral, en donde opera patrullando los canales e islas de la zona.
+
+=== ONUCA ===
+Desde 1990 hasta 1992 participó, junto a sus tres gemelas y un destacamento de Sanidad Naval, de la misión [[ONUCA]] de [[Naciones Unidas]] en el [[Golfo de Fonseca]], con comando general en [[Tegucigalpa]] y puerto sede en San Lorenzo, próximo a [[Departamento de Choluteca|Choluteca]]. Fue transportada hasta la zona de operaciones por el transporte [[ARA Canal Beagle (B-3)]] y regresada por el transporte [[ARA Bahía San Blas (B-4)]]. La misión consistió en el control de la evolución del proceso de paz a través de los diferentes afluentes de agua de esa zona geográfica, para ello las unidades argentinas se presentaron pintadas de blanco y sin armamento.
+
+=== Década de 2010 ===
+Las actividades operativas son variadas. La participación en ejercicios conjuntos y combinados es constante, manteniendo el adiestramiento de sus tripulaciones en una difícil área como lo es la de los canales fueguinos.<ref>{{cita web |url=http://www.gacetamarinera.com.ar/nota.asp?idNota=2198&idSec=7 |título=Copia archivada |fechaacceso=3 de diciembre de 2011 |urlarchivo=https://web.archive.org/web/20100921175929/http://www.gacetamarinera.com.ar/nota.asp?idNota=2198&idSec=7 |fechaarchivo=21 de septiembre de 2010 }}</ref> Además, es frecuente que la unidad colabore en el relevamiento y reaprovisionamiento de los puestos de vigilancia y control de tránsito marítimo en la [[Isla de los Estados]] y el [[Canal de Beagle]].
+== Véase también ==
+* [[Clase Intrépida]]
+* [[Anexo:Buques de guerra de Argentina]]
+== Referencias ==
+{{listaref}}
+== Enlaces externos ==
+* [https://web.archive.org/web/20110621233156/http://www.ara.mil.ar/pag.asp?idItem=287 Sitio Oficial Armada Argentina]
+{{ORDENAR:Concepcion Uruguay}}
+{{Control de autoridades}}
+[[Categoría:Patrulleros de la clase Dabur de Argentina]]
+[[Categoría:Buques de guerra de Argentina en servicio]]
+[[Categoría:Agrupación Lanchas Rápidas]]
+[[Categoría:Barcos de 1979]]
+[[Categoría:Barcos construidos en Israel]]

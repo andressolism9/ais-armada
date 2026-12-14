@@ -1,0 +1,54 @@
+# ARA Bahía Agradable (A-23)
+# https://es.wikipedia.org/wiki/ARA_Bah%C3%ADa_Agradable_(A-23)
+{{Ficha de barco
+| nombre = ARA ''Bahía Agradable'' (A-23)
+| imagen =
+| titulo =
+| tamaño =
+| banderas = {{bandera|Rusia|tamaño=48px}} - {{bandera|Argentina|naval|tamaño=48px}}
+| astillero = [[Szczecin Shipyard]], [[Szczecin]], {{bandera2|Polonia}}
+| clase = 
+| tipo = [[Buque remolcador]] - aviso
+| ordenado = 
+| iniciado = 1990
+| botado = 
+| asignado = {{bandera|Argentina}} 5 de diciembre de 2015
+| baja ={{bandera|Rusia}} 2014
+| destino = [[Base Naval Mar del Plata]]
+| desplazamiento = 2.700 tb
+| eslora = 81,37m
+| manga = 16,3m
+| calado = 5,2&nbsp;m 
+|armamento = sin armamento 
+| propulsion =  2 motores Sulzer x 3.600 hp c/u (Potencia total 7.200 hp), 2 hélices propulsora junto con 2 hélices de maniobra en proa 
+| tripulacion = 30 personas
+| velocidad = 15 nudos 
+}}
+El '''ARA Bahía Agradable (A-23)''', ex '''Tumcha''', ex '''Neftegaz 71''', es un [[Aviso (buque)|aviso]] de la [[Armada Argentina]] de la clase ''Project V92/I mod. Neftegaz'', que originalmente se usó para exploración de gas y petróleo en [[Rusia]]. En la [[Argentina]], cumplirá funciones de patrullaje y abastecimiento de las naves que se dirijan a las bases científicas de la [[Antártida]]. Fue entregado a la Armada en diciembre de 2015.<ref name=lanac>{{cita web |url=http://www.lanacion.com.ar/1851821-llegaron-a-buenos-aires-cuatro-buques-de-origen-ruso-para-la-armada |título=Llegaron a Buenos Aires cuatro buques de origen ruso para la Armada |editorial=[[La Nación (Argentina)]] |fecha=5 de diciembre de 2015 |fechaacceso=6 de diciembre de 2015 |fechaarchivo=29 de diciembre de 2017 |urlarchivo=https://web.archive.org/web/20171229135805/http://www.lanacion.com.ar/1851821-llegaron-a-buenos-aires-cuatro-buques-de-origen-ruso-para-la-armada |deadurl=yes }}</ref><ref name=minuto>{{cita web |url=http://www.minutouno.com/notas/1457503-la-armada-incorporo-buques-rusos-que-seran-destinados-la-antartida |título=La Armada incorporó buques rusos que serán destinados a la Antártida |editorial=Minuto Uno |fecha=5 de diciembre de 2015}}</ref>
+
+==Servicio operativo==
+===Argentina===
+Fueron adquiridos por el gobierno argentino en 2014 tras un acuerdo con el gobierno ruso y una empresa estatal rusa con el [[Ministerio de Defensa (Argentina)|ministerio de Defensa]] argentino, que llevó a la adquisición del ARA ''Bahía Agradable'', junto con los actuales ''[[ARA Islas Malvinas]]'', ''[[ARA Puerto Argentino]]'' y ''[[ARA Estrecho de San Carlos]]''.<ref name=lanac/><ref name=minuto/>
+
+Su principal función, junto con los otros buques de la clase, serán funciones de patrullaje, funciones [[Búsqueda y rescate|SAR]], remolque de buques hundidos y salvamento, científicas, entre otras. Los cuatro avisos, además, son buques polares preparados para desplazar hielo, lo que les permite navegar en la Antártida. Entre otras tareas, también pueden asistir a plataformas marítimas y abastecerlas con combustible y agua potable, pueden remolcar buques en mar y en la Antártida, y asistir en incendios.<ref name=lanac/><ref name=minuto/>
+
+La transacción se llevó a cabo por cerca de 10 millones de dólares. Los buques fueron trasladados durante 45 días desde los puertos rusos de [[Múrmansk]] y [[Arcángel]] hasta [[Buenos Aires]], con marineros de ambos países, haciendo escala en [[San Salvador de Bahía]]. Se recorrieron alrededor de 16.000 kilómetros, participando 30 tripulantes en cada buque.<ref name=lanac/><ref name=minuto/>
+
+Los tripulantes argentinos permanecieron dos meses en Rusia alistando los buques y recibiendo entrenamiento de los operadores rusos, quienes viajaron a la Argentina para continuar con las tareas de adiestramiento. Uno de los cuatro buques fue asignado a la [[Base Naval Ushuaia]] en la [[provincia de Tierra del Fuego, Antártida e Islas del Atlántico Sur]], dos a la [[Base Naval Puerto Belgrano]] y la cuarta a la [[Base Naval Mar del Plata]], ambas en la [[provincia de Buenos Aires]].<ref name=minuto/><ref>{{cita web |url=http://www.clarin.com/politica/Armada-Rusia-destructor-Trinidad-Malvinas_0_1487851453.html |título=La Armada incorpora dos navíos comprados a Rusia y reflota el "Trinidad", que participó en Malvinas |editorial=[[Diario Clarín]] |fecha=18 de diciembre de 2015 |fechaacceso=19 de diciembre de 2015 |fechaarchivo=31 de diciembre de 2015 |urlarchivo=https://web.archive.org/web/20151231142021/http://www.clarin.com/politica/Armada-Rusia-destructor-Trinidad-Malvinas_0_1487851453.html |deadurl=yes }}</ref>
+
+== Características ==
+Tiene una capacidad de 2.723 toneladas y una cubierta para transporte de material de 414 [[metro cuadrado|m²]] equipada con una grúa hidráulica. Su propulsión está compuesta por dos motores diésel. Maniobra a través de dos hélices de paso variable en popa y en proa. Tiene una autonomía de 40 días navegando a 12 nudos de velocidad. Será dotada de cañones Bofors como armamento.<ref name=lanac/><ref name=minuto/>
+
+==Nombre==
+Recibe su nombre por [[Bahía Agradable]], en las [[Islas Malvinas]], archipiélago del Atlántico Sur, ocupados por el [[Reino Unido]], el cual la Argentina reclama soberanía. Allí ocurrió el combate aéronaval más importante de la Fuerza Aérea Argentina de la gesta del Atlántico Sur, efectuado ante un desembarco británico el 8 de junio de 1982 en la [[Guerra de las Malvinas]].<ref>{{cita web |url=http://www.gacetamarinera.com.ar/nota.asp?idNota=10758&idSec=7 |título=Los avisos incorporados a la Armada |editorial=Gaceta Marinera |fecha=5 de diciembre de 2015 |urlarchivo=https://web.archive.org/web/20151208071441/http://www.gacetamarinera.com.ar/nota.asp?idNota=10758&idSec=7 |fechaarchivo=8 de diciembre de 2015 }}</ref>
+
+==Referencias==
+{{listaref}}
+
+== Enlaces externos ==
+* {{cita web |url=http://www.gacetamarinera.com.ar/nota.asp?idNota=10759 |título=Llegaron los cuatro avisos para la Armada Argentina |editorial=Gaceta Marinera |sitioweb=gacetamarinera.com.ar |autor=Armada Argentina |fecha=5 de diciembre de 2015 |urlarchivo=https://web.archive.org/web/20160305010827/http://www.gacetamarinera.com.ar/nota.asp?idNota=10759 |fechaarchivo=5 de marzo de 2016 }}
+
+{{Control de autoridades}}
+[[Categoría:Buques de guerra de Argentina en servicio|Bahía Agradable]]
+[[Categoría:Presidencia de Cristina Fernández de Kirchner]]
+[[Categoría:Buques clase Neftegaz de Argentina]]

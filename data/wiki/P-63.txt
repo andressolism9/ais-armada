@@ -1,0 +1,55 @@
+# ARA Clorinda (P-63)
+# https://es.wikipedia.org/wiki/ARA_Clorinda_(P-63)
+{{Ficha de barco
+| nombre = ARA Clorinda (P-63)
+| imagen = 
+| titulo = 
+| tamaño = 
+| banderas = {{bandera|Argentina|naval|tamaño=48px}}
+| astillero = Israel Aircraft Industries división Ramta
+| clase =  [[Lancha rápida]] [[Clase Dabur]]
+| ordenado = 
+| iniciado = 
+| botado = 
+| asignado = 1978 
+| destino = En servicio en la Agrupación Lanchas Rápidas APLA, [[Base Naval Ushuaia]]
+| desplazamiento = 39&nbsp;[[tonelada|t]] a plena carga
+| sensores = Radar Decca 101
+| eslora = 19,8&nbsp;[[metro|m]]
+| manga = 5,5&nbsp;m
+| calado = 1,8&nbsp;m
+| armamento =• 2 cañones automáticos Oerlikon 20&nbsp;mm<br />• 4 ametralladoras MGS 12,7&nbsp;mm
+| propulsión =• 2 motores GM 12 V-71 TA diésel<br />•2 hélices
+| potencia = 840&nbsp;[[caballo de vapor|CV]]
+| velocidad = 19&nbsp;[[nudo (unidad)|nudos]]
+| autonomía = 450&nbsp;[[milla náutica|millas]] náuticas a 20&nbsp;nudos
+| tripulación = 9 hombres
+}}
+La '''ARA ''Clorinda'' (P-63)''' es una de las cuatro lanchas de la [[clase Dabur]] de la [[Armada Argentina|marina de guerra de Argentina]]. Fue asignada en 1979 y es parte de la [[Agrupación Lanchas Rápidas]] con apostadero en la [[Base Naval Ushuaia|base naval de Ushuaia]].
+
+== Construcción y servicio operativo ==
+Fue construida en [[Israel]] siendo asignada en 1979. Su nombre ARA ''Clorinda'' representa a la ciudad de [[Clorinda (ciudad)|Clorinda]], [[provincia de Formosa]].
+
+En 1978, tras un breve paso por el Área Naval Fluvial y, por las tensiones con [[Chile]], fue trasladada en el transcurso del mismo año a la ciudad de [[Ushuaia]], perteneciente al Área Naval Austral, en donde opera patrullando los canales e islas de la zona.
+
+=== ONUCA ===
+Desde 1990 hasta 1992 participó, junto a sus tres gemelas y un destacamento de Sanidad Naval, de la misión [[ONUCA]] de [[Naciones Unidas]] en el [[Golfo de Fonseca]], con comando general en [[Tegucigalpa]] y puerto sede en San Lorenzo, próximo a [[Departamento de Choluteca|Choluteca]]. Fue transportada hasta la zona de operaciones por el transporte {{ARA|Canal Beagle|B-3}} y regresada por el transporte {{ARA|Bahía San Blas|B-4}}. La misión consistió en el control de la evolución del proceso de paz a través de los diferentes afluentes de agua de esa zona geográfica, para ello las unidades argentinas se presentaron pintadas de blanco y sin armamento.
+
+=== Década de 2010 ===
+Las actividades operativas son variadas. La participación en ejercicios conjuntos y combinados es constante, manteniendo el adiestramiento de sus tripulaciones en una difícil área como lo es la de los canales fueguinos. Además, es frecuente que la unidad colabore en el relevamiento y reaprovisionamiento de los puestos de vigilancia y control de tránsito marítimo en la [[Isla de los Estados]] y el [[Canal de Beagle]].<ref>{{cita web |url=http://www.gacetamarinera.com.ar/nota.asp?idNota=2911&idSec=7 |título=Copia archivada |fechaacceso=3 de diciembre de 2011 |urlarchivo=https://web.archive.org/web/20110513173245/http://www.gacetamarinera.com.ar/nota.asp?idNota=2911&idSec=7 |fechaarchivo=13 de mayo de 2011 }}</ref>
+
+En 2010 y 2011 brindó apoyo a las regatas ''Día de la Armada'', consistente en acompañamiento, control y guardia SAR.<ref>{{cita web |url=http://www.gacetamarinera.com.ar/nota.asp?idNota=1907&idSec=7 |título=Copia archivada |fechaacceso=3 de diciembre de 2011 |urlarchivo=https://web.archive.org/web/20100524045235/http://www.gacetamarinera.com.ar/nota.asp?idNota=1907&idSec=7 |fechaarchivo=24 de mayo de 2010 }}</ref><ref>{{cita web |url=http://www.gacetamarinera.com.ar/nota.asp?idNota=2980 |título=Copia archivada |fechaacceso=3 de diciembre de 2011 |urlarchivo=https://web.archive.org/web/20160305012130/http://www.gacetamarinera.com.ar/nota.asp?idNota=2980 |fechaarchivo=5 de marzo de 2016 }}</ref>
+== Véase también ==
+* [[Clase Intrépida]]
+* [[Anexo:Buques de guerra de Argentina]]
+== Referencias ==
+{{listaref}}
+== Enlaces externos ==
+* [https://web.archive.org/web/20110621233156/http://www.ara.mil.ar/pag.asp?idItem=287 Sitio Oficial Armada Argentina]
+{{ORDENAR:Clorinda}}
+{{Control de autoridades}}
+[[Categoría:Patrulleros de la clase Dabur de Argentina]]
+[[Categoría:Buques de guerra de Argentina en servicio]]
+[[Categoría:Agrupación Lanchas Rápidas]]
+[[Categoría:Barcos de 1979]]
+[[Categoría:Barcos construidos en Israel]]

@@ -1,0 +1,60 @@
+# ARA Punta Alta (Q-63)
+# https://es.wikipedia.org/wiki/ARA_Punta_Alta_(Q-63)
+{{Ficha de barco
+| nombre = ARA Punta Alta (Q-63)<br>USCG Red Birch (WLM 687)
+| imagen= ARA Punta Alta (33866567363) (cropped).jpg
+| banderas = [[Archivo:Ensign of the United States Coast Guard.svg|48px]] [[Archivo:Naval jack of Argentina.svg|48px|Argentina]]
+| astillero = [[United States Coast Guard Yard]] ([[Baltimore]], [[Maryland]], [[Estados Unidos]])
+| clase = [[Clase Red|Red]]
+|autorizado  = 
+|iniciado    = 
+|botado      = 1964
+|asignado    = {{bandera|Estados Unidos}} 1964<br>{{bandera|Argentina}} 9 de julio de 1998
+|baja        = {{bandera|Estados Unidos}} 2000
+|destino     = En servicio, asignado al Comando de la Capitanía de Puerto con asiento en la [[Base Naval Puerto Belgrano]]
+| desplazamiento = 525&nbsp;t
+| eslora = 49,05&nbsp;m
+| manga = 10&nbsp;m
+| calado = 2&nbsp;m
+| propulsion = 2 Motores Caterpilar D398<br>• 2hélices de paso controlable<br>• hélices de proa<br>•Dos Palas de Timón
+| potencia = 2&nbsp;×&nbsp;900&nbsp;HP 
+| velocidad = 12,6&nbsp;nudos
+| tripulación = 31&nbsp;personas
+| generadores = 2 GM diesel de 100&nbsp;kW c/u
+| capacidad de grúas = 2 ganchos (10 Tn y 5 Tn)
+| notas = 1 Lancha casco de aluminio equipada con: Equipo de Comunicaciones - Sonda - Motor de 130 HP.
+}}
+
+El multipropósito '''ARA Punta Alta (Q-63)''' ('''MPPA''') es un [[Buque balizador|balizador]] costero [[clase Red]] botado originalmente como '''USCG Red Birch (WLM-687)''' para la [[Guardia Costera de Estados Unidos]]. Fue incorporado por la [[Armada Argentina]] el 9 de julio de 1998 y se halla asignado al Comando de la Capitanía de Puerto con asiento en la [[Base Naval Puerto Belgrano]].
+
+== Historia ==
+=== Estados Unidos ===
+El USCGC Red Birch (WLM-687) fue construido por el [[United States Coast Guard Yard|Coast Guard Yard]] a principios de la década de 1970. Era el último de una serie de las cinco unidades [[clase Red]].<ref>{{Cita libro|título=Jane's Fighting Ships 1981-82|año=1981|editorial=Jane's Publishing Limited Company|isbn=0-7106-0728-8|página=707|idioma=en|apellido-editor=Moore|nombre-editor=John}}</ref> Desde su botadura en 1964, se encargó del mantenimiento de las vías navegables de los puertos de [[Bahía de San Francisco|San Francisco]], San Pablo, la [[bahía de Suisun]] y el área de los ríos de San Joaquín.<ref>{{cita web |url=http://www.gacetamarinera.com.ar/nota.asp?idNota=3226&idSec=7 |título=Copia archivada |fechaacceso=19 de julio de 2011 |urlarchivo=https://web.archive.org/web/20110914054008/http://www.gacetamarinera.com.ar/nota.asp?idNota=3226&idSec=7 |fechaarchivo=14 de septiembre de 2011 }}</ref>
+
+=== Argentina ===
+Fue incorporado por la [[Armada Argentina]] en 2000 como «ARA Punta Alta (Q-63)», junto a los [[ARA Ciudad de Rosario (Q-62)|ARA Ciudad de Rosario]] y [[ARA Ciudad de Zárate (Q-61)|ARA Ciudad de Zárate]]. Pertenece al [[Comando Naval Anfibio y Logístico]], el cual depende del [[Comando de Adiestramiento y Alistamiento de la Armada]]. Tiene su asiento en la [[Base Naval Puerto Belgrano]]. Cuenta con capacidad de romper ''packs'' de hielo de hasta 60 cm de espesor, pudiendo abrir brechas navegables.
+
+En 2006, formó parte de la etapa anfibia del ejercicio combinado [[Fraterno]], junto a unidades de la [[Marina de Brasil]].
+
+En 2008, se ocupó de trasladar en navegación la imagen de la [[Virgen de Luján]] desde Puerto Belgrano hasta [[Ingeniero White]] (Bahía Blanca), durante su peregrinación nacional.<ref>{{cita web |url=http://www.gacetamarinera.com.ar/nota.asp?idNota=171&idSec=7 |título=Copia archivada |fechaacceso=24 de mayo de 2011 |urlarchivo=https://web.archive.org/web/20080526132128/http://www.gacetamarinera.com.ar/nota.asp?idNota=171&idSec=7 |fechaarchivo=26 de mayo de 2008 }}</ref>
+
+Las actividades operativas son variadas. La participación en ejercicios conjuntos y combinados es constante. Además, la unidad efectúa tareas de balizamiento en torno a [[Puerto Belgrano]] y [[Bahía Blanca]], así como el mantenimiento integral del canal de acceso a estos puertos (más de 70 millas náuticas de longitud).
+
+En 2010, brindó apoyo a la regata ''Américo Vespucci'', efectuada en [[Puerto Belgrano]].<ref>{{cita web |url=http://www.gacetamarinera.com.ar/nota.asp?idNota=2348&idSec=7 |título=Copia archivada |fechaacceso=24 de mayo de 2011 |urlarchivo=https://web.archive.org/web/20101103004604/http://www.gacetamarinera.com.ar/nota.asp?idNota=2348&idSec=7 |fechaarchivo=3 de noviembre de 2010 }}</ref>
+
+Durante noviembre y diciembre de 2013, contribuyó a las tareas de muestreo de aguas en colaboración con el Instituto Argentino de [[Oceanografía]] y el [[CONICET]].<ref>{{cita web |url=http://www.gacetamarinera.com.ar/nota.asp?idNota=6086&idSec=7 |título=Copia archivada |fechaacceso=1 de abril de 2015 |urlarchivo=https://web.archive.org/web/20150402104655/http://www.gacetamarinera.com.ar/nota.asp?idNota=6086&idSec=7 |fechaarchivo=2 de abril de 2015 }}</ref>
+
+Tanto en diciembre de 2011 como junio de 2014, personal del [[Batallón Antiaéreo]] de la [[Infantería de Marina (Argentina)|Infantería de Marina]] disparó desde la unidad un misil [[RBS-70]] como parte de su adiestramiento.<ref>{{cita web |url=http://www.gacetamarinera.com.ar/nota.asp?idNota=3671&idSec=7 |título=Copia archivada |fechaacceso=17 de diciembre de 2011 |urlarchivo=https://web.archive.org/web/20150402153239/http://www.gacetamarinera.com.ar/nota.asp?idNota=3671&idSec=7 |fechaarchivo=2 de abril de 2015 }}</ref><ref>{{cita web |url=http://www.gacetamarinera.com.ar/nota.asp?idNota=6812 |título=Copia archivada |fechaacceso=1 de abril de 2015 |urlarchivo=https://web.archive.org/web/20150402132834/http://www.gacetamarinera.com.ar/nota.asp?idNota=6812 |fechaarchivo=2 de abril de 2015 }}</ref>
+== Véase también ==
+* [[Anexo:Buques auxiliares de Argentina]]
+== Referencias ==
+{{Listaref}}
+
+== Enlaces externos ==
+{{commonscat|ARA Punta Alta (Q-63)}}
+{{commonscat|687 Red Birch (ship, 1965)|Red Birch}}
+* [https://www.argentina.gob.ar/armada Sitio de la Armada Argentina]
+{{Control de autoridades}}
+{{ORDENAR:Punta Alta}}
+[[Categoría:Buques de guerra de Argentina en servicio]]
+[[Categoría:Balizadores de la clase Red de Argentina]]

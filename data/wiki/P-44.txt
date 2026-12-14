@@ -1,0 +1,86 @@
+# ARA Parker (P-44)
+# https://es.wikipedia.org/wiki/ARA_Parker_(P-44)
+{{Ficha de barco
+|nombre    = ARA Parker (P-44)
+|imagen    = P44ARAParker.jpg
+|título    = La corbeta ARA Parker el [[Apostadero Naval Buenos Aires]]
+|tamaño    = 
+|banderas  = {{Bandera|Argentina|naval|tamaño=48px}}
+|astillero = [[Astilleros y Fábricas Navales del Estado|AFNE]] [[Astillero Río Santiago|Río Santiago]] ([[Ensenada (Argentina)|Ensenada]], Argentina)
+|clase     = [[MEKO 140]]
+|tipo      = [[Corbeta]]
+|autorizado= 1 de agosto de 1979
+|iniciado  = 
+|botado    = 30 de mayo de 1984
+|asignado  = 2 de abril de 1990 (afirmación del pabellón argentino)<br>17 de abril de 1990 (incorporación a la [[Flota de Mar]])
+|baja      = 
+|destino   = Fuera de servicio, amarrada y desarmada en [[Tandanor]], [[Buenos Aires]]
+|desplazamiento = 1790&nbsp;t<ref name=histarmar>{{cita web|título=Destructores Clase A.R.A. "Espora " (Meko 140)|url=http://www.histarmar.com.ar/Armada%20Argentina/ArmadaHoy/ParkerMeko140.htm|obra=Historia y Arqueología Marítima|fechaacceso=29 de marzo de 2019|formato=HTM}}</ref>
+|eslora    = 91,2&nbsp;m<ref name=histarmar />
+|manga     = 11,1&nbsp;m<ref name=histarmar />
+|calado    = 4,5&nbsp;m<ref name=histarmar />
+|propulsión= 2 motores Semt-Pielstick 16 PC2-5 V 400 diésel<ref name=histarmar /><br>2 hélices<ref name=histarmar />
+|potencia  = 20&nbsp;400&nbsp;hp<ref name=histarmar />
+|velocidad = 27 [[Nudo (unidad)|nudos]]<ref name=histarmar />
+|sensores  = Radar de búsqueda aire/superficie y control de helicópteros Signaal DA05 con IFF<ref name=histarmar /><br>Radar de navegación Decca TM 1226<ref name=histarmar /><br>Radar de control de tiro Signaal WM2<ref name=histarmar /><br>Sonar Atlas Electronik ASO 4<ref name=histarmar />
+|armamento = 1 cañón compacto y automático Otto Melara 76&nbsp;mm<ref name=histarmar /><br>4 cañones [[Bofors 40&nbsp;mm]]<ref name=histarmar /><br>2 ametralladoras MGS 12,7&nbsp;mm<ref name=histarmar /><br>4 misiles [[MBDA Exocet|Exocet MM&nbsp;38]]<ref name=histarmar /><br>2 tubos lanzatorpedos triples ILAS para torpedos antisubmarinos Whitehead AS-244<ref name=histarmar />
+|tripulación = 100 personas<ref name=histarmar />
+|aeronaves = 1 helicóptero [[Airbus Helicopters Fennec|Fennec]]<ref name=histarmar />
+|equipamiento_aeronaves = 
+|autonomía = 4000&nbsp;[[Milla náutica|nmi]] a 18 nudos<ref name=histarmar />
+|omi         = 
+|mmsi        = 
+|indicativo_llamada = 
+|notas     = 
+}}
+La corbeta '''ARA Parker (P-44)''' ('''COPA''') es una [[corbeta]] multipropósito [[MEKO 140]] de la [[Armada Argentina]] construida en el [[Astillero Río Santiago]] (del [[Astilleros y Fábricas Navales del Estado|AFNE]]), situado en [[Ensenada]], [[Argentina]], con licencia y materiales provistos por el astillero [[Blohm + Voss]] de [[Alemania Occidental]]. Fue el primer buque de la serie en ser equipado con un [[hangar]] telescópico para el [[helicóptero]].
+
+== Historia ==
+La construcción de la ARA Parker fue autorizada por el [[decreto]] N.º&nbsp;2310/79 del 1 de agosto de 1979. La corbeta Parker fue botada el 30 de marzo de 1984 siendo su madrina la entonces [[Primera Dama de Argentina|primera dama de la Nación]], [[María Lorenza Barreneche]] de [[Raúl Alfonsín|Alfonsín]]. Se incorporó a la 2.ª División de Corbetas de la Flota de Mar el 17 de marzo de 1990. Recibió su Pabellón de Guerra ese mismo día, donado por la Delegación Rosario del Círculo de Egresados de la Escuela de Defensa Nacional. El buque apadrina a la Escuela N.º&nbsp;4 «[[Juan B. Alberdi]]» de Juan Pradere.
+
+== Servicio operativo ==
+
+Desde su incorporación a la [[2.ª División de Corbetas]], actual [[División de Corbetas]], participa en las ejercitaciones con el resto de los buques de la Flota de Mar, la [[División Patrullado Marítimo]], la Fuerza de Submarinos y aviones y helicópteros de la Aviación Naval. También ha tomado parte en numerosas operaciones navales con unidades de otros países.
+
+En 1997, representó, junto con su gemela [[ARA Rosales (P-42)|ARA Rosales]], a la [[Armada Argentina]] en la Parada Naval por el 75.º aniversario de la Armada Sudafricana, realizado en [[Ciudad del Cabo]], aprovechando el viaje para también realizar el ejercicio [[Atlasur]].<ref>{{cita noticia|título=La Armada participará en ejercicios conjuntos|url=https://www.lanacion.com.ar/politica/la-armada-participara-en-ejercicios-conjuntos-nid64056|fechaacceso=29 de marzo de 2019|obra=La Nación|fecha=21 de febrero de 1997}}</ref>
+
+Se alistó para intervenir en operaciones de combate en el [[golfo Pérsico]] en 1998 junto al destructor [[ARA La Argentina (D-11)|ARA La Argentina]], ante una eventual segunda intervención contra el régimen de [[Sadam Huseín]] debido a las tensiones de ese año; finalmente, este despliegue no se produjo.<ref>{{cita noticia|título=Los buques argentinos llevarán todas sus armas|url=https://www.lanacion.com.ar/politica/los-buques-argentinos-llevaran-todas-sus-armas-nid88359|fechaacceso=29 de marzo de 2019|obra=La Nación|fecha=19 de febrero de 1988}}</ref>
+
+A fines de 1998, representó a la Armada Argentina en la feria [[Exponaval]] de [[Valparaíso]], la cual se realizó por primera vez en ese momento.<ref>{{cita noticia|título=Ejercicio naval combinado en aguas chilenas|url=https://www.lanacion.com.ar/politica/ejercicio-naval-combinado-en-aguas-chilenas-nid117396|fechaacceso=29 de marzo de 2019|obra=La Nación|fecha=10 de noviembre de 1998}}</ref>
+
+En 1999, formó parte del primer ejercicio combinado con el [[Reino Unido]] luego de la [[guerra de las Malvinas]], denominado Millenium.<ref>{{cita noticia|título=Malvinas: habrá un monumento a los argentinos|url=https://www.lanacion.com.ar/politica/malvinas-habra-un-monumento-a-los-argentinos-nid159659|fechaacceso=29 de marzo de 2019|obra=La Nación|fecha=2 de noviembre de 1999}}</ref> La unidad volvió a participar del ejercicio combinado [[Atlasur]] en [[Brasil]] ese año.
+
+En el año 2004, junto a su gemela, la ARA Rosales, realizó el Viaje de Instrucción de los Cadetes de la Escuela Naval, ya que la [[ARA Libertad (Q-2)|ARA Libertad]] se encontraba en un proceso de modernización de media vida.<ref>{{cita web|título=Recordaron la afirmación del pabellón en la corbeta “Parker”|url=http://www.gacetamarinera.com.ar/nota.asp?idNota=1783|obra=Gaceta Marinera|editorial=Armada Argentina|fecha=19 de abril de 2010|fechaacceso=25 de mayo de 2011|urlarchivo=https://web.archive.org/web/20131021090824/http://www.gacetamarinera.com.ar/nota.asp?idNota=1783|fechaarchivo=21 de octubre de 2013}}</ref>
+
+Integró la edición 2006, del ejercicio [[Fraterno]], junto a la [[Marina de Brasil]].
+
+=== Década de 2010 ===
+Las actividades operativas son variadas. La participación en ejercicios conjuntos y combinados es constante, realizando despliegues en diferentes puntos del [[mar argentino]] y del extranjero.
+
+En octubre de 2014, fue comisionada para buscar en aguas del Brasil al velero argentino ''Tunante II'', perdido luego de una fuerte tormenta mientras navegaba hacia Río de Janeiro.<ref>{{cita web|título=Se desarrolla el primer ejercicio anfibio del año|url=http://www.gacetamarinera.com.ar/nota.asp?idNota=1806&idSec=7|obra=Gaceta Marinera|editorial=Armada Argentina|fecha=27 de abril de 2010|fechaacceso=29 de marzo de 2019|urlarchivo=https://web.archive.org/web/20100501040631/http://www.gacetamarinera.com.ar/nota.asp?idNota=1806&idSec=7|fechaarchivo=1 de mayo de 2010}}</ref><ref>{{cita web|título=La corbeta “Parker” zarpó a Brasil para participar del ejercicio Fraterno 29|url=http://www.gacetamarinera.com.ar/nota.asp?idNota=2949|obra=Gaceta Marinera|editorial=Armada Argentina|fecha=7 de mayo de 2011|fechaacceso=29 de marzo de 2019|urlarchivo=https://web.archive.org/web/20141022175717/http://www.gacetamarinera.com.ar/nota.asp?idNota=2949|fechaarchivo=22 de octubre de 2014}}</ref><ref>{{cita web|título=Finalizó la fase de adiestramiento Phoenix II|url=http://www.gacetamarinera.com.ar/nota.asp?idNota=3311|obra=Gaceta Marinera|editorial=Armada Argentina|fecha=29 de agosto de 2011|fechaacceso=29 de marzo de 2019|urlarchivo=https://web.archive.org/web/20141022175617/http://www.gacetamarinera.com.ar/nota.asp?idNota=3311|fechaarchivo=22 de octubre de 2014}}</ref><ref>{{cita web|título=Adiestramiento en tácticas|url=http://www.gacetamarinera.com.ar/nota.asp?idNota=3154|obra=Gaceta Marinera|editorial=Armada Argentina|fecha=1 de julio de 2014|fechaacceso=29 de marzo de 2019|urlarchivo=https://web.archive.org/web/20141022174716/http://www.gacetamarinera.com.ar/nota.asp?idNota=3154|fechaarchivo=22 de octubre de 2014}}</ref>
+
+=== Década de 2020 ===
+El gobierno argentino aprobó, a través de la Decisión Administrativa 1213/2021, la contratación del Astillero [[Tandanor]], por parte de la Armada Argentina, para la conversión, reparación y modernización integral de la Corbeta, se modificará a la misma para realizar trabajos de patrulla marítima, removiendo los lanzadores de misiles MM38 Exocet para ubicar una grúa Palfinger Marine PK11001MB y dos botes semirrígidos para interceptar embarcaciones.<ref>{{cita web|título=Argentina aprueba la conversión de la corbeta ARA Parker en patrullera|url=https://www.pucara.org/post/argentina-aprueba-la-conversi%C3%B3n-de-la-corbeta-ara-parker-en-patrullera?fbclid=IwAR3FtoGnYlDWIQuWJYb9IrSn3fFfZvTkPN4B2NuTb7B1AHUzthSZT3D3sJs}}</ref>
+
+Hacia 2025 el proyecto se halla paralizado y la corbeta permanece desarmada en el astillero sin definir destino.<ref>{{Cita web|url=https://www.zona-militar.com/2024/12/03/ara-parker/|título=El proyecto de conversión a patrullero de la corbeta ARA Parker de la Armada Argentina se encontraría totalmente paralizado|fecha=3 de diciembre de 2024|sitioweb=Zona Militar}}</ref>
+
+== Su nombre ==
+
+Es el segundo buque de la [[Armada Argentina]] que lleva el nombre del capitán [[Enrique Guillermo Parker]], capitán de bandera y luego segundo comandante de la Escuadra del almirante [[Guillermo Brown]] en 1826. El primero fue el rastreador [[ARA Parker (M-11)|ARA Parker]] (1938).
+== Véase también ==
+* [[Anexo:Buques de guerra de Argentina]]
+== Referencias ==
+{{listaref}}
+
+== Enlaces externos ==
+* [http://www.histarmar.com.ar/Armada%20Argentina/ArmadaHoy/ParkerMeko140.htm Historia y Arqueología Marítima ARA Parker]
+* [http://www.ara.mil.ar Sitio Oficial Armada Argentina]
+* [http://www.clarin.com/sociedad/tunante-ii-esperanzas-familares_0_1231077151.html Caso del Tunante. Diario Clarín]
+
+{{Control de autoridades}}
+{{ORDENAR:Parker (P-44), ARA}}
+[[Categoría:Corbetas MEKO-140]]
+[[Categoría:Buques de guerra de Argentina en servicio]]
+[[Categoría:División de Corbetas]]
+[[Categoría:Barcos de 1990]]
+[[Categoría:Barcos construidos en Argentina]]

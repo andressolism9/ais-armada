@@ -1,0 +1,69 @@
+# ARA Contraalmirante Cordero (P-54)
+# https://es.wikipedia.org/wiki/ARA_Contraalmirante_Cordero_(P-54)
+{{Ficha de barco
+|nombre=ARA Contraalmirante Cordero (P-54)
+|imagen=
+|tamaño=
+|título=
+|banderas={{Bandera|Argentina|naval|tamaño=48px}}
+|astillero=[[Naval Group]], astillero Kership en [[Concarneau]], Francia
+|clase=[[Clase Gowind|OPV-87]]
+|tipo=[[Buque patrullero|OPV]]
+|autorizado=2018
+|iniciado=
+|botado=10 de mayo de 2021
+|asignado=13 de abril de 2022 (afirmación del Pabellón Nacional)
+|destino=En servicio en la [[División Patrullado Marítimo]] con apostadero en la [[Base Naval Mar del Plata|base naval de Mar del Plata]]
+|desplazamiento=1650 t
+|eslora=87 m
+|manga=13,6 m
+|calado=3,8 m
+|sensores=Sistema de combate Polaris
+Radar de búsqueda de superficie banda L Terma Scanter 6002
+Radar de búsqueda de aire y superficie banda L Terma Scanter 4102
+Sagem EOMS (Sistema Multi-sensor Electro-Óptico) NG
+Unidad de medida inercial Sagem SIGMA 40D
+Sistema de ayuda de aterrizaje visual de helicóptero LinkSrechts
+|armamento=1 cañón automático [[MK44 Bushmaster II]] de 30 mm y 2 ametralladoras de 12,7mm
+|propulsión=2 motores diésel V16 Anglo Belgian Corporation
+|potencia=5,6 MW
+|velocidad=21 nudos (39 km/h)
+|autonomía=8000 [[Milla náutica|mn]]
+|tripulación=
+|guerra_electrónica=LW ESM [[Inteligencia de señales|COMINT]] Thales Altesse & Vigile<br>Thales Altesse y Vigile
+Lacroix Defensa y Seguridad Sylena
+|aeronaves=1 helicóptero de 5 o 10 toneladas<br>UAV Schiebel Camcopter S-100
+|equipamiento_aeronaves=Helipuerto y hangar
+|notas=Puede llevar 2 [[Embarcación semirrígida|botes semirrígidos]].
+}}
+El '''Patrullero Oceánico ARA “Contraalmirante Cordero” (P-54)''' (POCC) es el cuarto y último de los cuatro OPV de la [[Clase Gowind|clase OPV-87]]<ref>{{Cita web|url=https://www.naval-technology.com/projects/gowind_corvettes/|título=Gowind Class Corvette Multi-Mission Combatant|fechaacceso=03-06-2022|fecha=11-12-2020|idioma=inglés}}</ref> construidos para la [[Armada Argentina]].<ref>{{Cita publicación|url=http://dx.doi.org/10.4067/s0719-51762019000200108|título=POR UNA EDUCACIÓN AFECTIVA. UNA LECTURA DE CLASE (2008) DE GUILLERMO CALDERÓN|apellidos=Larraín George|nombre=Javiera,|fecha=2019-12|publicación=Nueva revista del Pacífico|número=71|páginas=108–127|fechaacceso=2024-08-11|issn=0719-5176|doi=10.4067/s0719-51762019000200108}}</ref> Se halla en servicio asignado a la [[División Patrullado Marítimo]] con apostadero en la [[Base Naval Mar del Plata|base naval de Mar del Plata]]. 
+
+Su nombre es homenaje al contraalmirante jefe de Estado Mayor [[Bartolomé Leónidas Cordero]] de la escuadra argentina. Es el primer buque de la armada en tener el nombre de este ilustre marino que lucha en defensa de la soberanía durante el bloqueo anglo-francés de 1845.
+== Construcción ==
+Es el último de los cuatro OPV adquiridos en [[Francia]] en 2018.<ref>{{Cita noticia|título=Argentina cierra la compra de cuatro OPV a Francia|apellidos=Valiente|nombre=Irene|url=https://www.infodefensa.com/latam/2018/07/03/noticia-argentina-cierra-compra-cuatro-francia.html|fecha=3 de julio de 2018|fechaacceso=20 de noviembre de 2020|periódico=Infodefensa.com|ubicación=Buenos Aires}}</ref> Fue botado el 10 de mayo de 2022 en [[Lanester]].<ref>{{Cita noticia|título=Naval Group bota los cascos de los dos nuevos OPV para la Armada Argentina|url=https://www.zona-militar.com/2020/07/07/naval-group-bota-los-cascos-de-los-dos-nuevos-opv-para-la-armada-argentina/|fecha=7 de julio de 2020|fechaacceso=20 de noviembre de 2020|periódico=Zona Militar}}</ref> Luego fue llevado a [[Concarneau]] para finalizar la construcción.<ref>{{Cita noticia|título=Naval Group bota al buque argentino ARA Piedrabuena|apellidos=Mary|nombre=Gonzalo|url=https://www.infodefensa.com/latam/2020/10/06/noticia-naval-group-buque-argentino-piedrabuena.html|fecha=6 de octubre de 2020|fechaacceso=20 de noviembre de 2020|periódico=Infodefensa.com|ubicación=Buenos Aires}}</ref>
+=== Características ===
+{{Extracto|Clase Gowind|Argentina}}
+El 13 de abril de 2022 la empresa entregó el buque a la tripulación enviada por la Armada Argentina;<ref>{{Cita noticia|título=Entregaron al país el ARA Cordero, el cuarto patrullero oceánico|url=https://www.telam.com.ar/notas/202204/589445-defensa-armada-argentina-entrega-patrullero-oceanico-ara-cont|fechaarchivo=11 de abril de 2023|urlarchivo=https://web.archive.org/web/20230411054249/https://www.telam.com.ar/notas/202204/589445-defensa-armada-argentina-entrega-patrullero-oceanico-ara-cont|fecha=13 de abril de 2022|periódico=Télam|fechaacceso=12 de junio de 2022|deadurl=no}}</ref> y el 1.º de junio del mismo año arribó al [[Apostadero Naval Buenos Aires]] (en la [[Buenos Aires|ciudad de Buenos Aires]]) siendo recibido por el ministro de Defensa [[Jorge Taiana]] y diversas autoridades militares y políticas. La unidad integra desde entonces la [[División Patrullado Marítimo]], con asiento en la Base Naval Mar del Plata.<ref>{{Cita noticia|título=Arribó al país el nuevo patrullero oceánico ARA “Contraalmirante Cordero”|url=https://www.argentina.gob.ar/noticias/arribo-al-pais-el-nuevo-patrullero-oceanico-ara-contraalmirante-cordero|fecha=2 de junio de 2022|periódico=Ministerio de Defensa}}</ref>
+
+== Galería ==
+<gallery>
+Turistas ara contra almirante 28-10-2022 16-51-11.jpg|civiles en la nave durante una visita abierta a la comunidad en al puerto de Comodoro Rivadavia.
+ARA Cordero Mohammed V Konk-Kerne 2021.jpg| ARA Cordero y la frégate Mohammed V.
+ARA Contraalmirante Cordero (P-54).jpg|ARA Contraalmirante Cordero (P-54).
+ARA Contraalmirante Cordero de la Armada Argentina.jpg|ARA Contraalmirante Cordero (OPV).
+Cañones cordero 28-10-2022 17-04-25.jpg|Armamento de la nave militar.
+Cordero detalles cerca 28-10-2022 17-16-11.jpg|Detalle del barco en su ingreso.
+</gallery>
+
+== Véase también ==
+* [[ARA Bouchard (P-51)]]
+* [[ARA Piedrabuena (P-52)]]
+* [[ARA Storni (P-53)]]
+
+== Referencias ==
+{{Listaref}}
+{{Control de autoridades}}
+{{ORDENAR:Contraalmirante Cordero (P-53), ARA}}
+[[Categoría:Buques de la clase Gowind de Argentina]]
+[[Categoría:Barcos de 2022]]
+[[Categoría:Barcos construidos en Lorient]]

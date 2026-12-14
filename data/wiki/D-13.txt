@@ -1,0 +1,77 @@
+# ARA Sarandí (D-13)
+# https://es.wikipedia.org/wiki/ARA_Sarand%C3%AD_(D-13)
+{{Ficha de barco
+| nombre = ARA ''Sarandí'' (D-13)
+| imagen = D13ARASarandi.jpg 
+| título = Destructor ARA ''Sarandí'' en prácticas en el [[Mar Argentino]].
+| tamaño = 330px
+| banderas = {{bandera|Argentina|naval|tamaño=48px}}
+| astillero = [[Blohm + Voss]]
+| clase = [[MEKO 360]]
+| tipo = Destructor 
+| ordenado = 29 de enero de 1979
+| iniciado = 9 de marzo de 1982
+| botado = 31 de agosto de 1982
+| asignado =  23 de abril de 1984 (afirmación del Pabellón Argentino)<br />21 de junio de 1984 (incorporación a la [[Flota de Mar]])
+| destino = En servicio en la 2.º División de Destructores del Comando de la Flota de Mar, Base Naval [[Puerto Belgrano]]
+| desplazamiento = 3600&nbsp;[[Tonelada|t]] a plena carga
+| eslora = 125&nbsp;m
+| manga = 14&nbsp;m
+| calado = 5,8&nbsp;m
+| sensores = '''Control de Armas''':<br />• 2 Signaal Lirod Director<br />• 1 Signaal WM25. <br />'''[[Radar]]es''':<br />• 1 [[radar]] Signaal DA08 con IFF de alerta temprana<br />• 1 [[radar]] de [[navegación]] y control de [[helicóptero]]s Signaal ZW06<br />• 1 [[radar]] de [[navegación]] Decca TM 1226<br />• 1 [[radar]] de control de tiro Signaal STIR.<br />'''[[Sonar]]''':<br />• Atlas Elektronik 80 (DSQS-21BZ)
+|guerra_electrónica=  SPHINX-SCIMITAR
+| armamento = • 1 [[Cañón (artillería)|cañón]] Oto Melara de 127&nbsp;mm<br />• 4 montajes dobles de [[Cañón (artillería)|cañones]] Breda Bofors de 40&nbsp;mm<br />• 2 lanzadores cuádruples de [[misil]]es MM-40 [[Exocet]] (SSM)<br />• 1 lanzador óctuple de [[misil]]es  Selenia/Elsag Albatros (SAM)<br />•2 lanzadores triples de tubos lanzatorpedos ILAS 3/324&nbsp;mm (utiliza [[torpedo]]s Whitehead AS-244)
+| aeronaves = 2 helicópteros ligeros, Tipo SA-316B "[[Alouette III]]" o [[AS-555SN "Fennec"]]
+| propulsión = [[COGOG]]<br />• 2 [[turbina]]s a [[gas combustible|gas]] [[Rolls-Royce]] Olympus TM38<br />• 2 [[turbina]]s a [[gas combustible|gas]] [[Rolls-Royce]] Tyne RM1C<br />• 2 [[Hélice (dispositivo)|hélices]]
+| potencia =• 60&nbsp;000&nbsp;[[Caballo de fuerza|HP]] (TM38)<br />• 9900&nbsp;[[Caballo de fuerza|HP]] (RM1C)
+| velocidad = 30,5&nbsp;nudos
+| autonomía = 4500&nbsp;millas náuticas a 18&nbsp;nudos
+| tripulación =• 20&nbsp;Oficiales<br />• 180&nbsp;Suboficiales
+}}
+
+El destructor '''ARA Sarandí (D-13)''' es un [[destructor]] multipropósito [[MEKO-360]] de la [[Armada Argentina]] construido en astilleros de [[Blohm + Voss]] situados en [[Hamburgo]], [[Alemania Occidental]]. Fue botado en 1982 e incorporado en 1984.
+
+== Historia ==
+La construcción de este buque fue autorizada bajo el «Plan Nacional de Construcciones Navales» del Comando General de la Armada, aprobado por el decreto N.º&nbsp;956&nbsp;«S» del 28 de marzo de 1974. El decreto mencionado se complementó con el N.º&nbsp;285&nbsp;«S» del 29 de enero de 1979 que aprobó la contratación celebrada con la firma [[Blohm + Voss]].
+
+Este buque fue botado el 31 de agosto de 1982 siendo su madrina la señora Olga Coiradas de González. Arribó a la [[Base Naval Puerto Belgrano]] el 21 de junio de 1984 y se incorporó a la 2.ª División de Destructores del Comando de la Flota de Mar. Recibió su pabellón de Guerra el 14 de agosto de 1985, donado por el Club Náutico San Isidro.
+
+== Servicio operativo ==
+Las misiones de este [[destructor]] [[MEKO&nbsp;360]] comprenden la [[vigilancia]] marítima de la Zona Económica Exclusiva (Control del Mar); el [[Asalto frontal|ataque]] a blancos de superficie transhorizonte (guiado por [[helicóptero]] [[AS-555SN Fennec]]) con los [[Exocet]] MM-40; el ataque a blancos [[submarino]]s con los [[torpedo]]s Whitehead AS-244; la defensa aérea de punto con los [[misil]]es Selenia/Elsag Albatros (SAM) y los [[cañón (artillería)|cañones]] Breda Bofors de 40 mm y el ataque a blancos costeros o de superficie con el [[Cañón (artillería)|cañón]] Oto Melara de 127 mm. Desde que fue incorporado a la 2.ª División de Destructores (actual División de Destructores) participa activamente en ejercitaciones (llamadas Etapas de Mar) con el resto de los buques de la Flota de Mar, el Comando Naval Anfibio y Logístico, la División de Patrullado Marítimo, la Fuerza de Submarinos y [[avión|aviones]] y [[helicóptero]]s de la Aviación Naval. También han tomado parte en numerosas operaciones navales con unidades de otros países, como el ejercicio [[Fraterno]] de 1997.
+
+[[Archivo:ARAHeroina.jpg|thumb|left|Vista frontal de los cañones de proa del destructor ARA ''Sarandí'']]
+En el año 2003 se unió al grupo de combate del portaaviones [[USS Enterprise (CVN-65)|USS ''Enterprise'' (CVN-65)]] y al Destroyer Squadron 18 de la [[Armada de Estados Unidos]] y formó parte del ejercicio Solid Step durante su tour en el [[Mar Mediterráneo]], siendo esta, la primera vez que un buque de la [[Armada Argentina]] forma parte de un grupo de batalla de la [[Armada de los Estados Unidos]]. Durante la ejercitación [[Fraterno]] (con buques de la [[Marina de Brasil]]) del año 2004, el buque participó de un incidente originado por una falla técnica de su sistema automático de armas que involucró a la fragata brasileña [[Rademaker (F49)]], la cual recibió impactos mientras se disparaba uno de los [[Cañón (artillería)|cañones]] de 40 mm, resultando heridos tanto marinos brasileros como el Observador de la [[Armada Argentina]] destacado en la F49.
+
+En 2005 formó parte del operativo de seguridad naval de la IV [[Cumbre de las Américas]] en la ciudad de [[Mar del Plata]].<ref>{{Cita web |url=http://www.lanacion.com.ar/753401-confianza-en-el-operativo-de-seguridad |título=Copia archivada |fechaacceso=25 de mayo de 2011 |fechaarchivo=18 de enero de 2017 |urlarchivo=https://web.archive.org/web/20170118224115/http://www.lanacion.com.ar/753401-confianza-en-el-operativo-de-seguridad |deadurl=yes }}</ref>
+
+=== Década de 2010 ===
+Las actividades operativas son variadas. La participación en ejercicios conjuntos y combinados es constante, realizando despliegues en diferentes puntos del [[Mar Argentino]] y del extranjero.<ref>{{cita web |url=http://www.gacetamarinera.com.ar/nota.asp?idNota=1980 |título=Copia archivada |fechaacceso=4 de diciembre de 2011 |urlarchivo=https://web.archive.org/web/20160305010507/http://www.gacetamarinera.com.ar/nota.asp?idNota=1980 |fechaarchivo=5 de marzo de 2016 }}</ref><ref>{{cita web |url=http://www.gacetamarinera.com.ar/nota.asp?idNota=3051 |título=Copia archivada |fechaacceso=21 de enero de 2013 |urlarchivo=https://web.archive.org/web/20130514191120/http://www.gacetamarinera.com.ar/nota.asp?idNota=3051 |fechaarchivo=14 de mayo de 2013 }}</ref><ref>{{cita web |url=http://www.gacetamarinera.com.ar/nota.asp?idNota=1915&idSec=7 |título=Copia archivada |fechaacceso=4 de diciembre de 2011 |urlarchivo=https://web.archive.org/web/20100524034116/http://www.gacetamarinera.com.ar/nota.asp?idNota=1915&idSec=7 |fechaarchivo=24 de mayo de 2010 }}</ref><ref>{{cita web |url=http://www.gacetamarinera.com.ar/nota.asp?idNota=2361 |título=Copia archivada |fechaacceso=4 de diciembre de 2011 |urlarchivo=https://web.archive.org/web/20160305011044/http://www.gacetamarinera.com.ar/nota.asp?idNota=2361 |fechaarchivo=5 de marzo de 2016 }}</ref><ref>{{cita web |url=http://www.gacetamarinera.com.ar/nota.asp?idNota=3040&idSec=7 |título=Copia archivada |fechaacceso=4 de diciembre de 2011 |urlarchivo=https://web.archive.org/web/20160304203946/http://www.gacetamarinera.com.ar/nota.asp?idNota=3040&idSec=7 |fechaarchivo=4 de marzo de 2016 }}</ref>
+
+En marzo de 2015, formó parte del operativo de búsqueda de náufragos del pesquero argentino ''San Jorge I'', hundido en cercanías de [[Villa Gesell]], trabajando durante días en la zona con buzos del Servicio de Salvamento de la Armada, los cuales inspeccionaron la totalidad de la nave.<ref>{{cita web |url=http://www.gacetamarinera.com.ar/nota.asp?idNota=7732 |título=Copia archivada |fechaacceso=1 de abril de 2015 |urlarchivo=https://web.archive.org/web/20150402114032/http://www.gacetamarinera.com.ar/nota.asp?idNota=7732 |fechaarchivo=2 de abril de 2015 }}</ref>
+
+Participó en la [[Hundimiento del ARA San Juan (S-42)|búsqueda del submarino ARA San Juan]] el cual desapareció el 15 de noviembre de 2017 con 44 tripulantes.<ref>{{cita noticia|url=https://www.clarin.com/sociedad/submarino-ara-san-juan-descartan-objeto-845-metros-profundidad-van-nuevo-contacto_0_H1MFJBaMM.html|título=Submarino ARA San Juan: descartan un objeto a 845 metros de profundidad y van por otro nuevo "contacto"|fecha=23 de diciembre de 2017|fechaacceso=24 de diciembre de 2017|sitioweb=Infobae}}</ref>
+
+=== Década de 2020 ===
+A mediados de 2024 el destructor ARA Sarandí, junto a un helicóptero liviano [[Aérospatiale AS550/555 Fennec|Aérospatiale AS555SN Fennec]], participó del ejercicio [[UNITAS]] LXV junto a buques de guerra de Brasil, Chile y México.<ref>{{Cita web|url=https://www.infodefensa.com/texto-diario/mostrar/4998907/participacion-armada-argentina-unitas-lxv|título=La Armada Argentina forma parte del ejercicio Unitas LXV|autor=Gonzalo Mary|fecha=18 de septiembre de 2024|sitioweb=Infodefensa.com}}</ref>
+
+== Su nombre ==
+Es el cuarto buque de la [[Armada Argentina]] que lleva este nombre, en homenaje al triunfo de las armas de [[Provincia de Buenos Aires|Buenos Aires]] en la [[Banda Oriental]] y de la gloriosa [[goleta]] que prestó servicio en la [[Armada Argentina]] entre 1826 y 1840.
+
+== Referencias ==
+https://www.argentina.gob.ar/armada/superficie/unidades/destructores-clase-meko-360/destructor-ara-sarandi-d-13<nowiki/>{{listaref}}
+
+== Enlaces externos ==
+{{commonscat|ARA Sarandí (D-13)}}
+* [https://web.archive.org/web/20080501012214/http://www.ara.mil.ar/pnav_buques.asp#03 Sitio Oficial Armada Argentina]
+* [https://web.archive.org/web/20180624035935/http://www.fuerzasnavales.com/ Fuerzas Navales - Portal Naval Argentino]
+{{portal|Argentina}}
+{{Control de autoridades}}
+{{ORDENAR:Sarandí}}
+[[Categoría:Destructores MEKO-360 de la Armada Argentina]]
+[[Categoría:Buques de guerra de Argentina en servicio]]
+[[Categoría:División de Destructores]]
+[[Categoría:Barcos construidos en Hamburgo]]
+[[Categoría:Barcos de 1984]]
+[[Categoría:Argentina en 1984]]
+[[Categoría:Buques de guerra de los años 1980]]
+[[Categoría:Barcos construidos por Blohm & Voss]]

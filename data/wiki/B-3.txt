@@ -1,0 +1,60 @@
+# ARA Canal Beagle (B-3)
+# https://es.wikipedia.org/wiki/ARA_Canal_Beagle_(B-3)
+{{Ficha de barco
+| nombre = ARA Canal Beagle (B-3)
+| imagen = Canalbeagle.jpg
+| título = ARA Canal Beagle en Buenos Aires (2010).
+| tamaño = 300px
+| banderas = [[Archivo:Naval jack of Argentina.svg|48px|Argentina]]
+| astillero = Príncipe, Menghi y Penco ([[Avellaneda (Buenos Aires)|Avellaneda]], [[Provincia de Buenos Aires|Buenos Aires]], [[Argentina]])
+| clase = [[Clase Costa Sur|Costa Sur]]
+| tipo = [[Carguero]]
+| operador = no
+| autorizado = 1975
+| iniciado = 1977
+| botado = 1978
+| en servicio = 1978
+| destino = En servicio, asignado al [[Comando Naval Anfibio y Logístico]] con asiento en la [[Base Naval Puerto Belgrano]]
+| desplazamiento = 10&nbsp;894&nbsp;[[tonelada|t]] a plena carga
+| eslora = 119,9&nbsp;[[metro|m]]
+| manga = 17,5&nbsp;m
+| calado = 7,49&nbsp;m
+| propulsion =• 2 motores diésel Sulzer 6 ZL 40 / 48; 4T SA; 6 cilindros (400&nbsp;×&nbsp;480); A. F. N. E. Argentina
+| potencia =
+| velocidad = 12&nbsp;[[nudo (unidad)|nudos]]
+| tripulación = 40 hombres
+}}
+
+El transporte '''ARA Canal Beagle (B-3)''' ('''TRCB''') es un carguero de la [[clase Costa Sur]] en servicio con la [[Armada Argentina]]. Se halla asignado al [[Comando Naval Anfibio y Logístico]] (COAL) con asiento en la [[Base Naval Puerto Belgrano]].<ref>{{Cita web|url=https://www.argentina.gob.ar/armada/superficie/organizacion|título=Organización de la Armada Argentina|sitioweb=argentina.gob.ar}}</ref>
+
+== Historia ==
+A fines de los años 1970 los buques de Transportes Navales estaban ya llegando al fin de su vida útil, por lo que se autoriza por Decreto del 3 de octubre de 1975 a construir localmente tres barcos de carga para el servicio de la Costa Sur. Las mismas fueron encargadas al Astillero Príncipe, Menghi y Penco y se llamaron Canal de Beagle, Bahía San Blas y Cabo de Hornos.
+
+== Nombre ==
+Se ajusta a las normas en vigor, para las unidades del tipo transporte que estipula que deben llevar el nombre de accidentes geográficos, canales, estrechos, etc., en aguas argentinas, siendo el [[Canal Beagle]] el accidente elegido para este buque de carga.
+
+== Capacidad como transporte ==
+Dispone de las siguientes características: 2 plumas de 1,5&nbsp;t cada una. 3 grúas [[Liebherr]], 1 de 5&nbsp;t para bodega N.º 1 y 2 de 20&nbsp;t cada uno, para bodegas N.º 2 y 3 que trabajando en paralelo levantan 40&nbsp;t.
+
+== Servicio operativo ==
+El Canal Beagle participó en 1989 en la [[Antártida]] en las operaciones de preservación de contaminación y salvamento en la zona de Puerto Arturo, tras el hundimiento del transporte polar [[ARA Bahía Paraíso]].
+
+En 1990 transportó hacia el [[Golfo de Fonseca]] a las lanchas patrulleras de la [[Armada Argentina]] [[ARA Baradero (P-61)]], [[ARA Barranqueras (P-62)]], [[ARA Clorinda (P-63)]] y [[ARA Concepción del Uruguay (P-64)]], las cuales se aprestaron a comenzar su participación en la misión [[ONUCA]] de [[Naciones Unidas]].
+
+En 2005 formó parte del operativo de seguridad naval de la IV [[Cumbre de las Américas]] en la ciudad de [[Mar del Plata]].<ref>{{Cita web |url=http://www.lanacion.com.ar/753401-confianza-en-el-operativo-de-seguridad |título=Copia archivada |fechaacceso=25 de mayo de 2011 |fechaarchivo=18 de enero de 2017 |urlarchivo=https://web.archive.org/web/20170118224115/http://www.lanacion.com.ar/753401-confianza-en-el-operativo-de-seguridad |deadurl=yes }}</ref>
+
+A fines de 2007 comenzó a participar en forma consecutiva en las Campañas Antárticas, como consecuencia del incendio del rompehielos [[ARA Almirante Irízar]], compensando las diversas necesidades de transporte para reabastecer las [[Bases antárticas argentinas]].<ref>{{cita web |url=http://www.gacetamarinera.com.ar/nota.asp?idNota=322&idSec=7 |título=Copia archivada |fechaacceso=18 de enero de 2017 |urlarchivo=https://web.archive.org/web/20160305012601/http://www.gacetamarinera.com.ar/nota.asp?idNota=322&idSec=7 |fechaarchivo=5 de marzo de 2016 }}</ref>
+
+=== Década de 2010 ===
+La unidad comenzó esta década como columna logística de los [[Campañas antárticas de la Argentina (2010 a 2019)|abastecimientos antárticos]], ya que el Irízar aún permanecía en reparaciones. Para ello, se valió de lanchas Zodiac y EDPV.
+
+El 9 de diciembre de 2024 se hizo efectivo su cambio de lugar al [[Comando Naval Anfibio y Logístico]] (COAL) con asiento en la [[Base Naval Puerto Belgrano]].<ref>{{Cita web|url=https://gacetamarinera.com.ar/nota/810?title=El-transporte-ARA-%22Canal-Beagle%E2%80%9D-cambi%C3%B3-su-lugar-de-apostadero-|título=El transporte ARA "Canal Beagle” cambió su lugar de apostadero|fecha=9 de diciembre de 2024|sitioweb=Gaceta Marinera}}</ref>
+== Referencias ==
+{{Listaref}}
+{{Control de autoridades}}
+{{ORDENAR:Canal Beagle}}
+[[Categoría:Cargueros de la clase Costa Sur]]
+[[Categoría:Buques de guerra de Argentina en servicio]]
+[[Categoría:Comando de la Flota de Mar]]
+[[Categoría:Barcos construidos en Argentina]]
+[[Categoría:Barcos de 1978]]

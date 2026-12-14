@@ -1,0 +1,32 @@
+# ARA Luisito (Q-51)
+# https://es.wikipedia.org/wiki/ARA_Luisito_(Q-51)
+{{Ficha de barco
+| nombre = ARA Luisito (Q-51)
+| banderas = [[Archivo:Naval jack of Argentina.svg|48px|Argentina]]
+| astillero = Nishinippon 
+| clase = Buque escuela de instrucción pesquera
+| ordenado = 1983
+| asignado = 1985
+| destino = en servicio
+| desplazamiento = 
+| velocidad= 
+| eslora = 
+| manga = 
+| puntal = 
+| calado =
+| propulsión = 
+| tripulacion = 
+}}
+El '''ARA ''Luisito (Q-51)''''' es un buque escuela para instrucción pesquera de la [[Armada Argentina]], trasferido a ella en 1983. En la actualidad sirve para realizar instrucciones a estudiantes de la [[Escuela Nacional de Pesca Comandante Luis Piedra Buena]], dependiente de la Dirección de Educación Naval de la Armada.<ref name="epesca">{{Cita web |url=http://www.escueladepesca.edu.ar/historia.htm |título=Escuela Nacional de Pesca |fechaacceso=1 de junio de 2011 |fechaarchivo=17 de septiembre de 2011 |urlarchivo=https://web.archive.org/web/20110917203639/http://www.escueladepesca.edu.ar/historia.htm |deadurl=yes }}</ref>
+
+Posee la técnica pesquera de arrastre, siendo esta la única que posee.
+== Historia y servicio operativo ==
+Fue donado por [[Japón]] en 1983 a la Escuela Nacional de Pesca, para realizar la práctica de las clases teóricas de aquel instituto, mediante un acuerdo de cooperación entre la Argentina y Japón, en el que se le construyó un nuevo edificio para la institución y se lo dotó de materiales didácticos como el buque.<ref name="epesca" />
+== Referencias ==
+{{listaref}}
+
+{{Control de autoridades}}
+{{ORDENAR:Luisito (Q-51), ARA}}
+[[Categoría:Buques de guerra de Argentina en servicio]]
+[[Categoría:Buques escuela de Argentina]]
+[[Categoría:Barcos de 1985]]

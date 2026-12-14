@@ -1,0 +1,59 @@
+# ARA Indómita (P-86)
+# https://es.wikipedia.org/wiki/ARA_Ind%C3%B3mita_(P-86)
+{{Ficha de barco
+| nombre = ARA Indómita (P-86)
+|imagen            = Indomita ara.jpg |300px|thumb
+|título            = Desde el [[ARA Contraalmirante Cordero (P-54)|ARA Contraalmirante Cordero]] se divisa la lancha rápida en el puerto de Comodoro Rivadavia durante una visita.
+|tamaño            = 300px
+| banderas = {{Bandera|Argentina|naval|tamaño=48px}}
+| astillero = [[Lürssen]] ([[Bremen]], [[Alemania Occidental]])
+| clase =  [[Clase Intrépida|Intrépida]]
+| tipo = [[Lancha rápida]]
+| ordenado = 
+| iniciado = 1973
+| botado = 
+| asignado = julio 1974
+| baja =
+| destino = En servicio en la Agrupación Lanchas Rápidas APLR, [[Base Naval Ushuaia]]
+| desplazamiento = 268&nbsp;[[tonelada|t]] a plena carga
+| eslora = 45,4&nbsp;[[metro|m]]
+| manga = 7,4&nbsp;m
+| calado = 2,3&nbsp;m
+| sensores = Radar: Decca 626<br />Control de tiro:<br />Signaal WM22 Director radar / optrónico.<br />Signaal M11 guiado torpedo.
+| armamento =• 1 Otto Melara de tiro rápido 3 pulgadas (76&nbsp;mm/62) automático<br />• 2 montajes simples Breda Bofors 40&nbsp;mm/70<br />• 2 lanzacohetes múltiples Oerlikon 81&nbsp;mm<br />• 2 lanzadores de 21" AEG-SST4 antisuperficie.
+| propulsión =• 4 motores MTU MD 16 V 538 TB90 diésel<br />• 4 hélices.
+| potencia = 12&nbsp;000&nbsp;[[Caballo de vapor|CV]]
+| velocidad = 38&nbsp;nudos = 71 km/h
+| autonomía = 1450&nbsp;[[milla náutica|mn]] a 20&nbsp;nudos
+| tripulación = 39 hombres
+}}
+
+La '''ARA Indómita (P-86)''' es una lancha rápida de la [[clase Intrépida]] que sirve en la [[Armada Argentina]] desde la [[Base Naval Ushuaia]] integrando la [[Agrupación Lanchas Rápidas]]. Fue construida en la [[Alemania Occidental]] en 1970. Está armada de torpedos filoguiados.
+
+== Construcción y características ==
+
+La Intrépida fue construida por [[Lürssen]] en [[Bremen]] por un contrato de 1970.<ref name=Janes>{{Cita publicación|título=Jane's fighting ships 1981-82|isbn=0-7106-0728-8|año=1981|página=29}}</ref> Fue incorporada por la [[Armada Argentina]] en diciembre de 1974.<ref name=Janes /> La pequeña lancha tiene un [[Desplazamiento (náutica)|desplazamiento]] de 268&nbsp;[[tonelada]]s, una [[eslora]] de 45,4&nbsp;[[metro]]s, una [[Manga (náutica)|manga]] de 7,4&nbsp;m y un [[Calado (náutica)|calado]] de 2,3&nbsp;m.<ref name=Janes />
+
+Su armamento consiste en un cañón compacto [[Oto Melara]] de calibre 76&nbsp;[[milímetro]]s, dos cañones [[Bofors 40 mm|Bofors de 40&nbsp;mm]], dos lanzacohetes [[Oerlikon]] de 81&nbsp;mm y dos [[Tubo lanzatorpedos|tubos lanzatorpedos]] de 533,4&nbsp;mm.<ref name=Janes />
+
+== Servicio operativo ==
+Fue entregada en 1975 y trasladada a Argentina a bordo del buque de desembarco [[ARA Cándido de Lasala (Q-43)|ARA Cándido de Lasala]].<ref>{{Cita publicación|título=Efemérides navales|publicación=Armada Argentina|url=https://www.argentina.gob.ar/sites/default/files/efemerides_navales.pdf|fecha=2014|página=93}}</ref>
+
+Actualmente prestan servicio en el [[Área Naval Austral]] en la ciudad de [[Ushuaia]], desde donde operan patrullando los canales e islas de la zona austral. Como parte de su misión primordial, colaboran con el recambio de personal de los puestos de vigilancia y control del tránsito marítimo en el [[canal Beagle]] y la [[isla de los Estados]]. Ha intervenido en varias operaciones de rescate, las cuales se acrecientan por las extremas condiciones naturales de ese escenario.
+
+Desde 2008 fue sometida a un profundo proceso de reparaciones y modernización. En 2016 finalizó dicho proceso y fue asignada a tareas de patrulla en el sur del [[mar argentino]].
+
+En 2022 la Indómita fue equipada con el SEON (Sistema Integrado de Observación y Puntería Naval) fabricado por [[CITEDEF]]. El SEON es una torre giroestabilizada con visión nocturna y telemetría láser.<ref>{{Cita noticia|título=La Armada Argentina recibió el Sistema Estabilizado de Observación y Puntería Naval para la ARA «Indómita»|url=https://www.zona-militar.com/2022/10/22/la-armada-argentina-recibio-el-sistema-estabilizado-de-observacion-y-punteria-naval-para-la-lancha-rapida-ara-indomita/|fecha=22 de octubre de 2022|periódico=Zona Militar}}</ref><ref>{{Cita noticia|título=Entrega y recepción del Sistema Estabilizado de Observación y Puntería Naval a la ARA “Indómita”|url=https://gacetamarinera.com.ar/ceremonia-de-entrega-y-recepcion-del-sistema-estabilizado-de-observacion-y-punteria-naval-a-la-lancha-rapida-ara-indomita/|fecha=21 de octubre de 2022|periódico=Gaceta Marinera}}</ref>
+[[Archivo:Indomita detaille 28-10-2022 16-50-14.jpg|300px|miniaturadeimagen|centro|Detalle de la sección trasera de la nave]]
+
+== Véase también ==
+{{Portal|Fuerzas Armadas argentinas}}
+
+== Referencias ==
+{{Listaref}}
+{{Control de autoridades}}
+{{ORDENAR:Indómita (P-86), ARA}}
+[[Categoría:Lanchas rápidas de la clase Intrépida]]
+[[Categoría:Barcos de 1974]]
+[[Categoría:Barcos construidos en Bremen]]
+[[Categoría:Agrupación Lanchas Rápidas]]

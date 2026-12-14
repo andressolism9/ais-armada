@@ -1,0 +1,89 @@
+# ARA Rosales (P-42)
+# https://es.wikipedia.org/wiki/ARA_Rosales_(P-42)
+{{Ficha de barco
+| nombre = ARA Rosales (P-42)
+| imagen = P42ARARosalesWWM.jpg
+| título = En navegación
+| tamaño = 
+| banderas = {{Bandera|Argentina|naval|tamaño=48px}}
+| astillero = [[Astilleros y Fábricas Navales del Estado|AFNE]] [[Astillero Río Santiago|Río Santiago]] ([[Ensenada]], Argentina)
+| clase =  [[MEKO 140]]
+| tipo = [[Corbeta]]
+| operador = no
+| ordenado = 1 de agosto de 1979
+| iniciado = 1 de abril de 1982
+| botado = 4 de marzo de 1983
+| asignado = 14 de noviembre de 1986 (afirmación del Pabellón argentino)<br>24 de marzo de 1987 (incorporación a la Flota de Mar)
+| destino = En servicio, asignado en la División de Corbetas, con asiento en la [[Base Naval Puerto Belgrano]]
+| desplazamiento = 1790 [[Tonelada|t]] a plena carga
+| eslora = 91,2 [[Metro|m]]
+| manga = 11,1 m
+| calado = 4,5 m
+| armamento = 1 [[cañón (artillería)|cañón]] Oto Melara de 76 mm, 2 montajes dobles de 
+[[cañón (artillería)|cañones]] Breda 
+Bofors de 40/70 mm, 2 [[ametralladora]]s de 12,7 mm, 4 lanzadores de [[misil]]es MM-38 [[Exocet]] (SSM), 2 lanzadores triples de tubos lanzatorpedos ILAS 3/324 mm (utiliza [[torpedo]]s Whitehead AS-244)
+| aeronaves = 1 helicóptero ligero 
+| propulsion = 2 [[motor]]es Semt-Pielstick 16 PC2-5 V 400 [[gasóleo|diésel]], 20.400 [[Caballo de fuerza|HP]], 2 [[Hélice (dispositivo)|hélices]]
+| velocidad = 27 Nudos
+| autonomía = 4000 Millas náuticas a 18 Nudos
+| tripulación = 100
+}}
+
+La corbeta '''ARA Rosales (P-42)''' ('''CORO''') es una [[corbeta]] multipropósito [[MEKO 140]] de la [[Armada Argentina]] construida en el [[Astillero Río Santiago]] (del [[Astilleros y Fábricas Navales del Estado|AFNE]]), situado en [[Ensenada]], [[Argentina]], con licencia y materiales provistos por el astillero [[Blohm + Voss]] de [[Alemania Occidental]].
+
+== Historia ==
+
+La construcción de este buque fue autorizada por el decreto N.º&nbsp;2310/79 del 1 de agosto de 1979. La corbeta Rosales fue botada el 4 de marzo de 1983 siendo su madrina Beatriz Van Doorn de Hughes. Se incorporó a la [[2.ª División de Corbetas]] de la [[Flota de Mar]] el 24 de marzo de 1987. Recibió su Pabellón de Guerra el 24 de marzo de 1987, donado por la comuna del [[Coronel Rosales (partido)|Partido de Coronel de Marina Leonardo Rosales]]. Su primer comandante fue el capitán de navío Manuel Augusto Iricibar.<ref>{{Cita web|url=http://gacetamarinera.com.ar/30-anos-de-la-corbeta-ara-rosales/|título=30 años de la corbeta ARA “Rosales” {{!}} Gaceta Marinera|fechaacceso=20 de febrero de 2019|sitioweb=Gaceta Marinera|fechaarchivo=20 de febrero de 2019|urlarchivo=https://web.archive.org/web/20190220235913/http://gacetamarinera.com.ar/30-anos-de-la-corbeta-ara-rosales/|deadurl=yes}}</ref>
+
+== Servicio operativo ==
+{{VT|Operativo Alfil}}
+
+Desde su incorporación a la 2.ª División de Corbetas —actual [[División de Corbetas]]— participa en las ejercitaciones con el resto de los buques de la Flota de Mar, la División de Patrullado Marítimo, la Fuerza de Submarinos y aviones y helicópteros de la Aviación Naval. También ha tomado parte en numerosas operaciones navales con unidades de otros países, en ejercicio Pre-Unitas, [[UNITAS]], Gringo-Gaucho, Atlasur, Passex, Gosth, y Fraterno.
+
+En 1991, la corbeta ARA Rosales participó, junto con el transporte [[ARA Bahía San Blas (B-4)|ARA Bahía San Blas]], del bloqueo impuesto a [[Irak]] por las [[Naciones Unidas]], en el marco de la resolución N.º&nbsp;661 del Consejo de Seguridad. En esta misión, denominada [[Operativo Alfil]], los dos buques conformaron el GT&nbsp;88.1, un Grupo Naval Destacado a las órdenes del [[capitán de navío]] Rodolfo Hasenbalg, y partieron para sumarse a la coalición internacional en febrero de ese año. Las áreas de operaciones fueron el golfo de Omán, el estrecho de Hormuz y el golfo Pérsico, lugares en los cuales la corbeta Rosales interceptó 337 buques mercantes. Durante sus operaciones recibió apoyo logístico de buques franceses y australianos. En julio, el GT&nbsp;88.1 regresó a la Argentina, concluyendo su misión.
+
+El 13 de febrero de 1992, a su regreso de prestar apoyo a los náufragos del pesquero argentino ''Estrella I'', interceptó realizando tareas ilegales en el [[golfo San Matías]] al pesquero [[Japón|japonés]] Daito Marú, al que llevó detenido al puerto de [[Ingeniero White]]. El 12 de abril de ese mismo año capturó al pesquero [[China|chino]] Kao Hsiun.
+
+En 1996, repatrió desde [[Carmelo (Uruguay)]] los restos del coronel [[Leonardo Rosales]] a [[Punta Alta]], donde hoy descansan en la Parroquia María Auxiliadora.<ref>{{cita web |url=http://www.gacetamarinera.com.ar/nota.asp?idNota=1919&idSec=7 |título=Copia archivada |fechaacceso=25 de mayo de 2011 |urlarchivo=https://web.archive.org/web/20100523203033/http://www.gacetamarinera.com.ar/nota.asp?idNota=1919&idSec=7 |fechaarchivo=23 de mayo de 2010 }}</ref>
+
+En 1997, representó, junto con su gemela [[ARA Parker (P-44)|ARA Parker]], a la [[Armada Argentina]] en la Parada Naval por el 75.º aniversario de la [[Fuerzas de Defensa de Sudáfrica|Armada Sudafricana]], realizado en [[ciudad del Cabo]], aprovechando el viaje para también realizar el ejercicio [[Atlasur]].<ref>{{cita noticia|título=La Armada participará en ejercicios conjuntos|url=https://www.lanacion.com.ar/64056-la-armada-participara-en-ejercicios-conjuntos|fechaacceso=9 de marzo de 2019|obra=La Nación|fecha=21 de febrero de 1997}}</ref> La unidad volvió a participar de este ejercicio combinado en [[Brasil]] en 1999.
+
+En el año 2004, junto a su hermana ARA Parker realizó el Viaje de Instrucción de los Cadetes de la Escuela Naval, ya que la [[ARA Libertad (Q-2)|ARA Libertad]] se encontraba en un proceso de modernización de media vida.
+
+En 2008, navegó nuevamente hasta [[Sudáfrica]] para participar en el ejercicio [[Atlasur]] junto con su gemela [[ARA Robinson (P-45)|ARA Robinson]], ambos apoyados por el buque tanque [[ARA Ingeniero Julio Krause (B-13)|ARA Ingeniero Julio Krause]].<ref>{{cita web |url=http://www.gacetamarinera.com.ar/nota.asp?idNota=257&idSec=7 |título=Copia archivada |fechaacceso=27 de enero de 2017 |urlarchivo=https://web.archive.org/web/20160304190748/http://www.gacetamarinera.com.ar/nota.asp?idNota=257&idSec=7 |fechaarchivo=4 de marzo de 2016 }}</ref>
+
+=== Década de 2010 ===
+Las actividades operativas son variadas. La participación en ejercicios conjuntos y combinados es constante, realizando despliegues en diferentes puntos del [[mar argentino]] y del extranjero.<ref>{{cita web |url=http://www.gacetamarinera.com.ar/nota.asp?idNota=2361 |título=Copia archivada |fechaacceso=4 de diciembre de 2011 |urlarchivo=https://web.archive.org/web/20160305011044/http://www.gacetamarinera.com.ar/nota.asp?idNota=2361 |fechaarchivo=5 de marzo de 2016 }}</ref><ref>{{cita web |url=http://www.gacetamarinera.com.ar/nota.asp?idNota=2432&idSec=7 |título=Copia archivada |fechaacceso=14 de agosto de 2015 |urlarchivo=https://web.archive.org/web/20160312065320/http://www.gacetamarinera.com.ar/nota.asp?idNota=2432&idSec=7 |fechaarchivo=12 de marzo de 2016 }}</ref><ref>{{cita web |url=http://www.gacetamarinera.com.ar/nota.asp?idNota=3154 |título=Copia archivada |fechaacceso=4 de diciembre de 2011 |urlarchivo=https://web.archive.org/web/20141022174716/http://www.gacetamarinera.com.ar/nota.asp?idNota=3154 |fechaarchivo=22 de octubre de 2014 }}</ref><ref>{{enlace roto|1=http://www.gacetamarinera.com.ar/nota.asp?idNota=2825&idSec=7 |2=http://www.gacetamarinera.com.ar/nota.asp?idNota=2825&idSec=7 |bot=InternetArchiveBot }}</ref>
+
+Durante fines de 2013 y principios de 2014, la corbeta se sometió a importantes reparaciones en el [[Astillero Río Santiago]].<ref>{{cita web |url=http://www.gacetamarinera.com.ar/nota.asp?idNota=5675 |título=Copia archivada |fechaacceso=25 de marzo de 2015 |urlarchivo=https://web.archive.org/web/20150402133837/http://www.gacetamarinera.com.ar/nota.asp?idNota=5675 |fechaarchivo=2 de abril de 2015 }}</ref> Luego de ello, participó en Brasil del ejercicio [[Atlasur]], aprovechando su navegación en la zona para integrarse al operativo de búsqueda del velero argentino desaparecido Tunante II.<ref>{{cita web |url=http://www.gacetamarinera.com.ar/nota.asp?idNota=7127 |título=Copia archivada |fechaacceso=25 de marzo de 2015 |urlarchivo=https://web.archive.org/web/20150924020550/http://www.gacetamarinera.com.ar/nota.asp?idNota=7127 |fechaarchivo=24 de septiembre de 2015 }}</ref>
+
+=== Década de 2020 ===
+Participó de los ejercicios navales realizados con unidades de la [[Flota de Mar]] en el [[mar Argentino]] de 2024.<ref>{{Cita web|url=https://www.zona-militar.com/2024/10/27/con-el-despliegue-de-destructores-corbetas-y-patrulleros-la-armada-argentina-completo-la-5ta-etapa-de-mar/|título=Con el despliegue de destructores, corbetas y patrulleros, la Armada Argentina completó la 5ta Etapa de Mar|fecha=27 de octubre de 2024|sitioweb=Zona Militar}}</ref>
+
+== Su nombre ==
+
+Es el cuarto buque de la [[Armada Argentina]] que lleva este nombre, en homenaje al coronel de marina [[Leonardo Rosales]], que sirvió en la Marina Argentina durante las guerras [[Guerra de la Independencia Argentina|de la Independencia]] y [[Guerra del Brasil|contra el Imperio del Brasil]]. Sus antecesores fueron: el bergantín goleta [[Coronel Rosales (1874)|Coronel Rosales]] (1874), el [[Buque torpedero|torpedero]] de mar [[ARA Rosales (1890)|ARA Rosales]] (1890), y el destructor [[ARA Rosales (D-22)|ARA Rosales]] (1961).
+
+== Véase también ==
+{{Portal|Fuerzas Armadas argentinas}}
+
+== Referencias ==
+{{Listaref}}
+
+=== Bibliografía ===
+
+* [http://www.histarmar.com.ar/Armada%20Argentina/ArmadaHoy/RosalesMeko140.htm Historia y Arqueología Marítima ARA Rosales]
+* [https://web.archive.org/web/20080501012214/http://www.ara.mil.ar/pnav_buques.asp#03 Sitio Oficial Armada Argentina]
+* [https://web.archive.org/web/20081212225344/http://www.ara.mil.ar/poder_naval/buques_superficie/pnav_esp_corbeta_espora.htm Especificaciones técnicas de esta clase, en la en la página oficial de la Armada Argentina.] (''en español'')
+* [https://web.archive.org/web/20180624035935/http://www.fuerzasnavales.com/ Fuerzas Navales, portal naval argentino]
+
+== Enlaces externos ==
+{{commonscat|ARA Rosales (P-42)}}
+
+{{Control de autoridades}}
+{{ORDENAR:Rosales (P-42), ARA}}
+[[Categoría:Barcos de 1986]]
+[[Categoría:Corbetas MEKO-140]]
+[[Categoría:Buques de guerra de Argentina en servicio]]
+[[Categoría:División de Corbetas]]
+[[Categoría:Barcos construidos en Argentina]]

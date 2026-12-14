@@ -1,0 +1,53 @@
+# ARA Río Santiago (P-66)
+# https://es.wikipedia.org/wiki/ARA_R%C3%ADo_Santiago_(P-66)
+{{Ficha de barco
+| nombre = ARA Río Santiago (P-66)<br>USCG Point Carrew (WPB-82374)
+|imagen    = ARAriosantiago.jpg
+|título    = ARA ''Río Santiago'' en Buenos Aires (2011)
+|tamaño    = 300px
+| banderas = [[Archivo:Ensign of the United States Coast Guard.svg|48px]] [[Archivo:Naval jack of Argentina.svg|48px|Argentina]]
+| astillero = [[United States Coast Guard Yard]] ([[Baltimore]], [[Maryland]], [[Estados Unidos]])
+| clase = [[Clase Point|Point]]
+| tipo = [[Buque patrullero|Patrullero]]
+| asignado = {{bandera|Estados Unidos}} 1970<br>{{bandera|Argentina}} 2000
+| baja = {{bandera|Estados Unidos}} 1999
+| destino = En servicio
+| desplazamiento = 26,5&nbsp;[[tonelada|t]]
+| eslora = 19,8&nbsp;[[metro|m]]
+| manga = 5,4&nbsp;m
+| calado = 1,7&nbsp;m
+| velocidad = 22&nbsp;[[nudo (unidad)|nudos]]
+| armamento = 4 ametralladoras de 12,7&nbsp;mm
+| radares = 2 radares de navegación
+|tripulación = 8 a 10 hombres
+}}
+La lancha patrullera '''ARA Río Santiago (P-66)''' ('''LPRS''') es una unidad naval de la [[Armada Argentina]] asignada en la División Patrullado Fluvial con asiento en la [[Base Naval Zárate]], pero que amarra habitualmente en el [[Apostadero Naval Buenos Aires]].<ref>{{Cita web |url=http://www.armada.mil.ar/pag.asp?idItem=200 |título=Copia archivada |fechaacceso=20 de mayo de 2011 |fechaarchivo=20 de agosto de 2011 |urlarchivo=https://web.archive.org/web/20110820161041/http://www.armada.mil.ar/pag.asp?idItem=200 |deadurl=yes }}</ref>
+
+Fue originalmente botada como '''USCGC Point Carrew (WPB-82374)''' (de la [[Clase Point]]) y asignado a la [[Guardia Costera de los Estados Unidos]] (USCG) en 1970.<ref name=uscg>{{Cita web|url=http://shipbuildinghistory.com/shipyards/public/coastguardyard.htm|título=U. S. COAST GUARD YARD|idioma=en|sitioweb=shipbuildinghistory.com}}</ref>
+== Servicio operativo ==
+=== Estados Unidos ===
+Prestó servicios de búsqueda y rescate para la [[Guardia Costera de Estados Unidos]] como USCG ''Point Carrew'' (WPB-82374), para luego pasar a formar parte de la Armada Argentina.<ref>http://www.histarmar.com.ar/Armada%20Argentina/ArmadaHoy/RioSantiagoP66.htm</ref>
+
+=== Argentina ===
+Desarrolla tareas de control y vigilancia de los espacios fluviales en jurisdicción del [[Área Naval Fluvial]], incluyendo actividades de apoyo a la comunidad, salvamento y transporte de personal y lanchas de la [[Infantería de Marina (Argentina)|Infantería de Marina]]. Cumple, además, con actividades de instrucción de los alumnos de los Institutos de formación.
+
+Durante abril de 2008 colaboró con bomberos de [[Zárate]] en sus traslados para la lucha contra los [[Incendios en el delta del Río Paraná]].<ref>{{cita web |url=http://www.gacetamarinera.com.ar/nota.asp?idNota=112&idSec=11 |título=Copia archivada |fechaacceso=20 de mayo de 2011 |urlarchivo=https://web.archive.org/web/20160304195450/http://www.gacetamarinera.com.ar/nota.asp?idNota=112&idSec=11 |fechaarchivo=4 de marzo de 2016 }}</ref>
+
+En 2009 formó parte de una Campaña Sanitaria en diversos poblados del [[Río Paraná]], atendiendo necesidades clínicas y odontológicas de la población más aislada. En estas misiones fue acompañada por los buques multipropósito [[ARA Ciudad de Zárate (Q-61)]] y [[ARA Ciudad de Rosario (Q-62)]].
+
+==== Década de 2010 ====
+[[Archivo:ARA Rio Santiago (P-66).jpg|thumb|right|250px|ARA ''Río Santiago'' en navegación]]
+Las actividades operativas son variadas. La participación en ejercicios conjuntos y combinados es constante, realizando despliegues en diversos puntos del litoral fluvial argentino.
+
+Además, es frecuente que la unidad colabore en las campañas sanitarias anteriormente mencionadas.<ref>{{cita web |url=http://www.gacetamarinera.com.ar/nota.asp?idNota=3056&idSec=7 |título=Copia archivada |fechaacceso=10 de diciembre de 2011 |urlarchivo=https://web.archive.org/web/20150402161052/http://www.gacetamarinera.com.ar/nota.asp?idNota=3056&idSec=7 |fechaarchivo=2 de abril de 2015 }}</ref> Esta actividad se materializa con el apoyo a poblaciones aisladas e insulares de la ribera del Paraná contribuyendo en los traslados de personal médico y aprovisionamiento de fármacos cedidos por entidades sanitarias gubernamentales, siendo estos los únicos medios de ayuda a dichas poblaciones.
+== Véase también ==
+* [[Anexo:Buques de guerra de Argentina]]
+== Referencias ==
+{{listaref}}
+==Enlaces externos ==
+{{commonscat|ARA Río Santiago (P-66)}}
+{{Control de autoridades}}
+{{ORDENAR:Río Santiago (P-66), ARA}}
+[[Categoría:Patrulleros de la clase Point de Argentina]]
+[[Categoría:Buques de guerra de Argentina en servicio]]
+[[Categoría:Escuadrilla de Ríos]]

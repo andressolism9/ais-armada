@@ -1,0 +1,103 @@
+# ARA La Argentina (D-11)
+# https://es.wikipedia.org/wiki/ARA_La_Argentina_(D-11)
+{{Ficha de barco
+|nombre    = ARA La Argentina (D-11)
+|otros_nombres = 
+|imagen    = 
+|título    = Destructor ARA La Argentina
+|tamaño    = 
+|banderas  = {{Bandera|Argentina|naval|tamaño=48px}}
+|astillero = [[Blohm + Voss]] ([[Hamburgo]], [[Alemania Occidental]])
+|clase     = [[MEKO 360]]
+|tipo      = Destructor
+|operador = no
+|autorizado= 29 de enero de 1979
+|iniciado  = 
+|botado    = 25 de septiembre de 1981
+|asignado  = 1 de mayo de 1983 (afirmación del Pabellón argentino)<br>4 de agosto de 1983 (incorporación a la Flota de Mar)
+|baja      = 
+|destino   = En servicio en la [[División de Destructores]] de la [[Flota de Mar]], [[Base Naval Puerto Belgrano]]
+|precio = 4 300 000
+|desplazamiento = 3600 [[Tonelada|t]] a plena carga
+|eslora    = 125,9 [[Metro|m]]
+|manga     = 14 m
+|puntal    = 
+|calado    = 5,8 m
+|calado_aéreo = 
+|propulsión= 2 [[Turbina de gas|turbinas de gas]] [[COGOG]] Olympus TM-38, 2 turbinas de gas COGOG Tyne RM1C y 2 hélices<ref>{{cita web|título=Destructores Clase A.R.A. "ALMIRANTE BROWN " (Meko 360)|url=http://www.histarmar.com.ar/Armada%20Argentina/ArmadaHoy/LaArgentinameko360.htm|obra=Historia y Arqueología Marítima|fechaacceso=10 de diciembre de 2017}}</ref>
+|potencia  = 60&nbsp;000&nbsp;[[Caballo de fuerza|HP]] Olympus; 9900 HP Tyne
+|velocidad = 30,5 [[Nudo (unidad)|nudos]] con Olympus; 20,5 nudos con Tyne
+|sensores  = Enlace de datos e información:<br>Signaal Sewaco<br>Control de armas:<br>2 Signaal Lirod Director radar/[[optrónico]]<br>1 Signaal WM25<br>Radares:<br>Búsqueda Aire/Superficie: Signaal DA08 con IFF<br>Búsqueda Superficie y control helicópteros: Signaal ZW06<br>Navegación: Decca TM 1226<br>Control de tiro: Signaal STIR<br>[[Sonar]] Atlas Elektronik 80 (DSQS-21BZ) de búsqueda y ataque
+|blindaje  = 
+|armamento = 1 cañón automático OTO Melara 127 mm/54<br>4 montajes dobles de cañones [[Bofors 40 mm|Bofors 40 mm/70]]<br>2 lanzadores cuádruples de misiles antibuque [[Exocet|Exocet MM-40]]<br>1 lanzador óctuple Albatros de misiles superficie-aire [[Selenia Aspide]]<br>2 conjuntos triples de [[Tubo lanzatorpedo|tubos lanzatorpedos]] ILAS 3/324 mm con [[torpedo]]s antisubmarinos Whitehead AS-244
+|guerra_electrónica = SPHINX-SCIMITAR
+|tripulación = 200 personas
+|aeronaves = Dos helicópteros [[Aérospatiale Alouette III]] o [[Airbus Helicopters Fennec]] para guiado trans-horizonte
+|equipamiento_aeronaves = 
+|autonomía = 4500 [[Milla náutica|millas náuticas]] a 18 nudos
+|omi         = 
+|mmsi        = 
+|indicativo_llamada = 
+|notas     = 
+}}
+El destructor '''ARA La Argentina (D-11)''' es un [[destructor]] [[MEKO&nbsp;360]] de la [[Armada Argentina]] construido en los astilleros de [[Blohm + Voss]] situados en [[Hamburgo]], [[Alemania Occidental]]. Fue botado en 1981 y asignado en 1983. Actualmente presta servicio activo con la [[División de Destructores]] (DVDE) con asiento en la [[Base Naval Puerto Belgrano|base naval de Puerto Belgrano]].
+
+== Construcción y entrada en servicio ==
+La construcción de este buque fue autorizada bajo el Plan Nacional de Construcciones Navales del Comando General de la Armada, aprobado por el decreto N.º 956 «S» del 28 de marzo de 1974. El decreto mencionado se complementó con el N.º 285 «S» del 29 de enero de 1979 que aprobó la contratación celebrada con la firma [[Blohm + Voss]].
+
+Este buque fue botado el 25 de septiembre de 1981 siendo su madrina Nelly Sánchez Loria de [[Jorge Isaac Anaya|Anaya]], esposa del comandante en jefe de la Armada. Arribó a la [[Base Naval Puerto Belgrano]] el 18 de julio de 1983 y se incorporó a la 2.ª División de Destructores (actual División de Destructores) el 4 de agosto de ese mismo año.
+
+== Servicio operativo ==
+
+[[Archivo:D11ARALaArgentina.jpg|thumb|left|200px|[[Destructor]] [[misil]]ístico ARA ''La Argentina'' en el dique seco de la [[Base Naval Puerto Belgrano]], en el acto por el Día de la Armada, el 17 de mayo de 2005.]]
+
+Las misiones de este [[destructor]] [[MEKO-360]] comprenden la [[vigilancia]] marítima de la [[Zona Económica Exclusiva]] (Control del Mar); el ataque a blancos de superficie transhorizonte (guiado por helicóptero [[AS-555SN "Fennec"]]) con los [[MBDA Exocet|Exocet MM-40]]; el ataque a blancos submarinos con los torpedos Whitehead AS-244; la defensa aérea de punto con los misiles Selenia/Elsag Albatros y los cañones Breda Bofors de 40&nbsp;mm y el ataque a blancos costeros o de superficie con el cañón Oto Melara de 127&nbsp;mm. Desde que fue incorporado a la 2.ª División de Destructores (actual División de Destructores) participa activamente en ejercitaciones (llamadas Etapas de Mar) con el resto de los buques de la Flota de Mar, el Comando Naval Anfibio y Logístico, la División de Patrullado Marítimo, la Fuerza de Submarinos y aviones y helicópteros de la Aviación Naval. También han tomado parte en numerosas operaciones navales con unidades de otros países.
+
+Se alistó para intervenir en operaciones de combate en el [[golfo Pérsico]] en 1998 junto a la corbeta [[ARA Parker (P-44)|ARA ''Parker'']], ante una eventual segunda intervención contra el régimen de [[Sadam Huseín]] debido a las tensiones de ese año, finalmente este despliegue no se produjo.<ref>{{cita web|url=http://www.lanacion.com.ar/88359-los-buques-argentinos-llevaran-todas-sus-armas|obra=www.lanacion.com.ar|título=Los buques argentinos llevaran todas sus armas|fecha=19 de febrero de 1988|fechaacceso=14 de julio de 2012|fechaarchivo=2 de febrero de 2012|urlarchivo=https://web.archive.org/web/20120202122907/http://www.lanacion.com.ar/88359-los-buques-argentinos-llevaran-todas-sus-armas|deadurl=yes}}</ref>
+
+Entre sus despliegues, la unidad tomó parte en las ediciones 1998 y 2000 del ejercicio combinado [[UNITAS]].
+
+Durante 2006 intervino en el ejercicio combinado [[Fraterno]]. En septiembre de ese año participó, junto con la corbeta [[ARA Espora (P-41)|ARA ''Espora'']] y el buque logístico [[ARA Patagonia (B-1)|ARA ''Patagonia'']] del ejercicio ''Integración'' con la [[Armada de Chile]] en aguas del [[océano Pacífico]].<ref>https://www.eldiariodelfindelmundo.com/noticias/leer/6214/finalizo-el-ejercicio-combinado-integracion.html</ref> También en 2006, culminó un proceso de mejoras que incluyeron un agrandamiento de su cubierta de vuelo, la cual comenzó a ser capaz de operar helicópteros [[SH-3 Sea King]].
+
+En 2008 efectuó un lanzamiento del misil antiaéreo [[Aspide]], luego de haber sido repotenciado por la empresa argentina [[CITEFA]].<ref>{{cita web |url=http://www.gacetamarinera.com.ar/nota.asp?idNota=612&idSec=7 |título=Copia archivada |fechaacceso=25 de mayo de 2011 |urlarchivo=https://web.archive.org/web/20090504184502/http://www.gacetamarinera.com.ar/nota.asp?idNota=612&idSec=7 |fechaarchivo=4 de mayo de 2009 }}</ref> También formó parte del ejercicio aeronaval combinado [[Gringo-Gaucho]], en donde la nave protagonista fue el [[USS George Washington (CVN-73)|USS ''George Washington'']]. Ese mismo año recorrió los canales fueguinos, ejerciendo el derecho de paso en los pasos interoceánicos, visitando posteriormente el puerto de Ushuaia.
+
+=== Década de 2010 ===
+Las actividades operativas son variadas. La participación en ejercicios conjuntos y combinados es constante, realizando despliegues en diferentes puntos del [[Mar Argentino]] y del extranjero.
+
+La unidad prestó apoyo durante su derrotero a la [[Regata Bicentenario Velas Sudamérica 2010]].
+
+En marzo de 2015, navegó 2500 millas náuticas y realizó búsqueda visual y con radar día y noche del pesquero taiwanés ''Hsiang Fu Chuen'', desaparecido a 1200 millas náuticas de la costa argentina, sin resultado favorable.<ref>{{cita web |url=http://www.gacetamarinera.com.ar/nota.asp?idNota=7769&idSec=7 |título=Copia archivada |fechaacceso=25 de marzo de 2015 |urlarchivo=https://web.archive.org/web/20150402094832/http://www.gacetamarinera.com.ar/nota.asp?idNota=7769&idSec=7 |fechaarchivo=2 de abril de 2015 }}</ref> En 2017 a poco de asumir como Ministro de Defensa el radical [[Oscar Aguad]] se produjo una controversia en las relaciones castrenses multinacionales ya que la Armada Argentina se quedó fuera de las ejercitaciones navales Unitas porque no se autorizó a tiempo el despliegue hacia Perú del destructor ARA La Argentina en el Ejercicio Multinacional UNITAS 2017 que reúne a más de 3500 marinos y alrededor de 60 unidades navales, terrestres y aéreas.<ref name="Debuta Aguad con Argentina fuera">{{cita noticia|apellidos1=Aguilera|título=Debuta Aguad con Argentina fuera de ejercitaciones navales|url=https://www.ambito.com/890353-debuta-aguad-con-argentina-fuera-de-ejercitaciones-navales|agencia=Ambito Financiero|fecha=18 de julio de 2017}}</ref>
+
+=== Década de 2020 ===
+En septiembre de 2024 el destructor La Argentina participó del ejercicio conjunto "Aonikenk" llevado a cabo en [[Base Naval de Infantería de Marina Baterías|Baterías]] y [[Base Naval Puerto Belgrano|Puerto Belgrano]] junto con elementos de la Marina y de las otras Fuerzas Armadas.<ref>{{Cita web|url=https://www.argentina.gob.ar/noticias/la-armada-argentina-participo-del-ejercicio-conjunto-aonikenk|título=La Armada Argentina participó del ejercicio conjunto Aonikenk|fecha=26 de septiembre de 2024|sitioweb=Armada Argentina}}</ref>
+
+== Sensores ==
+* '''Control de Armas''': 2 Signaal Lirod Director; 1 Signaal WM25. 
+* '''[[Radar]]es''': un [[radar]] Signaal DA08 con IFF de alerta temprana; un [[radar]] de [[navegación]] y control de [[helicóptero]]s Signaal ZW06; un [[radar]] de [[navegación]] Decca TM 1226; un [[radar]] de control de tiro Signaal STIR.
+* '''[[Sonar]]''': Atlas Elektronik 80 (DSQS-21BZ)
+* '''Sistema de [[Contramedidas electrónicas|Contramedidas Electrónicas]]''': SPHINX-SCIMITAR
+
+== Su nombre ==
+Es el octavo buque que en la [[Armada Argentina]] lleva este nombre, en homenaje a la fragata que en 1817 realizó la famosa campaña corsaria al mando de [[Hipólito Bouchard]] alrededor del mundo. Sus antecesores son: goleta ''[[La Argentina (1828)|La Argentina]]'' (1828), fragata corsaria ''[[La Argentina (1816)|La Argentina]]'' (1816); corbeta ''[[La Argentina (corbeta de 1828)|La Argentina]]'' (1828); goleta corsaria ''[[La Argentina (1828)|La Argentina]]'' (1828); barca ''[[La Argentina (1865)|La Argentina]]'' (1868); corbeta mixta ''[[La Argentina (1884)|La Argentina]]'' (1884); yate clase internacional de 6 [[metro|m]] ''La Argentina'' (1945) y crucero ligero [[ARA La Argentina (C-3)|ARA ''La Argentina'']] (1937).
+== Véase también ==
+* [[Anexo:Buques de guerra de Argentina]]
+* [[Anexo:Destructores de Argentina]]
+* [[Anexo:Organización de la Armada Argentina]]
+== Referencias ==
+{{listaref}}
+
+== Enlaces externos ==
+{{commonscat|ARA La Argentina (D-11)}}
+* [https://web.archive.org/web/20080501012214/http://www.ara.mil.ar/pnav_buques.asp#03 Sitio Oficial Armada Argentina]
+* [https://web.archive.org/web/20180624035935/http://www.fuerzasnavales.com/ Fuerzas Navales - Portal Naval Argentino]
+{{portal|Argentina}}
+{{Control de autoridades}}
+{{ORDENAR:La Argentina (D-11), ARA}}
+[[Categoría:Destructores MEKO-360 de la Armada Argentina]]
+[[Categoría:Buques de guerra de Argentina en servicio]]
+[[Categoría:División de Destructores]]
+[[Categoría:Barcos construidos en Hamburgo]]
+[[Categoría:Barcos de 1981]]
+[[Categoría:Argentina en 1981]]
+[[Categoría:Buques de guerra de los años 1980]]
+[[Categoría:Barcos construidos por Blohm & Voss]]

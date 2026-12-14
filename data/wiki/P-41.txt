@@ -1,0 +1,77 @@
+# ARA Espora (P-41)
+# https://es.wikipedia.org/wiki/ARA_Espora_(P-41)
+{{Ficha de barco
+| nombre = ARA Espora (P-41)
+| imagen = P41Esporax15.jpg
+| titulo = [[Corbeta]] misilística ARA Espora (P-41)
+| tamaño = 300px
+| banderas = {{bandera|Argentina|naval|tamaño=48px}}
+| astillero = [[Astilleros y Fábricas Navales del Estado|AFNE]] [[Astillero Río Santiago|Río Santiago]] ([[Ensenada (Argentina)|Ensenada]], Argentina)
+| clase =  [[MEKO 140]]
+| tipo = [[Corbeta]]
+| operador = no
+| ordenado = 1 de agosto de 1979
+| iniciado = 
+| botado = 28 de enero de 1982
+| asignado = 5 de julio de 1985 (afirmación del Pabellón Argentino)<br />4 de septiembre de 1985 (incorporación a la [[Flota de Mar]])
+| destino = En servicio, asignada en la División de Corbetas, [[Base Naval Puerto Belgrano]]
+| desplazamiento = 1790&nbsp;[[tonelada|t]] a plena carga
+| eslora = 91,2&nbsp;[[metro|m]]
+| manga = 11,1&nbsp;m
+| calado = 4,5&nbsp;m
+| armamento =• 1 [[cañón (artillería)|cañón]] Oto Melara de 76&nbsp;mm<br/>• 4 [[cañón (artillería)|cañones]] Breda 
+Bofors de 40&nbsp;mm/70 (2&nbsp;×&nbsp;2)<br/>• 2 [[ametralladora]]s de 12,7&nbsp;mm<br/>• 4 lanzadores de [[misil]]es MM-38 [[Exocet]] (SSM)<br/>• 2 lanzadores triples de tubos lanzatorpedos ILAS 3/324&nbsp;mm (utiliza [[torpedo]]s Whitehead AS-244))
+| sensores =• '''Enlace de Datos e Información''': Signaal Sewaco<br/>•  '''Control de Armas''': Lirod Director radar/optrónico; 1 Signaal WM22/41.<br/>•  '''[[Radar]]es''':<br/>• 1 [[radar]] de búsqueda Aire/Superficie Signaal DA05 con [[Identificador amigo-enemigo|IFF]]<br/>• 1 [[radar]] de [[navegación]] Decca TM 1226<br/>• 1 [[radar]] de control de tiro Signaal WM2.<br/>•  '''[[Sonar]]''': Atlas Elektronik ASO 4
+| aeronaves = 1 helicóptero ligero 
+| propulsión =• 2 [[motor]]es Semt-Pielstick 16 PC2-5 V 400 [[gasóleo|diésel]]<br/>• 2 [[Hélice (dispositivo)|hélices]]
+| potencia = 20&nbsp;400&nbsp;[[Caballo de fuerza|HP]]
+| velocidad = 27&nbsp;[[nudo (unidad)|nudos]]
+| autonomía = 4000&nbsp;[[milla náutica|mni]] a 18&nbsp;nudos
+| tripulación = 100
+}}
+
+La corbeta '''ARA Espora (P-41)''' ('''CBES''') es una corbeta multipropósito [[MEKO 140]] de la [[Armada Argentina]] que fue construida en el [[Astillero Río Santiago]] (del [[Astilleros y Fábricas Navales del Estado|AFNE]]), situados en [[Ensenada (Buenos Aires)|Ensenada]], [[Argentina]], con licencia y materiales provistos por el astillero [[Blohm + Voss]] de [[Alemania Occidental]].
+
+== Historia ==
+La construcción de este buque fue autorizada por el decreto N.º&nbsp;2310/79 del 1 de agosto de 1979. La corbeta Espora fue botada el 28 de enero de 1982 siendo su madrina [[Lucía Noemí Gentilli]] de [[Leopoldo Fortunato Galtieri|Galtieri]]. Se incorporó a la 2.ª División de Corbetas de la Flota de Mar el 4 de septiembre de 1985. Recibió su pabellón de Guerra el 11 de octubre de 1985, donado por la ciudad de [[Ushuaia]].
+
+Es el quinto buque de la [[Armada Argentina]] que lleva el nombre de ese prócer naval argentino, en cuyo homenaje en el escudo de la corbeta se encuentra una cinta en la que aparece grabada la idea fundamental de una de las expresiones más caracterizadas del coronel de marina [[Tomás Espora]]: «Sólo me precio de poseer lo que la Mar da al Marinero, como así también de tener más heridas en el cuerpo que grados en el uniforme».
+
+== Servicio operativo ==
+Desde su incorporación a la 2.ª División de Corbetas —actual [[División de Corbetas]]— participa en las ejercitaciones con el resto de los buques de la Flota de Mar, la División de Patrullado Marítimo, la Fuerza de Submarinos y aviones y helicópteros de la Aviación Naval. También ha tomado parte en numerosas operaciones navales con unidades de otros países, en ejercicio Pre-Unitas, [[UNITAS]], [[Gringo-Gaucho]], Atlasur, Passex, Gosth, y [[Fraterno]]. 
+
+Durante sus patrullas en el [[mar argentino]], realizó las siguientes capturas de buques pesqueros infractores: BP Jing Yang, BP Garnela, BP Miun Jing, BP Don Wong.
+
+En septiembre de 2006, participó, junto con el destructor [[ARA La Argentina (D-11)|ARA La Argentina]] y el buque logístico [[ARA Patagonia (B-1)|ARA Patagonia]], del ejercicio combinado [[Integración (ejercicio)|Integración]] con la [[Armada de Chile]] en aguas del [[océano Pacífico]].<ref>http://www.eldiariodelfindelmundo.com/noticias/leer/6214/finalizo-el-ejercicio-combinado-integracion.html</ref>
+
+=== Década de 2010 ===
+Las actividades operativas son variadas. La participación en ejercicios conjuntos y combinados es constante, realizando despliegues en diferentes puntos del [[mar argentino]] y del extranjero.<ref>{{cita web|url=http://www.gacetamarinera.com.ar/nota.asp?idNota=2361|título=http://www.gacetamarinera.com.ar 1|urlarchivo=https://web.archive.org/web/20160305011044/http://www.gacetamarinera.com.ar/nota.asp?idNota=2361|fechaarchivo=5 de marzo de 2016}}</ref><ref>{{cita web|url=http://www.gacetamarinera.com.ar/nota.asp?idNota=2409&idSec=7|título=http://www.gacetamarinera.com.ar 2|urlarchivo=https://web.archive.org/web/20160304193556/http://www.gacetamarinera.com.ar/nota.asp?idNota=2409&idSec=7|fechaarchivo=4 de marzo de 2016}}</ref><ref>{{enlace roto|1={{cita web|url=http://www.gacetamarinera.com.ar/nota.asp?idNota=2924|título=http://www.gacetamarinera.com.ar 3}} |2=http://www.gacetamarinera.com.ar/nota.asp?idNota=2924 |bot=InternetArchiveBot }}</ref><ref>{{cita web|url=http://www.gacetamarinera.com.ar/nota.asp?idNota=3154|título=http://www.gacetamarinera.com.ar 4|urlarchivo=https://web.archive.org/web/20141022174716/http://www.gacetamarinera.com.ar/nota.asp?idNota=3154|fechaarchivo=22 de octubre de 2014}}</ref>
+
+A fines de 2011, la unidad fue sometida a reparaciones en el [[Astillero Río Santiago]].<ref>{{cita web|url=http://www.astillero.gba.gov.ar/prensa.html|título=www.astillero.gba.gov.ar|urlarchivo=https://web.archive.org/web/20111216041302/http://www.astillero.gba.gov.ar/prensa.html|fechaarchivo=16 de diciembre de 2011}}</ref>
+
+En octubre de 2012, se destacó en [[Sudáfrica]], participando del ejercicio [[Atlasur]]. Luego de ello, problemas mecánicos demoraron su regreso, hecho que pudo concretarse en enero de 2013.<ref>{{cita web |url=http://www.gacetamarinera.com.ar/nota.asp?idNota=4995 |título=Copia archivada |fechaacceso=25 de marzo de 2015 |urlarchivo=https://web.archive.org/web/20150402132344/http://www.gacetamarinera.com.ar/nota.asp?idNota=4995 |fechaarchivo=2 de abril de 2015 }}</ref>
+
+=== Década de 2020 ===
+En septiembre de 2024 participó del ejercicio conjunto "Aonikenk" llevado a cabo en [[Base Naval de Infantería de Marina Baterías|Baterías]] y [[Base Naval Puerto Belgrano|Puerto Belgrano]] junto con la corbeta [[ARA Robinson (P-45)|ARA Robinson]] y otras unidades de la Marina, además de las otras Fuerzas Armadas.<ref>{{Cita web|url=https://www.argentina.gob.ar/noticias/la-armada-argentina-participo-del-ejercicio-conjunto-aonikenk|título=La Armada Argentina participó del ejercicio conjunto Aonikenk|fecha=26 de septiembre de 2024|sitioweb=Armada Argentina}}</ref>
+
+== Su nombre ==
+
+Es el quinto buque de la Armada Argentina que lleva este nombre, en homenaje al coronel de marina [[Tomás Espora|Tomás Domingo de los Dolores Espora]]. Sus antecesores fueron: el [[bergantín]] Espora (1865); el vapor de guerra Coronel Espora (1867); el torpedero de mar [[ARA Espora (1890)|Espora]] (1890) y el destructor [[ARA Espora (D-21)|ARA Espora]] (1962).
+
+== Véase también ==
+{{Portal|Fuerzas Armadas argentinas}}
+
+== Referencias ==
+{{Listaref}}
+
+==Enlaces externos==
+* {{cita web|url=http://www.ara.mil.ar/pnav_buques.asp#03|título=Sitio Oficial Armada Argentina|urlarchivo=https://web.archive.org/web/20080501012214/http://www.ara.mil.ar/pnav_buques.asp#03|fechaarchivo=1 de mayo de 2008}}
+* [http://www.histarmar.com.ar/Armada%20Argentina/ArmadaHoy/EsporaMeko140.htm Historia y Arqueología Marítima ARA Espora]
+
+{{Control de autoridades}}
+{{ORDENAR:Espora (P-41), ARA}}
+[[Categoría:Corbetas MEKO-140]]
+[[Categoría:Buques de guerra de Argentina en servicio]]
+[[Categoría:Barcos de 1985]]
+[[Categoría:División de Corbetas]]
+[[Categoría:Barcos construidos en Argentina]]

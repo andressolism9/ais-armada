@@ -1,0 +1,80 @@
+# ARA Piedrabuena (P-52)
+# https://es.wikipedia.org/wiki/ARA_Piedrabuena_(P-52)
+{{Ficha de barco
+|nombre    = ARA Piedrabuena (P-52)
+|otros_nombres = 
+|imagen    =Piedra Buena Konk-Kerne.jpg
+|título    = 
+|tamaño    = 
+|banderas  = {{Bandera|Argentina|naval|tamaño=48px}}
+| astillero = [[Naval Group]], astillero Kership en [[Concarneau]], [[Bretaña]], Francia
+|clase     = [[Clase Gowind|OPV-87]]
+|tipo      = [[Buque patrullero|Patrullero oceánico de alta mar]]
+|autorizado = 2018<ref name="defensa.com 5-6-2020">{{cita web|apellidos1=Maíz Sanz|nombre1=Julio|título=Primeras imágenes del futuro patrullero argentino ARA "Piedrabuena"|url=https://www.defensa.com/argentina/primeras-imagenes-futuro-patrullero-argentino-ara-piedrabuena|obra=Defensa.com|fecha=26 de febrero de 2020|fechaacceso=5 de junio de 2020}}</ref>
+|iniciado  = 2020
+|botado    = 1 de octubre de 2020
+|asignado  = 13 de abril de 2021 (afirmación del Pabellón Nacional)
+|destino   = En servicio con la [[División Patrullado Marítimo]] con apostadero en la [[Base Naval Mar del Plata|base naval de Mar del Plata]]
+|desplazamiento = 1650 t
+|eslora    = 87 m
+|manga     = 13,6 m
+|puntal    = 
+|calado    = 3,8 m
+|calado_aéreo = 
+|propulsión = 2 [[motor diésel|motores diésel]] V12 [[ABC]]
+|potencia  = 3500&nbsp;kW
+|velocidad = 21 [[nudo (unidad)|nudos]]
+|sensores  = Sistema de combate Polaris<br>Radar de búsqueda de superficie banda L Terma Scanter 6002<br>Radar de búsqueda de aire y superficie banda L Terma Scanter 4102<br>Sagem EOMS (Sistema Multi-sensor Electro-Óptico) NG<br>Unidad de medida inercial Sagem SIGMA 40D<br>Sistema de ayuda de aterrizaje visual de helicóptero LinkSrechts
+|blindaje  = 
+|armamento = • 1 cañón [[Mk-44 Bushmaster]] de 30&nbsp;mm<br>• 2 ametralladoras de 12,7&nbsp;mm
+|guerra_electrónica = LW ESM [[Inteligencia de señales|COMINT]] Thales Altesse & Vigile<br>Thales Altesse y Vigile
+Lacroix Defensa y Seguridad Sylena
+|tripulación = 30 personas
+|aeronaves = capacidad para 1 helicóptero
+|equipamiento_aeronaves = Helipuerto y hangar
+|autonomía = 4000 [[Milla náutica|mn]]
+|omi         =
+|mmsi        =
+|indicativo_llamada =
+|notas     = 2 (dos) [[RHIB]]
+}}
+El '''Patrullero Oceánico ARA "Piedrabuena" (P-52)'''(POPB) es uno de los cuatro OPV de la [[clase Gowind|clase OPV-87]]<ref name="defensa.com 5-6-2020" /> construidos para la [[Armada Argentina]].<ref>{{cita web|título=Unidades Navales 2020|url=https://www.histarmar.com.ar/Armada%20Argentina/ArmadaArgentina.html|obra=Historia y Arqueología Marítima|fechaacceso=5 de junio de 2020}}</ref><ref>{{cita web|título=Armada de la República Argentina|url=https://militarargentino.webnode.com/armada/|obra=Militar Argentino|fechaacceso=5 de junio de 2020|fechaarchivo=5 de junio de 2020|urlarchivo=https://web.archive.org/web/20200605203254/https://militarargentino.webnode.com/armada/|deadurl=yes}}</ref> Fue puesto en gradas en 2020, botado en 2020 y asignado en 2021. El patrullero se halla en servicio activo en la [[División Patrullado Marítimo]] (DVPM) con asiento en la [[Base Naval Mar del Plata|base naval de Mar del Plata]].
+
+El ARA “Piedrabuena” está clasificado por Código Polar y certificado por la compañía Bureau Veritas para navegar en zonas de hielo de hasta 40 centímetros de espesor.<ref>{{Cita web|url=https://www.argentina.gob.ar/armada/unidades/patrulleros/piedrabuena|título=Patrullero Oceánico ARA "Piedrabuena" (P-52)}}</ref>
+
+== Construcción ==
+Fue bautizado ARA ''Piedrabuena'' en honor al comandante [[Luis Piedrabuena]], siendo el tercer buque en llevar este nombre. El primero fue la fragata [[ARA Piedra Buena (P-36)|ARA Piedra Buena]] de 1948 y el otro fue el destructor [[ARA Piedrabuena (D-29)|ARA Piedrabuena]] de 1977.<ref>{{cita web|título=Destructor "Piedrabuena" 1977|url=https://www.histarmar.com.ar/Armada%20Argentina/Buques1900a1970/DDPiedrabuena-1977.htm|obra=Historia y Arqueología Marítima|fechaacceso=5 de junio de 2020}}</ref>
+
+La botadura fue en 2020 (el 1.º de octubre) en [[Concarneau]] ([[Bretaña]]).<ref>{{Cita noticia|título=Fue botado en Francia el patrullero oceánico multipropósito ARA “Piedrabuena”|url=https://www.argentina.gob.ar/noticias/fue-botado-en-francia-el-patrullero-oceanico-multiproposito-ara-piedrabuena|fecha=2 de octubre de 2020|fechaacceso=2 de octubre de 2020|periódico=Armada Argentina}}</ref> Fue izado el pabellón nacional el 13 de abril de 2021 y entregada la nave a la tripulación argentina.<ref>{{Cita web|url=https://www.infodefensa.com/latam/2021/04/13/noticia-naval-group-entrega-patrullero-piedrabuena-armada-argentina.html|título=Naval Group entrega el patrullero ARA Piedrabuena a la Armada Argentina - Noticias Infodefensa América|fechaacceso=2021-04-13|apellido=Infodefensa.com|nombre=Revista Defensa|fecha=2021-04-13|sitioweb=Infodefensa.com|idioma=es}}</ref>
+=== Características ===
+{{Extracto|Clase Gowind|Argentina}}
+== Historia de servicio ==
+En 2022 el Piedrabuena participó de la Revista Naval en la [[bahía de Guanabara]] (Río de Janeiro) por los festejos del [[Bicentenario de la Independencia de Brasil|Bicentenario de Brasil]] junto a la fragata buque escuela [[ARA Libertad (Q-2)|ARA Libertad]] y naves de otras naciones.<ref>{{Cita web|url=https://gacetamarinera.com.ar/la-fragata-ara-libertad-fondeo-frente-a-rio-de-janeiro/|título=La fragata ARA “Libertad” fondeó frente a Río de Janeiro|fecha=10 de septiembre de 2022|sitioweb=Gaceta Marinera}}</ref> Fue su primera navegación fuera de aguas argentinas desde su arribo de Francia.<ref>{{Cita noticia|título=Desfile naval por los 200 años de Brasil y la Esquadra Brasileira|apellidos=Rivas|nombre=Santiago|url=https://www.pucara.org/post/desfile-naval-por-los-200-a%C3%B1os-de-brasil-y-la-esquadra-brasileira|fecha=8 de septiembre de 2022|periódico=Pucará Defensa}}</ref>
+
+En septiembre de 2024 participó del ejercicio conjunto "Aonikenk" llevado a cabo en [[Base Naval de Infantería de Marina Baterías|Baterías]] y [[Base Naval Puerto Belgrano|Puerto Belgrano]] junto con unidades de la Marina y de las otras Fuerzas Armadas.<ref>{{Cita web|url=https://www.argentina.gob.ar/noticias/la-armada-argentina-participo-del-ejercicio-conjunto-aonikenk|título=La Armada Argentina participó del ejercicio conjunto Aonikenk|fecha=26 de septiembre de 2024|sitioweb=Armada Argentina}}</ref>
+
+== Escudo heráldico del ARA "Piedrabuena" (P-52)<ref>{{Cita web|url=https://www.argentina.gob.ar/armada/unidades/patrulleros/piedrabuena|título=Descripción heráldica Patrullero Oceánico ARA "Piedrabuena" (P-52)}}</ref> ==
+El escudo heráldico es de forma española moderna sostenido por un Ancla antigua de tipo almirantazgo con su cepo de madera y su caña y uñas en color Sable (negro). Está timbrado por una Corona Naval en metal Oro, formada por popas y arboladuras con velas alternadas al estilo de antiguos navíos y llevando en su diadema la sigla A.R.A, como símbolo de su actividad y pertenencia naval y marítima. El escudo conserva en su campo superior derecho, parte del escudo heráldico de su inmediato predecesor el destructor ARA “Piedrabuena” que prestara servicios en la guerra de Malvinas.
+
+El escudo está dividido en cuatro campos, dos superiores y dos inferiores. En el campo de jefe (diestro del escudo) porta sobre fondo de Azur (azul) el emblema de la Armada Argentina en Oro, que consiste en un ancla con cepo, arganeo y cabo entrelazado, que se halla surmontada por un Sol radiante y cruzada por detrás por una pica con un gorro frigio en su extremo diestro. En ese mismo campo porta cuatro estrellas de plata en cada ángulo de ese campo. Ello indica que lo precedieron cuatro buques con el nombre de Piedrabuena en la Armada Argentina, siendo éste el quinto.
+
+El campo superior izquierdo o siniestro del escudo carga sobre fondo de Plata (blanco) la imagen heráldica de su predecesor inmediato el Destructor A.R.A. “Piedrabuena”. Ésta hace referencia además a los espacios marítimos de jurisdicción nacional en que el prestará sus servicios a la Nación.
+
+El campo inferior diestro del escudo lleva sobre fondo de Plata (blanco) la figura de un hipocampo en color negro atrapando con su cola un buque pesquero. Esta imagen es tomada de la heráldica de la Fragata Antisubmarina ARA “Piedrabuena”, reemplazando en la figura original la imagen de un submarino por la del buque pesquero. Encima de la imagen porta el lema latino de "Maritimae Interdicti" (Interdicción Marítima) como descripción de una de sus principales misiones.
+
+El campo inferior izquierdo o siniestro, porta sobre campo de Azur (Azul) una vista en planta de la Isla de los Estados y el perfil del cúter “Luisito”, elementos que refieren directamente al Teniente Coronel de Marina Don Luis Piedrabuena y su contribución al afianzamiento de la soberanía nacional en los mares del sur. Este campo porta sobre sus elementos el lema latino "Quaerere et Liberandum" (Búsqueda y Salvamento Marítimo) también como descripción de su otra misión principal.
+
+== Véase también ==
+* {{Portal|Fuerzas Armadas argentinas}}
+* [[ARA Bouchard (P-51)]]
+* [[ARA Storni (P-53)]]
+* [[ARA Contraalmirante Cordero (P-54)]]
+
+== Referencias ==
+{{Listaref}}
+{{ORDENAR:Piedrabuena (P-52)}}
+{{Control de autoridades}}
+[[Categoría:Buques de la clase Gowind de Argentina]]
+[[Categoría:Barcos construidos en Lorient]]
+[[Categoría:Buques de guerra de los años 2020]]
+[[Categoría:Barcos de 2021]]

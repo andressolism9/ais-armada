@@ -1,0 +1,88 @@
+# ARA Robinson (P-45)
+# https://es.wikipedia.org/wiki/ARA_Robinson_(P-45)
+{{Ficha de barco
+|nombre    = ARA Robinson (P-45)
+|otros_nombres = 
+|imagen    = P45ARARobinson.jpg
+|título    = 
+|tamaño    = 
+|banderas  = {{Bandera|Argentina|naval|tamaño=48px}}
+|astillero = [[Astilleros y Fábricas Navales del Estado|AFNE]] [[Astillero Río Santiago|Río Santiago]] ([[Ensenada (Argentina)|Ensenada]], Argentina)
+|clase     = [[MEKO 140]]
+|tipo      = [[Corbeta]] misilística
+|operador = no
+|autorizado= 1 de agosto de 1979
+|iniciado  = 
+|botado    = 25 de noviembre de 1984
+|asignado  = 28 de agosto de 2000 (afirmación de pabellón)
+|baja      = 
+|destino   = En servicio, asignado en la [[División de Corbetas]] con asiento en la [[Base Naval Puerto Belgrano]]
+|desplazamiento = 1790 toneladas a plena carga
+|eslora    = 91,2 metros
+|manga     = 11,1 metros
+|puntal    = 
+|calado    = 4,5 metros
+|calado_aéreo = 
+|propulsión= 
+|potencia  = 
+|velocidad = 27 nudos
+|sensores  = 
+|blindaje  = 
+|armamento = 1 cañón naval [[OTO Melara 76 mm]]<br>2 [[cañón automático|cañones automáticos]] [[Bofors 40 mm|Bofors L/70]]<br>2 [[ametralladora]]s calibre 12,7 mm<br>4 [[misil antibuque|misiles antibuque]] [[MBDA Exocet|MM.38 Exocet]]
+|guerra_electrónica = 
+|tripulación = 100 personas
+|aeronaves = 1 [[Aérospatiale Alouette III]] o [[Eurocopter Fennec]]
+|equipamiento_aeronaves = 
+|autonomía = 
+|omi         =
+|mmsi        =
+|indicativo_llamada =
+|notas     = 
+}}
+La corbeta '''ARA Robinson (P-45)''' ('''CBRB''') es una [[corbeta]] multipropósito [[MEKO 140]] de la [[Armada Argentina]] construida en el [[Astillero Río Santiago]] (del [[Astilleros y Fábricas Navales del Estado|AFNE]]), situado en [[Ensenada]], [[Argentina]], con licencia y materiales provistos por el astillero [[Blohm + Voss]] de [[Alemania Occidental]].
+
+== Historia ==
+La construcción de este buque fue autorizada por el decreto N.º&nbsp;2310/79 del 1 de agosto de 1979. La corbeta Robinson fue botada el 25 de noviembre de 1984 siendo su madrina Fanny Monté de [[Víctor Martínez|Martínez]].<ref>{{Cita web|url=https://www.argentina.gob.ar/armada/superficie/unidades/corbetas-tipo-meko-140/corbeta-ara-robinson-p-45|título=Corbeta ARA "Robinson" (P-45)|sitioweb=argentina.gob.ar}}</ref> Su construcción se paralizó por más de 10 años, por razones presupuestarias y políticas. En 2000, se reinició su terminación y, finalmente, se incorporó a la [[2.ª División de Corbetas]] de la [[Flota de Mar]] el año 2000.
+
+== Servicio operativo ==
+[[Archivo:DN-SD-05-02988.jpg|thumb|left|ARA Robinson disparando durante un ejercicio]]
+Desde su incorporación a la [[2.ª División de Corbetas]] —actual [[División de Corbetas]]— el buque, participa en las ejercitaciones con el resto de los buques de la Flota de Mar, la División de Patrullado Marítimo, la Fuerza de Submarinos y aviones y helicópteros de la Aviación Naval. También ha tomado parte en numerosas operaciones navales con unidades de otros países.
+
+En 2002, navegó hasta [[Sudáfrica]] para participar en el ejercicio [[Atlasur]] junto con su gemela [[ARA Spiro (P-43)|ARA Spiro]].<ref>{{cita noticia|apellidos1=Polack|nombre1=María Elena|título=Costosas maniobras navales en Sudáfrica|url=http://www.lanacion.com.ar/387263-costosas-maniobras-navales-en-sudafrica|fechaacceso=18 de octubre de 2016|obra=[[La Nación (Argentina)]]|fecha=9 de abril de 2002|fechaarchivo=19 de octubre de 2016|urlarchivo=https://web.archive.org/web/20161019000634/http://www.lanacion.com.ar/387263-costosas-maniobras-navales-en-sudafrica|deadurl=yes}}</ref> Al año siguiente prestó apoyo al buque ''Seacor Lenga'' de National Geographic en la búsqueda sin éxito de los restos del crucero {{ARA|General Belgrano}}.<ref>{{cita noticia|apellidos1=Bocchicchio|nombre1=Silvio|título=Llegó a puerto el Seacor Lenga|url=http://www.lanacion.com.ar/481169-llego-a-puerto-el-seacor-lenga|fechaacceso=18 de octubre de 2016|obra=[[La Nación (Argentina)]]|fecha=16 de marzo de 2003|fechaarchivo=23 de julio de 2015|urlarchivo=https://web.archive.org/web/20150723080228/http://www.lanacion.com.ar/481169-llego-a-puerto-el-seacor-lenga|deadurl=yes}}</ref>
+
+Integró el ejercicio [[Fraterno]] de 2005. En 2006, acompañó en su visita a la Argentina al patrullero irlandés [[LÉ Eithne (P31)|LÉ Eithne]], el cual efectuó el viaje para conmemorar los 150 años de la muerte del almirante [[Guillermo Brown]] (nacido en [[Irlanda]]).<ref>{{cita noticia|apellidos1=Lehmann|nombre1=Graciela|título=LÉ Eithne, un buque de guerra en son de paz|url=http://www.lanacion.com.ar/786383-le-eithne-un-buque-de-guerra-en-son-de-paz|fechaacceso=18 de octubre de 2016|obra=[[La Nación (Argentina)]]|fecha=6 de marzo de 2006|fechaarchivo=19 de octubre de 2016|urlarchivo=https://web.archive.org/web/20161019005149/http://www.lanacion.com.ar/786383-le-eithne-un-buque-de-guerra-en-son-de-paz|deadurl=yes}}</ref> Poco tiempo después, fue protagonista del apoyo al rompehielos [[ARA Almirante Irízar]] durante el incendio que este sufriera en 2007.<ref>{{cita noticia|apellidos1=Rodríguez|nombre1=Fernando|título=Ardió el rompehielos Almirante Irízar|url=http://www.lanacion.com.ar/899369-ardio-el-rompehielos-almirante-irizar|fechaacceso=18 de octubre de 2016|obra=[[La Nación (Argentina)]]|fecha=12 de abril de 2007|fechaarchivo=1 de junio de 2014|urlarchivo=https://web.archive.org/web/20140601222827/http://www.lanacion.com.ar/899369-ardio-el-rompehielos-almirante-irizar|deadurl=yes}}</ref> En 2008, navegó nuevamente hasta [[Sudáfrica]] para participar en el ejercicio [[Atlasur]] junto con su gemela {{ARA|Rosales|P-42|6}}, ambos apoyados por el buque tanque {{ARA|Ingeniero Julio Krause|B-13|6}}.
+
+Las actividades operativas son variadas. La participación en ejercicios conjuntos y combinados es constante, realizando despliegues en diferentes puntos del [[Mar Argentino]] y del extranjero.
+
+Durante enero de 2012, la unidad realizó tareas de patrullado en la [[Zona Económica Exclusiva]], controlando 40 buques de pesca.
+
+=== Década de 2020 ===
+En septiembre de 2024 participó del ejercicio conjunto "Aonikenk" llevado a cabo en [[Base Naval de Infantería de Marina Baterías|Baterías]] y [[Base Naval Puerto Belgrano|Puerto Belgrano]] junto con la corbeta [[ARA Espora (P-41)|ARA Espora]] y otras unidades de la Marina además de las otras Fuerzas Armadas.<ref>{{Cita web|url=https://www.argentina.gob.ar/noticias/la-armada-argentina-participo-del-ejercicio-conjunto-aonikenk|título=La Armada Argentina participó del ejercicio conjunto Aonikenk|fecha=26 de septiembre de 2024|sitioweb=Armada Argentina}}</ref>
+
+== Sensores ==
+* '''Enlace de Datos e Información''': Signaal Sewaco. 
+* '''Control de Armas''': Lirod Director radar/[[optrónico]]; 1 Signaal WM22/41. 
+* '''[[Radar]]es''': un radar de búsqueda Aire/Superficie Signaal DA05 con [[Identificador amigo-enemigo|IFF]]; un radar de [[navegación]] Consilium Selesmar; un radar de control de tiro Signaal WM2.
+* '''[[Sonar]]''': Atlas Elektronik ASO 4
+
+== Nombre ==
+Es el segundo buque de la [[Armada Argentina]] que lleva el nombre del [[Carlos Robinson (marino)|Carlos Robinson]], oficial veterano de la [[Campaña Naval de 1814]], muerto en acción mientras comandaba la [[Cañonera (buque)|Cañonera]] N.º&nbsp;4 en el Combate de La Colonia durante la [[guerra del Brasil]].
+
+== Véase también ==
+{{Portal|Fuerzas Armadas argentinas}}
+*  [[Anexo:Buques de guerra de Argentina]]
+== Referencias ==
+{{listaref}}
+
+== Enlaces externos ==
+
+* [http://www.ara.mil.ar Sitio Oficial de la Armada Argentina]
+* [http://www.histarmar.com.ar/Armada%20Argentina/ArmadaHoy/RobinsonMeko140.htm Información del ARA Robinson (P-45)]
+
+{{Control de autoridades}}
+{{ORDENAR:Robinson (P-45), ARA}}
+[[Categoría:Corbetas MEKO-140]]
+[[Categoría:Buques de guerra de Argentina en servicio]]
+[[Categoría:División de Corbetas]]
+[[Categoría:Barcos de 2000]]
+[[Categoría:Barcos construidos en Argentina]]

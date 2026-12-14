@@ -1,0 +1,59 @@
+# ARA Baradero (P-61)
+# https://es.wikipedia.org/wiki/ARA_Baradero_(P-61)
+{{Ficha de barco
+| nombre = ARA ''Baradero'' (P-61)
+| imagen = 
+| titulo = 
+| tamaño = 
+| banderas = {{bandera|Argentina|naval|tamaño=48px}}
+| astillero = Israel Aircraft Industries división Ramta
+| clase =  [[Lancha rápida]] [[Clase Dabur]]
+| ordenado = 
+| iniciado = 
+| botado = 
+| asignado = 1978 
+| destino = En servicio en la Agrupación Lanchas Rápidas APLA, [[Base Naval Ushuaia]]
+| desplazamiento = 39&nbsp;[[tonelada|t]] a plena carga
+| sensores = Radar Decca 101
+| eslora = 19,8&nbsp;[[metro|m]]
+| manga = 5,5&nbsp;m
+| calado = 1,8&nbsp;m
+| armamento =• 2 cañones automáticos Oerlikon de 20&nbsp;mm<br />• 4 ametralladoras MGS de 12,7&nbsp;mm
+| propulsión =• 2 motores diésel GM&nbsp;12&nbsp;V&nbsp;-&nbsp;71&nbsp;TA <br />• 2 hélices
+| potencia = 840&nbsp;[[caballo de vapor|CV]]
+| velocidad = 19&nbsp;[[nudo (unidad)|nudos]]
+| autonomía = 450&nbsp;[[milla náutica|mni]] a 13&nbsp;nudos
+| tripulación = 9 hombres
+}}
+La '''ARA Baradero (P-61)''' es una de las cuatro lanchas rápidas de la [[clase Dabur]] de Argentina. Fue asignada en 1979 y es parte de la [[Agrupación Lanchas Rápidas]] (APLA), junto a sus gemelas Dabur y las lanchas [[ARA Intrépida (P-85)|ARA Intrépida]], [[ARA Indómita (P-86)|ARA Indómita]] y [[ARA Zurubí (P-55)|ARA Zurubí]]. Su apostadero es la [[Base Naval Ushuaia]].
+
+Fueron construidas en [[Israel]] y entraron en servicio en la [[Armada Argentina]] en 1978. Poseen un radar de navegación Decca 101. Construidas en aluminio, su casco y superestructura están pintados de color negro mate.
+
+== Su nombre ==
+Representa a la ciudad de [[Baradero]], en la [[Provincia de Buenos Aires]].
+
+== Servicio operativo ==
+En 1978, tras un breve paso por el Área Naval Fluvial y, por las tensiones con [[Chile]], fue trasladada en el transcurso del mismo año a la ciudad de [[Ushuaia]], perteneciente al Área Naval Austral, en donde opera patrullando los canales e islas de la zona.
+
+=== ONUCA ===
+Desde 1990 hasta 1992 participó, junto a sus tres gemelas y un destacamento de Sanidad Naval, de la misión [[ONUCA]] de [[Naciones Unidas]] en el [[Golfo de Fonseca]], con comando general en [[Tegucigalpa]] y puerto sede en San Lorenzo, próximo a [[Choluteca (ciudad)|Choluteca]]. Fue transportada hasta la zona de operaciones por el transporte [[ARA Canal Beagle (B-3)]] y regresada por el transporte [[ARA Bahía San Blas (B-4)]]. La misión consistió en el control de la evolución del proceso de paz a través de los diferentes afluentes de agua de esa zona geográfica, para ello las unidades argentinas se presentaron pintadas de blanco y sin armamento.
+
+=== Década de 2010 ===
+Las actividades operativas son variadas. La participación en ejercicios conjuntos y combinados es constante, manteniendo el adiestramiento de sus tripulaciones en una difícil área como lo es la de los canales fueguinos.<ref>{{cita web |url=http://www.gacetamarinera.com.ar/nota.asp?idNota=1786&idSec=7 |título=Copia archivada |fechaacceso=3 de diciembre de 2011 |urlarchivo=https://web.archive.org/web/20100501064105/http://www.gacetamarinera.com.ar/nota.asp?idNota=1786&idSec=7 |fechaarchivo=1 de mayo de 2010 }}</ref> Además, es frecuente que la unidad colabore en el relevamiento y reaprovisionamiento de los puestos de vigilancia y control de tránsito marítimo en la [[Isla de los Estados]] y el [[Canal de Beagle]].
+
+En marzo de 2014, brindó apoyo y escolta a la regata ''Velas Latinoamérica 2014''.<ref>{{cita web |url=http://www.gacetamarinera.com.ar/nota.asp?idNota=6307 |título=Copia archivada |fechaacceso=30 de marzo de 2015 |urlarchivo=https://web.archive.org/web/20150402141711/http://www.gacetamarinera.com.ar/nota.asp?idNota=6307 |fechaarchivo=2 de abril de 2015 }}</ref>
+== Véase también ==
+* [[TNC 45]]
+* [[Anexo:Buques de guerra de Argentina]]
+== Referencias ==
+{{listaref}}
+
+== Enlaces externos ==
+* [https://web.archive.org/web/20110621233156/http://www.ara.mil.ar/pag.asp?idItem=287 Sitio Oficial Armada Argentina]
+{{ORDENAR:Baradero}}
+{{Control de autoridades}}
+[[Categoría:Patrulleros de la clase Dabur de Argentina]]
+[[Categoría:Buques de guerra de Argentina en servicio|Baradero]]
+[[Categoría:Agrupación Lanchas Rápidas]]
+[[Categoría:Barcos de 1978]]
+[[Categoría:Barcos construidos en Israel]]

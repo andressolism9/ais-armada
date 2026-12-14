@@ -1,0 +1,91 @@
+# ARA Puerto Deseado (Q-20)
+# https://es.wikipedia.org/wiki/ARA_Puerto_Deseado_(Q-20)
+{{Ficha de barco
+| nombre = ARA Puerto Deseado (Q-20) (BOPD)
+| imagen = Q20ARAPuertoDeseado.jpg
+| título = Buque oceanográfico ARA Puerto Deseado en la Base Naval Mar del Plata.
+| banderas = {{Bandera|Argentina|naval|tamaño=48px}}
+| astillero = [[Astilleros Argentinos Río de la Plata|ASTARSA]] ([[San Fernando (Buenos Aires)|San Fernando]], [[Provincia de Buenos Aires|Buenos Aires]], Argentina)
+| clase = no
+| tipo = [[Buque oceanográfico|Oceanográfico]]
+| operador = [[Armada Argentina]]
+| ordenado = 7 de diciembre de 1971
+| botado = 8 de diciembre de 1976 
+| asignado = 11 de diciembre de 1978
+| destino = En servicio
+| desplazamiento = 2133&nbsp;[[Tonelada|t]]
+| eslora = 70,8&nbsp;m
+| manga = 13,2&nbsp;m
+| puntal = 6,6&nbsp;m
+| calado = 4,5&nbsp;m
+| velocidad = 15&nbsp;[[nudo (unidad)|nudos]]
+| armamento = No posee
+| aeronaves = No posee
+| propulsión = • 2 motores [[gasóleo|diésel]] [[MAN AG]] modelo 9L20/27 de 900 kW c/u<br>• 2 motores eléctricos de corriente alternada marca [[ABB]] de 380 V, 120 kW para propulsión auxiliar<br>• sistema de hélice de paso variable BERG<br>• 4 alternadores Stamford modelo MHC 534 C2 de 380 V, 50 Hz, accionados por motores diésel marca MTU-Mercedez Benz de 12 cilindros en "V"<br>• 1 alternador auxiliar [[Siemens AG|Siemens]] de 400V 50 HZ, accionados un motor diésel Deutz de 6 cilindros en línea
+| autonomía =• 12&nbsp;000&nbsp;[[milla náutica|millas náuticas]] a 12&nbsp;nudos<br>• 90 días
+| tripulación = 11&nbsp;oficiales<br>• 14&nbsp;suboficiales<br>• 47&nbsp;cabos
+}}
+[[Archivo:ARA "Puerto Deseado".jpg|miniaturadeimagen|ARA "Puerto Deseado"]]
+El buque oceanográfico '''ARA Puerto Deseado (Q-20)''' ('''BOPD''') es un [[Buque oceanográfico|oceanográfico]] perteneciente al [[CONICET]] y operado por la [[Armada Argentina]]. Fue botado en 1976 y puesto en servicio en 1978.<ref name=armada>{{Cita web|url=https://www.argentina.gob.ar/armada/superficie/unidades/buque-oceanografico-ara-puerto-deseado-q-20|título=Buque Oceanográfico ARA "Puerto Deseado" (Q-20)|fechaacceso=26 de enero de 2025|sitioweb=Armada Argentina}}</ref>
+
+Fue construido por los [[Astilleros Argentinos Río de la Plata]] (Astarsa) de [[San Fernando (Buenos Aires)|San Fernando]], [[provincia de Buenos Aires]] por contrato con la Armada Argentina de 1971 y transferido al CONICET por convenio de 1972. Fue operado por la Armada por acuerdo de 1978, renovado en 1996.<ref name=armada />
+
+Izó su [[Bandera de la Argentina|pabellón nacional]] en 1982 y su pabellón de guerra en 1984, donado por el pueblo de [[Puerto Deseado]], [[provincia de Santa Cruz]].<ref name=armada />
+
+== Construcción y características ==
+
+Fue construido por contrato con la [[Armada Argentina]] del 7 de diciembre de 1971, y transferido al [[CONICET]] por un convenio aprobado el 28 de julio de 1972. Su construcción estuvo a cargo del astillero [[Astarsa]] de [[San Fernando (Buenos Aires)|San Fernando]], [[Provincia de Buenos Aires|Buenos Aires]].<ref name="Janes 1981">{{Cita publicación|título=Jane's fighting ships 1981-82|isbn=0-7106-0728-8|año=1981|página=30}}</ref> Fue puesto en gradas el 17 de marzo de 1976 y botado el 4 de diciembre de 1976.<ref name="Janes 1981" />
+
+El buque [[Desplazamiento (náutica)|desplaza]] 2133&nbsp;[[tonelada]]s con carga estándar.<ref name="Janes 1981" /> Tiene una [[eslora]] de 76,8&nbsp;[[metro]]s, una [[Manga (náutica)|manga]] de 15,8&nbsp;m y un [[Calado (náutica)|calado]] de 6,5&nbsp;m.<ref name="Janes 1981" />
+
+Es propulsado por dos [[Motor diésel|motores diésel]] [[Fiat]] de 3600&nbsp;[[Caballo de fuerza|hp]], que le permiten desarrollar una velocidad de 15&nbsp;[[Nudo (unidad)|nudos]] (27&nbsp;[[Kilómetro por hora|km/h]]).<ref name="Janes 1981" />
+
+De casco reforzado, diseño autóctono, equipado con laboratorios para realizar campañas de investigación en el [[mar argentino]] y en la [[Antártida]].
+
+=== Equipamiento ===
+El equipamiento científico incluye equipos gravamétricos, magnetómetros, sistemas sísmicos, sonar de alta frecuencia y un laboratorio geológico, para cumplir tareas en el estudio sistemático del mar y sus recursos, junto con programas cooperativos de investigación.
+
+== Servicio operativo ==
+
+Durante la [[guerra de las Malvinas]], intervino como unidad de tareas en el operativo «León&nbsp;I,» con funciones de control del tránsito marítimo en el [[Río de la Plata]] exterior. Posteriormente fue designado buque hospital, dependiendo del [[teatro de operaciones]] del [[Océano Atlántico|Atlántico Sur]], para lo que fue pintado de blanco con marcas de la [[Cruz Roja]] en ambas bandas.
+
+Está asignado a la [[Agrupación Naval Hidrográfica]], su apostadero se encuentra en la [[Base Naval Mar del Plata]], en la provincia de Buenos Aires y participa, junto al {{ARA|Almirante Irizar|Q-5|6}}, durante el verano de la Campaña Antártica.
+
+En 2003 colaboró con el buque [[Seacor Lenga]] de National Geographic en la búsqueda sin éxito de los restos del crucero {{ARA|General Belgrano|C-4|6}}.<ref>{{Cita noticia|título=Llegó a puerto el Seacor Lenga|url=http://www.lanacion.com.ar/nota.asp?nota_id=481169|fechaacceso=6 de septiembre de 2018|idioma=es|fechaarchivo=6 de mayo de 2009|urlarchivo=https://web.archive.org/web/20090506102504/http://www.lanacion.com.ar/nota.asp?nota_id=481169|deadurl=yes}}</ref>
+
+En 2007, ARA Puerto Deseado y {{ARA|Comodoro Rivadavia|Q-11|6}} fueron reequipados por Kongsberg Gruppen con sistemas batimétricos en un programa patrocinado por el [[Programa de Desarrollo de las Naciones Unidas]].<ref>[http://www.km.kongsberg.com/ks/web/nokbg0238.nsf/AllWeb/FF628A62EE1DB1C7C1257299005263AF?OpenDocument KONGSBERG installs echo sounders on Argentine Navy survey ships]</ref> Desde entonces, el ARA Puerto Deseado estuvo involucrado en la investigación de la [[Plataforma continental de Argentina|plataforma continental]] del [[Mar Argentino]] que finalmente fue entregada el 22 de abril de 2009 a la [[Organización de las Naciones Unidas]], con un territorio oceánico de {{Esd|1 700 000 [[km²]]}} para ser reconocidos como parte de Argentina, como se rige por la Convención sobre la Plataforma Continental y la [[Convención sobre el Derecho del Mar]].<ref name="bbc-2009-04-22">{{cita noticia|url=http://news.bbc.co.uk/1/hi/world/americas/8011539.stm|editorial=BBC News|título=Argentina claims vast ocean area | fecha=22 de abril de 2009}}</ref><ref>{{Cita web |url=http://www.irizar.org/cav08-09-inicio-4.html |título=El buque Oceanográfico ARA” Puerto Deseado”, inicia la CAV 08-09 |fechaacceso=6 de septiembre de 2018 |fechaarchivo=1 de diciembre de 2017 |urlarchivo=https://web.archive.org/web/20171201032054/http://www.irizar.org/cav08-09-inicio-4.html |deadurl=yes }}</ref><ref>{{Cita web |url=http://www.gacetamarinera.com.ar/nota.asp?idNota=1010&idSec=7 |título=El Senado bonaerense resalta el aporte del buque oceanográfico “Puerto Deseado” |fechaacceso=6 de septiembre de 2018 |urlarchivo=https://web.archive.org/web/20110723025530/http://www.gacetamarinera.com.ar/nota.asp?idNota=1010&idSec=7 |fechaarchivo=23 de julio de 2011 }}</ref>
+
+=== Década de 2010 ===
+La unidad se mantiene realizando diversas navegaciones científicas, apoyando además las [[Campañas antárticas de la Argentina (2010 a 2019)|Campañas Antárticas de Verano]].
+
+En marzo de 2010 comenzó a realizar estudios del lecho marino para [[YPF]].<ref>{{Cita web |url=http://www.nuestromar.org/noticias/ciencia_tecnologia_y_educacion/31_03_2010/29743 |título=''elabora estudios en el marco de un convenio entre YPF y el CONICET en procura de realizar una utilización de los recursos del lecho marino'' |fechaacceso=6 de septiembre de 2018 |urlarchivo=https://web.archive.org/web/20110929185041/http://www.nuestromar.org/noticias/ciencia_tecnologia_y_educacion/31_03_2010/29743 |fechaarchivo=29 de septiembre de 2011 }}</ref>
+
+En 2011, 2012, 2013 y 2014 prestó apoyo a la campaña SAMOC (South Atlantic Meridional Overturning Circulation) en aguas de [[Brasil]].<ref>{{Cita web|url=http://www.hidro.gov.ar/Noticias/RENoticias.asp?idnot=293|título=SHN {{!}} Servicio de Hidrografía Naval|fechaacceso=6 de septiembre de 2018|sitioweb=www.hidro.gov.ar|idioma=ES}}</ref>
+
+Durante febrero de 2012 fue la primera nave en asistir a la siniestrada [[Estación Antártica Comandante Ferraz]], desembarcado personal con elementos de lucha contra incendios.<ref>{{cita web |url=http://www.gacetamarinera.com.ar/printNota.asp?idNota=3836 |título=Copia archivada |fechaacceso=30 de marzo de 2015 |urlarchivo=https://web.archive.org/web/20150402132524/http://www.gacetamarinera.com.ar/printNota.asp?idNota=3836 |fechaarchivo=2 de abril de 2015 }}</ref>
+
+Durante octubre de 2014, mientras ejecutaba la campaña SAMOC en Brasil, apoyó la búsqueda del velero argentino Tunante II.<ref>{{cita web |url=http://www.gacetamarinera.com.ar/nota.asp?idNota=7194 |título=Copia archivada |fechaacceso=30 de marzo de 2015 |urlarchivo=https://web.archive.org/web/20150402090310/http://www.gacetamarinera.com.ar/nota.asp?idNota=7194 |fechaarchivo=2 de abril de 2015 }}</ref> En noviembre del mismo año, mientras operaba en el [[Banco Burdwood|Área Marina Protegida Namuncurá-Banco Burdwood]] en el marco de la iniciativa Pampa Azul, brindó apoyo asistencia sanitaria a un tripulante del pesquero Argenova XIV.<ref>{{cita web |url=http://www.gacetamarinera.com.ar/nota.asp?idNota=7396 |título=Copia archivada |fechaacceso=30 de marzo de 2015 |urlarchivo=https://web.archive.org/web/20150924020605/http://www.gacetamarinera.com.ar/nota.asp?idNota=7396 |fechaarchivo=24 de septiembre de 2015 }}</ref> En diciembre, comenzó el proyecto franco-argentino ''Malvinas-CASSIS'' en el [[Océano Atlántico Sur]].<ref>{{cita web |url=http://www.gacetamarinera.com.ar/nota.asp?idNota=7556 |título=Copia archivada |fechaacceso=30 de marzo de 2015 |urlarchivo=https://web.archive.org/web/20150402161252/http://www.gacetamarinera.com.ar/nota.asp?idNota=7556 |fechaarchivo=2 de abril de 2015 }}</ref>
+
+En 2017 participó con personal del CONICET a bordo del fallido operativo de búsqueda y rescate del submarino [[ARA San Juan (S-42)|ARA San Juan]] de la Armada Argentina en las aguas del [[golfo San Jorge]].<ref>{{Cita web|url=https://defonline.com.ar/defensa/submarino-ara-san-juan-el-dia-a-dia-de-la-busqueda/|título=Submarino ARA “San Juan”: El día a día de la búsqueda|fechaacceso=26 de enero de 2025|fecha=24 de noviembre de 2017|sitioweb=DEF}}</ref>
+{{VT|Campañas antárticas de la Argentina (2010 a 2019)}}
+Tras más de cuatro décadas de servicio y luego de completar sus últimas campañas oceanográficas hacia finales de la década de 2010, el buque ingresó a gradas del astillero [[Tandanor]] entre 2020 y 2021 para tareas de mantenimiento y carenado. Sin embargo, debido a la antigüedad de su planta motriz y a las restricciones presupuestarias del [[Consejo Nacional de Investigaciones Científicas y Técnicas (Argentina)|CONICET]] —organismo propietario de la unidad—, la embarcación no volvió a operar de forma regular. Desde entonces permanece amarrada en su apostadero habitual de la [[Base Naval Mar del Plata]] en condición de inactividad, mientras que las campañas de investigación científica en el [[Mar Argentino]] pasaron a ser cubiertas exclusivamente por el buque oceanográfico [[ARA Austral (Q-21)]].
+
+== Véase también ==
+* [[Anexo:Buques auxiliares de Argentina]]
+* [[Cabo de Hornos (AGS-61)]]
+== Referencias ==
+{{listaref}}
+
+== Enlaces externos ==
+{{commonscat|Q20 Puerto Deseado (ship, 1978)}}
+* [https://web.archive.org/web/20110621225018/http://www.ara.mil.ar/pag.asp?idItem=295 Sitio Oficial Armada Argentina]
+* [http://www.conicet.gov.ar Sitio Oficial CONICET]
+
+{{Control de autoridades}}
+{{ORDENAR:Puerto Deseado (Q-20), ARA}}
+[[Categoría:Buques de investigación de Argentina]]
+[[Categoría:Buques de guerra de Argentina en servicio]]
+[[Categoría:CONICET]]
+[[Categoría:Barcos de 1976]]
+[[Categoría:Agrupación de Buques Hidrográficos]]
+[[Categoría:Barcos construidos en Argentina]]

@@ -1,0 +1,36 @@
+# ARA Ciudad de Ensenada (Q-3)
+# https://es.wikipedia.org/wiki/ARA_Ciudad_de_Ensenada_(Q-3)
+{{Ficha de barco
+| nombre = ARA Ciudad de Ensenada (Q-3)
+| banderas = {{bandera|Argentina|naval|tamaño=48px}}
+| astillero = [[Astillero Río Santiago]], [[provincia de Buenos Aires]], Argentina
+| tipo = [[Lancha de Instrucción para Cadetes|Lancha de instrucción para cadetes]] (LICA)
+| botado = 18 de octubre de 2021
+| asignado = 16 de abril de 2024
+| destino = En servicio con la [[Escuela Naval Militar (Argentina)|Escuela Naval Militar]] de [[La Plata]]
+| desplazamiento = 282 t
+| eslora = 34 m
+| manga = 8 m
+| calado = 2,20 m
+| propulsión = 2 motores [[Scania]]
+| potencia = 550 kW c/u
+| velocidad = 12 nudos
+| autonomía = 4000 mn
+| tripulación = 3 oficiales, 4 suboficiales, 33 cadetes
+}}
+La lancha LICA '''ARA Ciudad de Ensenada (Q-3)''' es una [[Lancha de Instrucción para Cadetes|lancha de instrucción para cadetes]] de la [[Armada Argentina]].
+
+== Construcción ==
+Es un proyecto entre el [[Astillero Río Santiago]], [[Tandanor]] y la [[Armada Argentina]] comenzado en 2013 para el diseño de una lancha de instrucción para la [[Escuela Naval Militar (Argentina)|Escuela Naval Militar]]. Esta primera unidad fue botada el 18 de octubre de 2021. Así entró en servicio operativo en 2024. Fue formalizada su entrega con la afirmación del el pabellón nacional celebrado en la [[Escuela Naval Militar (Argentina)|Escuela Naval]] de [[La Plata]] el 16 de abril de 2024. Junto a la unidad gemela, lancha [[ARA Ciudad de Berisso]].<ref>{{Cita publicación|título=Lanchas de instrucción de cadetes (LICA)|publicación=Boletín Centro Naval|url=https://www.centronaval.org.ar/boletin/BCN862/862-MARTIN.pdf|apellidos=Martín|nombre=Ignacio|fecha=2024-01-01|número=862}}</ref><ref>{{Cita web|url=https://www.argentina.gob.ar/noticias/se-realizo-la-afirmacion-de-pabellon-en-las-nuevas-lanchas-lica-incorporadas-la-armada|título=Se realizó la afirmación de pabellón en las nuevas lanchas LICA incorporadas a la Armada Argentina|fecha=16 de abril de 2024|sitioweb=Armada Argentina}}</ref>
+
+== Historia operativa ==
+La unidad cumplió su primer adiestramiento operativo en el ejercicio combinado "Acrux" XI en aguas del [[río Paraná]] el 22 de julio de 2024 junto con su gemela, la [[ARA Ciudad de Berisso]], y junto con unidades de la [[Marina de Brasil]] y la [[Armada Nacional del Uruguay]].<ref>{{Cita web|url=https://www.zona-militar.com/2024/07/22/cobertura-la-armada-argentina-desplego-por-primera-vez-en-un-ejercicio-combinado-a-su-nueva-lancha-lica-ara-ciudad-de-ensenada/|título=Cobertura – La Armada Argentina desplegó por primera vez en un ejercicio combinado a su nueva lancha LICA ARA Ciudad de Ensenada|fecha=22 de julio de 2024|sitioweb=Zona Militar}}</ref>
+
+== Referencias ==
+{{listaref}}
+
+{{control de autoridades}}
+{{ORDENAR:Ciudad de Ensenada}}
+[[Categoría:Buques auxiliares de Argentina]]
+[[Categoría:Barcos de 2024]]
+[[Categoría:Barcos construidos en Argentina]]

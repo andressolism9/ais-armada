@@ -1,0 +1,73 @@
+# ARA Teniente Olivieri (A-2)
+# https://es.wikipedia.org/wiki/ARA_Teniente_Olivieri_(A-2)
+{{Ficha de barco
+| nombre = ARA Teniente Olivieri (A-2)<br>Marsea 10
+| imagen = ARA Teniente Olivieri (A-2) Antartida.jpg
+| título = ARA Teniente Olivieri en la [[isla Rey Jorge]], durante la campaña antártica 08/09.
+| tamaño = 
+| banderas = {{bandera|Argentina|naval|tamaño=48px}}
+| astillero = [[Quality Shipyards]] ([[Houma (Luisiana)|Houma]], [[Luisiana]], [[Estados Unidos]])
+|clase = 
+|tipo = [[Remolcador]] [[AHTS]]
+| botado = 
+| asignado = 1981 {{small|(original)}}<br>1987 {{small|(Armada Argentina)}}
+| baja = 
+| destino = En servicio, asignado al Comando Naval Anfibio y Logístico, con asiento en la [[Base Naval Puerto Belgrano]]
+| desplazamiento = 1640&nbsp;[[tonelada|t]]
+| eslora = 56,3&nbsp;[[metro|m]]
+| manga = 12,2&nbsp;[[metro|m]]
+| puntal = 
+| calado = 
+| calado_aéreo = 
+| propulsión =• 2 GM/EMD 16-645 E6<br />• 2 hélices
+| potencia = 3230&nbsp;HP
+| velocidad = 14&nbsp;[[nudo (unidad)|nudos]]
+| sensores = 
+| blindaje = 
+| armamento = 2 ametralladoras MGS 12,7&nbsp;[[mm]]
+| guerra_electrónica = 
+| tripulación =• 6 oficiales<br />• 22 suboficiales.
+| aeronaves = 
+| equipamiento_aeronaves = 
+| autonomía = 2800&nbsp;[[milla náutica|mn]] a 10&nbsp;[[nudo (unidad)|nudos]]
+| notas = 
+}}
+
+El aviso '''ARA Teniente Olivieri (A-2)''' ('''AVTO''') es un aviso de la [[Armada Argentina]] de 1640&nbsp;t de [[Desplazamiento (náutica)|desplazamiento]] y 58&nbsp;m de [[eslora]].<ref name=armada>{{Cita web|url=https://www.argentina.gob.ar/armada/superficie/unidades/avisos/aviso-ara-teniente-olivieri-2|título=Aviso ARA "Teniente Olivieri" (A-2)|sitioweb=Armada Argentina}}</ref> Es un remolcador tipo [[AHTS]] (''anchor handling tug supply vessel'') botado en 1981 como '''Marsea 10'''.<ref>{{Cita web|url=http://shipbuildinghistory.com/shipyards/small/quality.htm|título=QUALITY SHIPYARDS|idioma=en|sitioweb=shipbuildinghistory.com}}</ref> Fue adquirido en 1987.<ref name=armada />
+== Construcción ==
+Fue construido por [[Quality Shipyard]] ([[Nueva Orleans]]), para ser utilizado como soporte y remolque de plataformas petroleras, con el nombre de ''Marsea 10''. Posteriormente, en noviembre de 1987, fue adquirido por la ''U.S. Maritime Administration'', para transporte y provisión de combustible y agua a otros buques (600/800 [[Tonelada|t]] de líquidos).
+== Servicio operativo ==
+Interviene en diversos ejercicios combinados y conjuntos, desempeñándose como buque auxiliar, ejemplo de ello son las maniobras locales llamadas "Etapas de Mar" y los ejercicios "Anfibio". Actualmente presta servicios en la [[Base Naval Puerto Belgrano]], cumpliendo diversas tareas como remolque de unidades mayores. Ejemplo de ello es su participación en el ejercicio [[UNITAS]] de 1998.
+
+En marzo de 2004 remolcó para su posterior hundimiento al pesquero ''Antonino Miralles'' en [[Puerto Madryn]], el cual pasó a ser un destino para buceadores.<ref>http://www.lanacion.com.ar/585217</ref>
+
+Participó del ejercicio [[Fraterno]] en 2006. Nuevamente integró el [[UNITAS]] en 2007. Durante el año siguiente, en 2008, remolcó al averiado rompehielos {{ARA|Almirante Irízar}} desde [[Puerto Belgrano]] hasta el [[Río de la Plata]], para que sea reparado tras el incendio sufrido por este. A fines de ese año y comienzos de 2009 formó parte por primera vez de una campaña antártica, como unidad integrante de la ''[[Patrulla Antártica Naval Combinada]]'', junto a la [[Armada de Chile]].
+
+=== Década de 2010 ===
+Las actividades operativas son variadas. La participación en ejercicios conjuntos y combinados es constante. Además, la unidad comenzó esta década participando en una [[Campañas antárticas de la Argentina (2010 a 2019)|campaña antártica]]<ref>{{cita web |url=http://www.gacetamarinera.com.ar/nota.asp?idNota=1776&idSec=7 |título=Copia archivada |fechaacceso=6 de diciembre de 2011 |urlarchivo=https://web.archive.org/web/20100501064846/http://www.gacetamarinera.com.ar/nota.asp?idNota=1776&idSec=7 |fechaarchivo=1 de mayo de 2010 }}</ref> y la Patrulla Antártica Naval Combinada con unidades chilenas. Ocasionalmente, brindó relevamiento y apoyo a los puestos de control y vigilancia en la [[Isla de los Estados]].<ref>{{cita web |url=http://www.gacetamarinera.com.ar/printNota.asp?idNota=1593 |título=Copia archivada |fechaacceso=6 de diciembre de 2011 |urlarchivo=https://web.archive.org/web/20150924020625/http://www.gacetamarinera.com.ar/printNota.asp?idNota=1593 |fechaarchivo=24 de septiembre de 2015 }}</ref>
+
+En 2011 la unidad dio apoyo al traslado de una compuerta de dique desde el [[Astillero Río Santiago|Río Santiago]] hasta [[Puerto Belgrano]].<ref>{{cita web |url=http://www.gacetamarinera.com.ar/nota.asp?idNota=2649&idSec=7 |título=Copia archivada |fechaacceso=6 de diciembre de 2011 |urlarchivo=https://web.archive.org/web/20160305012550/http://www.gacetamarinera.com.ar/nota.asp?idNota=2649&idSec=7 |fechaarchivo=5 de marzo de 2016 }}</ref>
+
+En marzo de 2014, brindó apoyo y escolta a la regata ''Velas Latinoamérica 2014''.<ref>{{cita web |url=http://www.gacetamarinera.com.ar/nota.asp?idNota=6307 |título=Copia archivada |fechaacceso=30 de marzo de 2015 |urlarchivo=https://web.archive.org/web/20150402141711/http://www.gacetamarinera.com.ar/nota.asp?idNota=6307 |fechaarchivo=2 de abril de 2015 }}</ref>
+
+Durante marzo de 2015 rescató a un turista francés varado en una cueva en [[Bahía Aguirre]].<ref>{{cita web |url=http://www.gacetamarinera.com.ar/nota.asp?idNota=7712 |título=Copia archivada |fechaacceso=25 de abril de 2015 |urlarchivo=https://web.archive.org/web/20160304214127/http://www.gacetamarinera.com.ar/nota.asp?idNota=7712 |fechaarchivo=4 de marzo de 2016 }}</ref> En abril de ese año llevó adelante una misión de recuperación de una boya hidro-oceanográfica perteneciente a la empresa YTEC S.A., la cual había quedado a la deriva en el [[Estrecho de Magallanes]].<ref>{{cita web |url=http://www.gacetamarinera.com.ar/nota.asp?idNota=7842&idSec=7 |título=Copia archivada |fechaacceso=16 de abril de 2015 |urlarchivo=https://web.archive.org/web/20150416053439/http://www.gacetamarinera.com.ar/nota.asp?idNota=7842&idSec=7 |fechaarchivo=16 de abril de 2015 }}</ref>
+
+Se halla asignado al Comando Naval Anfibio y Logístico (COAL), con asiento en la [[Base Naval Puerto Belgrano]], y cumple como buque de estación en la zona de [[Ushuaia]].<ref>{{Cita web|url=https://www.zona-militar.com/2024/10/04/el-aviso-ara-teniente-olivieri-regresa-a-puerto-belgrano-tras-seis-meses-de-servicio-en-ushuaia/|título=El aviso ARA “Teniente Olivieri” de la Armada Argentina regresa a Puerto Belgrano tras seis meses de servicio en Ushuaia|fecha=4 de octubre de 2024|sitioweb=Zona Militar}}</ref>
+== Nombre ==
+Es el primer buque que lleva este nombre en la [[Armada Argentina]], en homenaje al guardiamarina Olivieri, caído en combate durante [[Ataque al ARA Alférez Sobral|el ataque]] al aviso [[ARA Alférez Sobral (A-9)|ARA Alférez Sobral]], durante la [[Guerra de Malvinas]].
+== Véase también ==
+* [[Anexo:Buques auxiliares de Argentina]]
+== Referencias ==
+{{listaref}}
+
+== Enlaces externos ==
+{{commonscat|ARA Teniente Olivieri (A-2)}}
+* [https://web.archive.org/web/20110621225334/http://www.ara.mil.ar/pag.asp?idItem=292 Sitio Oficial Armada Argentina]
+
+{{Control de autoridades}}
+{{ORDENAR:Teniente Olivieri (A-2), ARA}}
+[[Categoría:Avisos de Argentina]]
+[[Categoría:Buques de guerra de Argentina en servicio]]
+[[Categoría:Comando Naval Anfibio y Logístico]]
+[[Categoría:Remolcadores de Argentina]]
+[[Categoría:Buques auxiliares de Argentina]]

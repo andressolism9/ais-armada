@@ -1,0 +1,45 @@
+# ARA Ciudad de Zárate (Q-61)
+# https://es.wikipedia.org/wiki/ARA_Ciudad_de_Z%C3%A1rate_(Q-61)
+{{Ficha de barco
+| nombre = ARA Ciudad de Zárate (Q-61)<br>USCGC Red Cedar (WLM-688)
+| imagen = Q61 Ciudad de Zárate.jpg
+| tamaño = 300px
+| banderas = [[Archivo:Ensign of the United States Coast Guard.svg|48px]] {{bandera|Argentina|naval|tamaño=48px}}
+| astillero = [[United States Coast Guard Yard]] ([[Baltimore]], [[Maryland]], [[Estados Unidos]])
+| clase = [[Clase Red Cedar|Red Cedar]]
+| tipo = Balizador / multipropósito
+| operador = no
+| asignado = 30 de marzo de 1999 (incorporado)
+| destino = En servicio, asignado a la División Patrullado Fluvial, con asiento en la Base Naval Zárate
+| desplazamiento = 525 Tn.
+| eslora = 49,05 m
+| manga = 10 m
+| calado = 2 m
+| propulsion = Dos Motores Caterpilar D398 de 900 HP C/U - Dos hélices de paso controlable (bow thruster) hélices de proa - Dos Palas de Timón
+| velocidad = 12,6 nudos
+| tripulación = 31 hombres
+| generadores = Dos GM diesel de 100 kW c/u
+| capacidad de grúas = 2 ganchos (10 Tn y 5 Tn)
+| embarcaciones menores = 1 Lancha casco de aluminio equipada con: Equipo de Comunicaciones - Sonda - Motor de 130 HP.
+}}
+El multipropósito '''ARA Ciudad de Zárate (Q-61)''' ('''MPCZ''') es un [[Buque balizador|balizador]] costero de la [[clase Red]] botado originalmente como '''USCGC Red Cedar (WLM-688)''' para la [[Guardia Costera de Estados Unidos]]. Fue incorporado por la [[Armada Argentina]] el 30 de marzo de 1999 y se encuentra en servicio con la División Patrullado Fluvial.
+
+== Historia ==
+El USCGC Red Cedar (WLM-688) fue construido por el [[United States Coast Guard Yard|Coast Guard Yard]] a principios de la década de 1970. Era el penúltimo de una serie de las cinco unidades [[clase Red]].<ref>{{Cita libro|título=Jane's Fighting Ships 1981-82|año=1981|editorial=Jane's Publishing Limited Company|isbn=0-7106-0728-8|página=707|idioma=en|apellido-editor=Moore|nombre-editor=John}}</ref> Tiene capacidad de romper ''packs'' de hielo de hasta 60&nbsp;cm de espesor, pudiendo abrir brechas navegables.
+
+Fue incorporado por la Argentina el 30 de marzo de 1999. Incorporado por la [[Armada Argentina]] como «ARA Ciudad de Zárate (Q-61)», sirve en la [[Escuadrilla de Ríos]], [[Área Naval Fluvial]], con asiento en la [[Base Naval Zárate]].
+
+Desarrolla tareas de control y vigilancia de los espacios fluviales en jurisdicción del Área Naval Fluvial, incluyendo actividades de apoyo a la comunidad, salvamento y transporte de personal y lanchas de la [[Infantería de Marina]]. Participa en ejercicios conjuntos y combinados, realizando despliegues en diversos puntos del litoral fluvial argentino. Además, realiza el adiestramiento de cadetes, como los de la Escuela Nacional Fluvial.
+
+Por otra parte, todos los años la unidad colabora en las campañas sanitarias para poblaciones aisladas en el [[río Paraná]],<ref>{{cita web |url=http://www.gacetamarinera.com.ar/nota.asp?idNota=3056&idSec=7 |título=Copia archivada |fechaacceso=10 de diciembre de 2011 |urlarchivo=https://web.archive.org/web/20150402161052/http://www.gacetamarinera.com.ar/nota.asp?idNota=3056&idSec=7 |fechaarchivo=2 de abril de 2015 }}</ref><ref>{{cita web |url=http://www.gacetamarinera.com.ar/nota.asp?idNota=3351&idSec=7 |título=Copia archivada |fechaacceso=10 de diciembre de 2011 |urlarchivo=https://web.archive.org/web/20110926154923/http://www.gacetamarinera.com.ar/nota.asp?idNota=3351&idSec=7 |fechaarchivo=26 de septiembre de 2011 }}</ref> habiendo realizado su última participación a mediados de 2013.<ref>{{cita web |url=http://www.gacetamarinera.com.ar/nota.asp?idNota=5575 |título=Copia archivada |fechaacceso=1 de abril de 2015 |urlarchivo=https://web.archive.org/web/20150402123424/http://www.gacetamarinera.com.ar/nota.asp?idNota=5575 |fechaarchivo=2 de abril de 2015 }}</ref>
+== Véase también ==
+* [[Anexo:Buques auxiliares de Argentina]]
+== Referencias ==
+{{Listaref}}
+== Enlaces externos ==
+* [https://www.argentina.gob.ar/armada Sitio de la Armada Argentina]
+{{Control de autoridades}}
+{{ORDENAR:Ciudad de Zárate (Q-61), ARA}}
+[[Categoría:Buques de guerra de Argentina en servicio]]
+[[Categoría:Escuadrilla de Ríos]]
+[[Categoría:Balizadores de la clase Red de Argentina]]

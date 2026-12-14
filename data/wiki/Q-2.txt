@@ -1,0 +1,132 @@
+# ARA Libertad (Q-2)
+# https://es.wikipedia.org/wiki/ARA_Libertad_(Q-2)
+{{Ficha de barco
+| nombre = ARA Libertad (Q-2)
+| imagen =ARA Libertad 1998.jpg  
+| titulo = La fragata Libertad en Estados Unidos (1998)
+| tamaño =
+| banderas = {{bandera|Argentina|naval|tamaño=48px}}
+| astillero = [[Astillero Río Santiago]] ([[Ensenada (Argentina)|Ensenada]], Argentina)
+| clase = no
+| tipo = Fragata - [[buque escuela]]
+| operador = no
+| ordenado = 
+| iniciado = 11 de diciembre de 1953
+| botado = 30 de mayo de 1956
+| asignado = 28 de mayo de 1963 (recibido)<br>28 de mayo de 1963 (afirmación del Pabellón Argentino)
+| destino = En servicio
+| desplazamiento = 3765&nbsp;[[tonelada|t]] a plena carga
+| eslora = 103,75&nbsp;[[metro|m]]
+| manga = 14,31&nbsp;[[metro|m]]
+| calado = 6&nbsp;[[metro|m]]
+| puntal = 57&nbsp;[[metro|m]]
+| armamento =  4 cañones Hotchkiss de 47&nbsp;[[milímetro|mm]] como batería de saludo
+| aeronaves = 
+| propulsion = 2 motores [[gasóleo|diésel]] [[Sulzer]] de enclochados a un solo eje a través de un sistema Pomini.
+| potencia = 2 × 1200&nbsp;[[caballo de vapor|CV]]  
+| velocidad = 13,8&nbsp;Nudos
+| autonomía =
+| tripulación =• 24 jefes y oficiales<br>• 187 hombres de tripulación<br>• 150 cadetes embarcados
+}}
+
+La fragata '''ARA Libertad (Q-2)''' o, simplemente, '''fragata Libertad''', es el [[buque escuela]] de la [[Armada Argentina]]. Es  un [[Embarcación de vela|barco de vela]], una [[fragata]] de tres palos ([[trinquete (náutica)|trinquete]], [[palo mayor|mayor]] y [[mesana]]) y [[bauprés]], con [[Gavia (vela)|gavias]] dobles (cinco perchas perpendiculares por palo que puede bracearse hasta 45°), construida en el [[Astillero Río Santiago]]. La altura máxima del palo mayor es de 49,8&nbsp;[[metro|m]] y tiene seis guinches eléctricos para maniobra de velas. Tiene 27 velas de [[Tereftalato de polietileno|dacron]], son 15&nbsp;cuadras, 5&nbsp;foques, 6&nbsp;cuchillas y una cangreja, con una superficie total de 2652&nbsp;m². La fragata ''Libertad'' tiene como misión completar la formación profesional de los guardiamarinas de la Armada Argentina, contribuyendo al incremento de sus conocimientos marítimos e integrándolos a la vida en el mar. Asimismo, contribuye a la política exterior representando a la [[República Argentina]] en los puertos en los que recala, donde difunde la realidad geográfica, cultural y productiva de su país. 
+
+Desde su entrega, la fragata ha recorrido más de 800&nbsp;000&nbsp;[[millas náuticas]] alrededor del mundo y fuera de su apostadero ha pasado el equivalente a 17&nbsp;años en el mar. Por sus cubiertas han pasado y se han formado alrededor de 11&nbsp;000&nbsp;marinos de la Armada Argentina, fomentando las relaciones navales internacionales, estrechando los vínculos profesionales y de amistad con las armadas de otros países. En más de treinta y cinco viajes de instrucción que ha realizado, visitó 60 países y más de 400 puertos extranjeros.
+
+== Historia ==
+El primer remache de su quilla fue puesto el 11 de diciembre de 1953. La nave inició su vida como barco de instrucción recorriendo los mares del mundo ; fue diseñado y construido en 1953 en el ARS, como parte del proceso de modernización militar del gobierno de Juan D. Perón y botado tres años después. Entre 1954 y 1955 se produjeron variaciones en el proyecto original y la configuración de la nave.<ref name="diariojornada_1">http://www.diariojornada.com.ar/128949/sociedad/Tareas_de_mantenimiento_para_la_fragata_Libertad_en_Ensenada</ref> Botado su casco el 30 de mayo de ese año, su construcción y alistamiento sufrieron los avatares de la situación política argentina. Los trabajos prosiguieron en los siguientes años con diversas modificaciones en el aparejo, que quedó como de fragata de tres palos en agosto de 1956.
+Por decreto N.º&nbsp;7922, del 27 de abril de 1956 —durante la Revolución Libertadora (Argentina)— se le impuso el nombre Libertad.<ref name="ARA">{{cita web|url=http://www.ara.mil.ar/fragata09/historia.asp|título=Historia de la Fragata Libertad|fechaacceso=11 de enero de 2013|fecha=|obra=Estado Mayor General de la Armada|urlarchivo=https://web.archive.org/web/20121222061646/http://www.ara.mil.ar/fragata09/historia.asp|fechaarchivo=22 de diciembre de 2012}}</ref>
+[[Archivo:Libertad 2 crop.jpg |miniatura |300px |Velas desplegadas.]]
+La construcción del [[buque escuela]] a vela, encarada en el Astillero Río Santiago del AFNE (Astilleros y Fábricas Navales del Estado), llegó a su fin el 28 de mayo de 1963 con la entrega oficial a la [[Armada Argentina]] de la fragata ARA ''Libertad'' (Q-2), que relevó de su tarea al [[Crucero (buque de guerra)|crucero]] [[ARA La Argentina (C-3)|ARA ''La Argentina'']] y a la legendaria fragata [[Fragata Presidente Sarmiento|ARA ''Presidente Sarmiento'']].<ref name="ARA"/>
+
+La Fragata ARA Libertad fue diseñada por [[Amelio D'Arcangelo]], el primer argentino que obtuvo el título de ingeniero naval y que, en 1991 obtuvo el premio 'William H. Web'. Siendo marino de la Armada Argentina, le encargaron el diseño del casco de la Fragata. D´Arcangelo analizó planos y diseños de los clippers más famosos de la historia para diseñar el casco de la Fragata.<ref>{{Cita web|url=http://www.aain.org.ar/documentos/la_fragata_libertad.pdf|título=ACADEMIA NACIONAL DE INGENIERÍA, Homenaje a la Fragata Libertad|fechaacceso=5 de noviembre de 2019|fechaarchivo=13 de julio de 2019|urlarchivo=https://web.archive.org/web/20190713062555/http://www.aain.org.ar/documentos/la_fragata_libertad.pdf|deadurl=yes}}</ref>Tras el golpe de Estado de 1955 el reconocido ingeniero fue despojado de su cátedra y cargo como profesor de Ingeniería Naval en la UBA debido a la intervención militar de la universidad, impedido de dar clases y suspendido todos los proyectos Navales fue pasado a situación de retiro y despojado de su grado militar por [[Isaac Rojas]] Tras ello se exilia a los EE.&nbsp;UU donde fue profesor de ingeniería naval por [[Instituto de Tecnología de Massachusetts|MIT]] ("Massachusetts Institute of Technology").<ref name=":1">{{Cita web|url=https://www.lib.umich.edu/faculty-history/faculty/amelio-milo-d%E2%80%99arcangelo/memoir|título=Memoir {{!}} Faculty History Project|fechaacceso=15 de junio de 2019|sitioweb=www.lib.umich.edu}}</ref>
+
+El [[mascarón de proa]] es una escultura femenina tallada en una sección de 6&nbsp;m de longitud de [[roble colorado]], realizada entre 1963 y 1964 por el escultor Carlos García González<ref>{{cita web|url=http://www.lacapitalmdp.com/noticias/La-Ciudad/2012/04/08/214219.htm|título=Carlos García González talló el mascarón de la Fragata Libertad|obra=http://www.lacapitalmdp.com|fechaacceso=29 de julio de 2017}}</ref> y aunque en la talla aparece el nombre [[Niké]] (Victoria en idioma griego), su nombre es Úrsula recordando a su primera esposa.<ref>{{cita web|url=http://www.clarin.com/politica/historia-Ursula-mascaron-proa-Fragata_0_844115769.html|título=La historia de "Ursula", el mascarón de proa de la Fragata|obra=Clarin.com|fechaacceso=13 de diciembre de 2015}}</ref>
+
+Las pruebas de mar comenzaron recién a fines de 1961 y fueron llevadas a término bajo el comando del [[capitán de navío]] Atilio Porretti con el bautismo de un temporal del [[Océano Atlántico|Atlántico]] Sur en marzo de 1962 y se incorporó a la División Instrucción, comenzando su vida de buque escuela.<ref name="ARA"/>
+
+En el año 1963 —aún sin colocarle el [[mascarón de proa]]— zarpó del puerto de Buenos Aires en su primer viaje de instrucción al mando del [[capitán de navío]] Horacio Ferrari, junto con los oficiales Orlando Pérez Cobo y Heinz Otto Grunewald; fue el oficial de relaciones públicas el [[capitán de corbeta]] auditor Mario A. Manfredi.
+
+En 1964 participó por primera vez en una regata oceánica para grandes veleros, entre los puertos de [[Lisboa]] ([[Portugal]]) y [[Hamilton (Bermudas)]], y poco tiempo más tarde en la «Operation Sail» que se llevó a cabo en el [[río Hudson]].{{cita requerida}} En 1966 recorrió 1335&nbsp;millas, en 1976 navegó 1247&nbsp;millas, en 1979 hizo 1029&nbsp;millas, en 1981 alcanzó 1115 millas y en 1987 hizo 1173&nbsp;millas.
+
+Año 1965 realizó un viaje de nueve meses siendo este viaje el tercero de la fragata ''Libertad'' y el primero de ellos en recorrer el mundo.
+
+En 1992, participó de la «[[Gran Regata Colón]] 92» que se realizó en conmemoración de los 500 años de la llegada de los españoles a [[América]].
+
+El 2 de octubre de 2003 sufrió un incendio mientras se encontraba anclada frente al puerto español de [[Ferrol]], durante el correspondiente viaje de instrucción. El suceso dañó severamente el casco del navío y los dormitorios de los aspirantes a guardiamarina, con un resultado de cinco internados por principio de asfixia. El fuego se controló luego de tres horas de trabajo por parte de tres autobombas. En consecuencia, entre el 2004 y el 2006, los viajes de instrucción se realizaron a bordo del transporte rápido multipropósito [[ARA Hércules (B-52)|ARA ''Hércules'']].
+
+En el año 2004 se inició, nuevamente en el mismo astillero que la vio nacer, un completo proceso de modernización de media vida, que finalizó el 2 de marzo de 2007. La remodelación del buque escuela incluyó el reemplazo del sistema propulsor, la planta eléctrica, el sistema central de aire acondicionado, el cambio de la cubierta y la reparación integral de toda la estructura. También incluyó una reforma en los sollados de los guardiamarinas para poder incluir comodidades para las nuevas generaciones de mujeres que cursan en la Escuela Naval.
+
+En el Viaje de Instrucción del año 2007 embarcaron, por primera vez, cadetes mujeres de la Escuela Naval, aprovechando la nueva disposición de sollados que se efectuó en la Modernización de Media Vida entre finales de 2004 y principios de 2007 en el [[Astillero Río Santiago]]. Ese mismo año ganó la ''Boston Teapot'', ubicando a la Argentina como uno de los países con más triunfos en esta competencia náutica.<ref>{{Cita web|url=http://www.nuestromar.org/noticias/defensa_seguridad_y_proteccion11811_112007_la_fragata_libertad_gano_la_boston_teapot|título=La fragata Libertad ganó la Boston Teapot {{!}} NUESTROMAR|fechaacceso=4 de septiembre de 2018|sitioweb=www.nuestromar.org}}</ref><ref>{{Cita web|url=http://www.histarmar.com.ar/Armada%20Argentina/ArmadaHoy/LIbertad.htm|título=ArmadaHoy|fechaacceso=4 de septiembre de 2018|sitioweb=www.histarmar.com.ar}}</ref>
+
+Fue protagonista de la [[Regata Bicentenario Velas Sudamérica 2010]], junto a sus pares de [[Sudamérica]] y otros países,<ref>{{cita web |url=http://www.lanacion.com.ar/1225006-un-papelon-con-la-fragata-libertad |título=Un papelón con la Fragata Libertad |fechaacceso=11 de enero de 2013 |fecha=23 de enero de 2010 |obra=Diario La Nación |fechaarchivo=22 de octubre de 2012 |urlarchivo=https://web.archive.org/web/20121022235621/http://www.lanacion.com.ar/1225006-un-papelon-con-la-fragata-libertad |deadurl=yes }}</ref> así como en la edición del [[Velas Latinoamérica]] de 2014.
+
+En 2015, se dispuso su entrada en los [[Astilleros Río Santiago]] donde se iniciaron trabajos de restauración y modernización de la nave en dique seco,<ref>[http://www.eldia.com/la-ciudad/ponen-a-punto-a-la-fragata-libertad-en-astillero-rio-santiago-59530 Ponen a punto a la Fragata Libertad en Astillero Río Santiago]. El Día, 28 de mayo de 2015.</ref> que incluyeron pintado de casco, sellado del buque, renovación de ánodos, anclas y cadenas (14 grilletes por banda), trabajos en líneas de ejes y timón, reparaciones en calderas y soldadura, etc.<ref name="diariojornada_1"/>
+
+En 2017 por cuestiones de reducción presupuestaria, el viaje de la fragata, que solía durar siete meses, fue reducido a seis meses mientras que su tripulación permanente fue reducida de 78 a 34 marinos. El recorte fue ejecutado desde el Ministerio de Defensa, que conduce el radical [[Julio Martínez (político argentino)|Julio Martínez]] por 7 millones de pesos. Esto fue criticado por especialistas debido a que un menor tiempo en altamar implica que las personas que hacen este viaje tengan como consecuencia menor capacitación navegando.<ref name="un emblema nacional recortado">{{cita noticia|apellidos1=Gasper|título=Fragata Libertad, un emblema nacional recortado|url=http://diariohoy.net/politica/fragata-libertad-un-emblema-nacional-recortado-91688|agencia=Diario hoy.net|fecha=23 de marzo de 2017|fechaacceso=26 de marzo de 2017|urlarchivo=https://web.archive.org/web/20170327083215/http://diariohoy.net/politica/fragata-libertad-un-emblema-nacional-recortado-91688|fechaarchivo=27 de marzo de 2017}}</ref>
+
+En 2022 participó de la Revista Naval en la [[bahía de Guanabara]] (Río de Janeiro) por los festejos del [[Bicentenario de la Independencia de Brasil|Bicentenario de Brasil]] junto al patrullero oceánico [[ARA Piedrabuena (P-52)|ARA Piedrabuena]].<ref>{{Cita web|url=https://gacetamarinera.com.ar/la-fragata-ara-libertad-fondeo-frente-a-rio-de-janeiro/|título=La fragata ARA “Libertad” fondeó frente a Río de Janeiro|fecha=10 de septiembre de 2022|sitioweb=Gaceta Marinera}}</ref>
+
+== Retención en Ghana ==
+{{AP|Retención de la fragata Libertad en Ghana}}
+El 2 de octubre de 2012, por pedido del fondo NML Capital Limited fue retenida en el Puerto de Tema,<ref>{{cita web|url=http://www.valormundial.com/la-fragata-libertad-presa-de-un-fondo-buitre-solo-cubre-el-1-de-la-deuda-argentina-bloomberg-004964.html|título=La fragata Libertad, presa de un fondo buitre, sólo cubre el 1% de la deuda argentina: Bloomberg - valormundial|editorial=|fechaacceso=13 de diciembre de 2015|fechaarchivo=22 de diciembre de 2015|urlarchivo=https://web.archive.org/web/20151222074413/http://www.valormundial.com/la-fragata-libertad-presa-de-un-fondo-buitre-solo-cubre-el-1-de-la-deuda-argentina-bloomberg-004964.html|deadurl=yes}}</ref> lo que llevó a una queja del canciller argentino [[Héctor Timerman]] ante diversos organismos en las [[Naciones Unidas]] (ONU) por ser claramente violatoria al derecho internacional por tratarse de una embarcación de guerra.<ref>{{cita web|url=http://www.clarin.com/politica/quedaron-Ghana-restricciones-resignados_0_800320030.html|título=Los que se quedaron en Ghana, con más restricciones y resignados|obra=Clarin.com|fechaacceso=13 de diciembre de 2015}}</ref>El 14 de noviembre, el Gobierno argentino, presentó una demanda judicial en el Tribunal Internacional del Derecho del Mar, con sede en Hamburgo, contra el gobierno de Ghana.<ref>{{cita web|url=http://tn.com.ar/politica/fragata-libertad-el-gobierno-presentara-una-demanda-contra-ghana_286927|título=Fragata Libertad: el Gobierno presenta demanda contra Ghana|obra=Todo Noticias|fechaacceso=13 de diciembre de 2015}}</ref> 
+
+El 20 de octubre de 2012, por «falta de garantías para los [[derechos humanos]] de sus 326 tripulantes» dejando a bordo únicamente al [[Capitán de navío|capitán]] y una [[Tripulación|dotación]] mínima necesaria para atender a la fragata», según un comunicado de [[Ministerio de Relaciones Exteriores y Culto (Argentina)|Cancillería]]. quedando a bordo 44 militares, que defendieron con sus armas<ref>{{Cita noticia|título=Con rifles, los marinos impidieron el traslado de la Fragata Libertad|url=http://www.lanacion.com.ar/1525166-con-rifles-los-marinos-impidieron-el-traslado-de-la-fragata-libertad|fechaacceso=4 de septiembre de 2018|idioma=es|fechaarchivo=26 de noviembre de 2012|urlarchivo=https://web.archive.org/web/20121126091846/http://www.lanacion.com.ar/1525166-con-rifles-los-marinos-impidieron-el-traslado-de-la-fragata-libertad|deadurl=yes}}</ref><ref>{{Cita noticia|apellidos=aires|nombre=agencias buenos|título=Ghana: marineros impidieron con armas el traslado de la Fragata Libertad|url=http://www.cronista.com/economiapolitica/Ghana-marineros-impidieron-con-armas-el-traslado-de-la-Fragata-Libertad-20121109-0128.html|fechaacceso=4 de septiembre de 2018|periódico=El Cronista|urlarchivo=https://web.archive.org/web/20180905065130/https://www.cronista.com/economiapolitica/Ghana-marineros-impidieron-con-armas-el-traslado-de-la-Fragata-Libertad-20121109-0128.html|fechaarchivo=5 de septiembre de 2018}}</ref> 
+
+El 28 de noviembre la Organización Marítima Internacional (OMI) certificó que la fragata ''Libertad'' es un buque militar y por lo tanto es inembargable.<ref>http://www.minutouno.com/notas/269686-confirman-que-la-fragata-libertad-no-puede-embargarse</ref> El 15 de diciembre, bajo comunicado oficial N.º&nbsp;188&nbsp;107, el ITLOS (Tribunal Internacional del Derecho del Mar) dio la razón a la Argentina y dispuso liberar la fragata, la cual arribó al puerto de Mar del Plata, Argentina el 9 de enero, con un multitudinario acto de bienvenida.<ref>http://www.itlos.org/fileadmin/itlos/documents/press_releases_english/PR_188_E.pdf</ref><ref>{{Cita web|url=http://www.telam.com.ar/notas/201301/4074-miles-de-argentinos-vivieron-una-jornada-de-fiesta-para-recibir-a-la-fragata-libertad.html|fechaarchivo=4 de septiembre de 2018|urlarchivo=https://web.archive.org/web/20180904230107/https://www.telam.com.ar/notas/201301/4074-miles-de-argentinos-vivieron-una-jornada-de-fiesta-para-recibir-a-la-fragata-libertad.html|título=Miles de argentinos vivieron una jornada de fiesta para recibir a la fragata Libertad|fechaacceso=4 de septiembre de 2018|sitioweb=www.telam.com.ar|deadurl=no}}</ref>
+
+El 20 de junio de 2013 la Corte Suprema de Ghana determinó que el buque cuenta con «inmunidad absoluta respecto de medidas cautelares y embargos». Dictaminó que la retención de la fragata ''Libertad'' fue injusta. Afirmó que la decisión «podría haber puesto en peligro la seguridad del país» y hasta «haber desencadenado un conflicto militar».<ref>[http://www.clarin.com/politica/Corte-Suprema-Ghana-Fragata-Libertad_0_941306197.html ''El embargo de la Fragata Libertad fue mal otorgado'']</ref> posteriormente obligó al fondo NML Elliot a pagar unos 8 millones de dólares a la administración del puerto de Tema, en concepto de gastos por haber mantenido secuestrada a la fragata ''Libertad'' durante 77 días y condenó a las autoridades portuarias a indemnizar a la Argentina.<ref>[http://www.lavoz.com.ar/noticias/politica/corte-suprema-ghana-fallo-otra-vez-favor-argentina''La Corte Suprema de Ghana falló otra vez a favor de Argentina'']</ref><ref>{{Cita web|url=https://www.ambito.com/edicion-impresa/fragata-libertad-cancela-una-escala-evitar-embargos-n3559616/amp|título=Fragata Libertad cancela una escala para evitar embargos {{!}} Ámbito Financiero|fechaacceso=6 de julio de 2023|sitioweb=www.ambito.com/}}</ref>
+
+== Premios otorgados ==
+
+* '''Boston Tea Pot Trophy y Gran Medalla''': En 1966, durante, su cuarto viaje de instrucción, al mando del capitán de fragata Ricardo Guillermo Franke, participa en la «Travesía del Atlántico Norte a Vela» compitiendo por la tercera edición del ''Boston Tea Pot Trophy'', cuyo premio es entregado por la Sail Training Association a la embarcación que, con más del 50 % de su dotación en instrucción, recorra la máxima distancia en 124 horas de navegación a vela. La fragata ''Libertad'' obtuvo La Gran Medalla al llegar en primer lugar en su categoría y establecer el récord Mundial de Velocidad en el Cruce del Atlántico Norte a Vela, cubriendo 2058 millas desde Cabo Race (Canadá) hasta la línea de [[Dublín]]/[[Liverpool]], en tan solo 8 días y 12 horas. Este récord aún no ha sido batido al día de la fecha. En esa ocasión, el Trofeo Tea Pot fue entregado al Capitán Franke por el Príncipe Philip, [[duque de Edimburgo]], en nombre de la Reina [[Elizabeth II]]. El mencionado trofeo fue obtenido en diez oportunidades: 1966, 1976, 1981, 1985, 1987, 1992, 1998, 2000, 2007 y 2025. 
+* En 1998 ganó el primer puesto en la regata entre [[Savannah]] y Green Port ([[Estados Unidos de América]]).
+
+== Su nombre ==
+
+Es el noveno buque en la [[Armada Argentina]] que lleva este nombre. Sus antecesores son:
+
+* [[bergantín]] [[corsario]] ''Libertad'' (1827).
+* [[Goleta Libertad (1841)|goleta ''Libertad'']] (1841).
+* goleta ''Libertad'' (1845),
+* ballenera ''Libertad'' (1853).
+* vapor armado en guerra ''Libertad'' (1862).
+* transporte ''Libertad'' (1865).
+* acorazado de río ''Libertad'' (1892).
+* [[crucero auxiliar]] ''Libertad (2)'' (1955, transporte Flota Argentina de Navegación de Ultramar (FANU) ''Eva Perón''), que se incendió accidentalmente en 1972 y fue desguazado en 1973.<ref>{{cita web|url=http://www.histarmar.com.ar/BuquesMercantes/ListadoL/Libertad-EvaPeron.htm|título=Buques Mercantes Argentinos: "Libertad/Eva Perón"|fechaacceso=11 de enero de 2013|fecha=|obra=Historia y Arqueología Marítima|urlarchivo=https://web.archive.org/web/20121226210746/http://www.histarmar.com.ar/BuquesMercantes/ListadoL/Libertad-EvaPeron.htm|fechaarchivo=26 de diciembre de 2012}}</ref>
+
+== Numismática ==
+[[Imagen:Banknote 500 rubles (1997) front.jpg|thumb|300px|500 rublos]]
+La fragata ''Libertad'' está representada en los billetes rusos de [[Пятьсот тысяч рублей|500&nbsp;000 rublos]] (1997) y de [[Пятьсот рублей|500 rublos]] (1998, 2001, 2004). Fue diseñado por Igor Krylkov, esbozado sobre fotos. La última modificación (2011) cambió la vista de la fragata.<ref>Анастасия Гнединская [http://www.mk.ru/social/2011/06/26/600525-hudozhnik-ot-kupyur.html Художник от купюр] // [[Moskovskiy Komsomolets]]</ref>
+
+== Véase también ==
+*[[ARA Presidente Sarmiento]]
+*[[BAP Unión (BEV-161)|BAP Union]]
+* [[Anexo:Buques auxiliares de Argentina]]
+
+== Imágenes ==
+
+<gallery mode="packed">
+FragataLib a6.jpg|Velas desplegadas.
+Apostadero aerea-DSC 0086.JPG|Ingresando al Apostadero Naval de Buenos Aires.
+ARA Libertad 20070521.jpg|Océano Atlántico, mayo de 2007.
+Q2ARALibertad.jpg|Iniciando un nuevo viaje de Instrucción, zarpa del [[Puerto de Buenos Aires]].
+</gallery>
+
+== Referencias ==
+{{listaref|2}}
+
+== Enlaces externos ==
+{{Commonscat|Libertad (ship, 1956)|Fragata Libertad}}
+
+* [http://visita-virtual.com.ar/Visitas/FRALI/Frali.html Recorrido virtual 360º a la Fragata (en español).] {{Wayback|url=http://visita-virtual.com.ar/Visitas/FRALI/Frali.html |date=20150402180549 }}
+
+{{Control de autoridades}}
+[[Categoría:Fragatas de Argentina|L]]
+[[Categoría:Buques escuela de Argentina|Libertad]]
+[[Categoría:Veleros de tres mástiles]]
+[[Categoría:Buques de guerra de Argentina en servicio|Libertad]]
+[[Categoría:Buques escuela]]
+[[Categoría:Comando de la Flota de Mar]]
+[[Categoría:Barcos de 1963]]
+[[Categoría:Barcos construidos en Argentina]]

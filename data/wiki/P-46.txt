@@ -1,0 +1,108 @@
+# ARA Gómez Roca (P-46)
+# https://es.wikipedia.org/wiki/ARA_G%C3%B3mez_Roca_(P-46)
+{{Ficha de barco
+|nombre    = ARA Gómez Roca (P-46)
+|otros_nombres = 
+|imagen    =
+|título    = Corbeta ARA Gómez Roca
+|tamaño    = 
+|banderas  = {{bandera|Argentina|naval|tamaño=48px}}
+|astillero = [[Astilleros y Fábricas Navales del Estado|AFNE]] [[Astillero Río Santiago|Río Santiago]] ([[Ensenada]], Argentina)
+|clase     = [[MEKO 140]] Batch 2
+|tipo      = [[Corbeta]]
+|operador = no
+|autorizado = 1 de agosto de 1979
+|iniciado  = 7 de junio de 1983
+|botado    = 14 de noviembre de 1984
+|asignado  = 17 de mayo de 2004
+|baja      = 
+|destino   = En servicio, asignada en la [[División Corbetas]], con asiento en la [[Base Naval Puerto Belgrano]]
+|desplazamiento = 1790 [[tonelada|t]] a plena carga
+|eslora    = 91,2 [[metro|m]]
+|manga     = 11,1 m
+|puntal    = 
+|calado    = 4,5 m
+|calado_aéreo = 
+|propulsión = 2 motores Semt-Pielstick 16 PC2-5 V 400 diésel
+|potencia  = 20 400 [[caballo de fuerza|HP]]
+|velocidad = 27 [[nudo (unidad)|nudos]]
+|sensores  = Radares: DA045, Consilium Selesmar, WM28, STIR; Sonar: KAE-80/ASO-4 (casco)
+|blindaje  = 
+|armamento = 1 cañón [[Oto Melara]] de 76 mm; 4 cañones [[Bofors]] de 40 mm en dos montajes dobles; 4 misiles superficie-superficie [[MBDA Exocet|Exocet MM-38]]; 2 lanzatorpedos triples ILAS; torpedos [[Mk 44]] o [[A-244S]]; 2 lanzadores de [[carga de profundidad|cargas de profundidad]]
+|guerra_electrónica = Sphinx-SCIMITAR
+|tripulación = 100
+|aeronaves = 1 helicóptero pequeño
+|equipamiento_aeronaves = 1 hangar
+|autonomía = 4000 [[milla náutica|mn]] a 18 nudos
+|omi       = 
+|mmsi      = 
+|indicativo_llamada = 
+|notas     = 
+}}
+
+La corbeta '''ARA Gómez Roca (P-46)''' ('''COGR''') es una [[corbeta]] multipropósito [[MEKO 140]] Batch 2 de la [[Armada Argentina]] construida en el [[Astillero Río Santiago]] (del [[Astilleros y Fábricas Navales del Estado|AFNE]]) de [[Ensenada]], [[Argentina]], con licencia del astillero [[Blohm + Voss]] de [[Alemania Occidental]].
+
+== Construcción ==
+
+La ARA Gómez Roca es parte de la clase [[MEKO 140]] ''Batch 2'' juntamente con la [[ARA Parker (P-44)|ARA Parker]] y [[ARA Robinson (P-45)|ARA Robinson]].<ref>{{cita web|título=Flota de Mar|url=http://www.fuerzasnavales.com/ref/html/flomar2001.html|obra=FuerzasNavales.com|fechaacceso=11 de enero de 2020|urlarchivo=https://web.archive.org/web/20190911080513/http://www.fuerzasnavales.com/ref/html/flomar2001.html|fechaarchivo=11 de septiembre de 2019}}</ref> El [[Gobierno de Argentina]] aprobó la construcción con el Decreto 2310/79 del 1 de agosto de 1979.<ref>{{cita web|apellidos1=Aversa|nombre1=Santiago L.|título=Corbetas MEKO 140A16|url=http://www.fuerzasnavales.com/magazine/fichameko140.html|obra=FuerzasNavales.com|fechaacceso=11 de enero de 2020|urlarchivo=https://web.archive.org/web/20190802114915/http://www.fuerzasnavales.com/magazine/fichameko140.html|fechaarchivo=2 de agosto de 2019}}</ref>
+
+La construcción de la Gómez Roca inició el 7 de junio de 1983 y su botadura fue el 14 de noviembre de 1983. Su madrina fue Eloisa Josefina Albani de [[Ramón Arosa|Arosa]].<ref name=Argentina.gob.ar>{{cita web|título=Corbeta ARA "Gómez Roca" (P-46)|url=https://www.argentina.gob.ar/armada/superficie/unidades/corbetas-tipo-meko-140/corbeta-ara-gomez-roca-p-46|obra=Argentina.gob.ar|fechaacceso=11 de enero de 2020}}</ref>
+
+== Servicio operativo ==
+
+[[Archivo:USS Bunker Hill action DVIDS258434.jpg|thumb|left|ARA Gómez Roca junto al portaaviones [[USS Carl Vinson (CVN-70)|USS Carl Vinson]] y el crucero [[USS Bunker Hill (CG-52)|USS Bunker Hill]] durante el ejercicio [[Gringo-Gaucho]] 2010]]
+
+Siguiendo con su comisionamiento, el Gómez Roca ha participado en numerosos ejercicios navales y conducido controles de pesquería en la Zona de Exclusión Económica de Argentina. Tiene su apostadero actual en la [[Base Naval Puerto Belgrano]] e integra la [[2.ª División de Corbetas]] —actual [[División de Corbetas]]— con las seis corbetas [[MEKO-140]].
+
+Desde su incorporación a la División de Corbetas el buque participa en las ejercitaciones con el resto de los buques de la [[Flota de Mar]], la División de Patrullado Marítimo, la [[Comando de la Fuerza de Submarinos|Fuerza de Submarinos]] y aviones y helicópteros de la Aviación Naval. También ha tomado parte en numerosas operaciones navales con unidades de otros países.
+
+[[Archivo:ARA Gomez Roca (P-46).jpg|thumb|left|ARA Gómez Roca]]
+
+En 2006 la corbeta formó parte del ejercicio [[Fraterno]], junto a la [[Marina de Brasil]]. A fines de ese año representó a la Armada Argentina en la feria [[Exponaval]] de [[Valparaíso]].<ref>https://www.eldiariodelfindelmundo.com/noticias/leer/7552/la-corbeta-ara-gomez-roca-recalara-en-ushuaia.html</ref>
+
+Entre sus despliegues, la unidad integró las ediciones 2007 y 2008 del ejercicio combinado [[UNITAS]].
+
+Ese último año, participó como buque de apoyo en el remolque desde la [[Base Naval Puerto Belgrano]] hasta [[Buenos Aires]] del rompehielos [[ARA Almirante Irízar]], para ser sometido a reparaciones luego del incendio sufrido el año anterior.<ref>{{cita web |url=http://www.gacetamarinera.com.ar/nota.asp?idNota=393&idSec=12 |título=Copia archivada |fechaacceso=25 de mayo de 2011 |urlarchivo=https://web.archive.org/web/20080913182134/http://www.gacetamarinera.com.ar/nota.asp?idNota=393&idSec=12 |fechaarchivo=13 de septiembre de 2008 }}</ref> También formó parte del ejercicio aeronaval combinado [[Gringo-Gaucho]], en donde la nave protagonista fue el {{USS|George Washington|CVN-73|6}}.
+
+=== Década de 2010 ===
+
+Las actividades operativas son variadas. La participación en ejercicios conjuntos y combinados es constante, realizando despliegues en diferentes puntos del [[Mar Argentino]] y del extranjero.<ref>{{cita web |url=http://www.gacetamarinera.com.ar/nota.asp?idNota=1888 |título=Copia archivada |fechaacceso=4 de diciembre de 2011 |urlarchivo=https://web.archive.org/web/20160305012651/http://www.gacetamarinera.com.ar/nota.asp?idNota=1888 |fechaarchivo=5 de marzo de 2016 }}</ref><ref>{{cita web |url=http://www.gacetamarinera.com.ar/nota.asp?idNota=3311 |título=Copia archivada |fechaacceso=4 de diciembre de 2011 |urlarchivo=https://web.archive.org/web/20141022175617/http://www.gacetamarinera.com.ar/nota.asp?idNota=3311 |fechaarchivo=22 de octubre de 2014 }}</ref><ref>{{cita web |url=http://www.gacetamarinera.com.ar/nota.asp?idNota=3154 |título=Copia archivada |fechaacceso=4 de diciembre de 2011 |urlarchivo=https://web.archive.org/web/20141022174716/http://www.gacetamarinera.com.ar/nota.asp?idNota=3154 |fechaarchivo=22 de octubre de 2014 }}</ref>
+
+En 2010, fue relevante su tarea en el ejercicio combinado [[Gringo-Gaucho]] junto a la [[Armada de los Estados Unidos]].<ref>{{cita web |url=http://www.gacetamarinera.com.ar/nota.asp?idNota=1674&idSec=7 |título=Copia archivada |fechaacceso=4 de diciembre de 2011 |urlarchivo=https://web.archive.org/web/20110203041902/http://www.gacetamarinera.com.ar/nota.asp?idNota=1674&idSec=7 |fechaarchivo=3 de febrero de 2011 }}</ref>
+
+La unidad forma parte de la [[Fuerza de Paz Binacional Cruz del Sur]] junto a otros componentes militares argentinos y chilenos.<ref>{{cita web |url=http://www.gacetamarinera.com.ar/nota.asp?idNota=2939&idSec=7 |título=Copia archivada |fechaacceso=5 de mayo de 2011 |urlarchivo=https://web.archive.org/web/20110514205532/http://www.gacetamarinera.com.ar/nota.asp?idNota=2939&idSec=7 |fechaarchivo=14 de mayo de 2011 }}</ref> El primer ejercicio de este componente naval se concretó a fines de 2013 en aguas del [[canal Beagle]].<ref>{{cita web |url=http://www.gacetamarinera.com.ar/nota.asp?idNota=6059 |título=Copia archivada |fechaacceso=25 de marzo de 2015 |urlarchivo=https://web.archive.org/web/20150402101704/http://www.gacetamarinera.com.ar/nota.asp?idNota=6059 |fechaarchivo=2 de abril de 2015 }}</ref>
+
+Durante septiembre de 2014, fue destacada en [[Brasil]] para participar del operativo de búsqueda del velero argentino Tunante II.<ref>{{cita web |url=http://www.gacetamarinera.com.ar/nota.asp?idNota=7127 |título=Copia archivada |fechaacceso=25 de marzo de 2015 |urlarchivo=https://web.archive.org/web/20150924020550/http://www.gacetamarinera.com.ar/nota.asp?idNota=7127 |fechaarchivo=24 de septiembre de 2015 }}</ref>
+
+=== Década de 2020 ===
+Participó de los ejercicios navales con unidades de la [[Flota de Mar]] de 2024.<ref>{{Cita web|url=https://www.zona-militar.com/2024/10/27/con-el-despliegue-de-destructores-corbetas-y-patrulleros-la-armada-argentina-completo-la-5ta-etapa-de-mar/|título=Con el despliegue de destructores, corbetas y patrulleros, la Armada Argentina completó la 5ta Etapa de Mar|fecha=27 de octubre de 2024|sitioweb=Zona Militar}}</ref>
+
+=== Nombre ===
+
+Es el primer buque de la [[Armada Argentina]] que lleva este nombre, en homenaje al 
+[[capitán de fragata]] (''ascendido post mortem'') [[Sergio Gómez Roca]], partícipe en el [[Teatro de Operaciones Atlántico Sur]]: [[Guerra de Malvinas]], comandante del Aviso {{ARA|Alférez Sobral|A-9}}; esa unidad de combate fue atacada por [[helicóptero]]s navales [[Reino Unido|británicos]] mientras navegaba en una misión de rescate de tripulantes de un [[avión]] Canberra de la [[Fuerza Aérea Argentina]] derribado al norte de [[Puerto Argentino]]. Desde el [[helicóptero]] atacaron con [[misil]]es Sea Skua, impactando al buque y destruyendo el puente de mando y el cuarto de radio, muriendo en sus puestos de comando el propio comandante [[capitán de corbeta]] (en ese momento) Gómez Roca, el guardamarina (en ese momento) [[Claudio Olivieri|Olivieri]], cinco suboficiales y un conscripto, dotación de la nave.
+	
+El capitán Gómez Roca fue condecorado con la [[Medalla al Muerto en Combate]] y ascendido ''post mortem'' al grado de [[capitán de fragata]]. Fue el primer comandante argentino en morir en su puesto de mando, por acción de guerra frente al enemigo, en un conflicto internacional.
+
+Originalmente esta unidad estaba identificada como ARA "Seaver", en honor al capitán [[Benjamin Franklin Seaver|Benjamín Seaver]], un héroe naval nacido en los Estados Unidos.
+
+== Véase también ==
+{{Portal|Fuerzas Armadas argentinas}}
+* [[Anexo:Buques de guerra de Argentina]]
+== Referencias ==
+
+{{listaref}}
+
+== Enlaces externos ==
+
+* [http://www.ara.mil.ar Sitio Oficial Armada Argentina]
+* [http://www.histarmar.com.ar/Armada%20Argentina/ArmadaHoy/GomezRocaMeko140.htm Historia y Arqueología marítima ARA Gómez Roca]
+* [https://web.archive.org/web/20070316032827/http://www.saorbats.com.ar/GaleriaSaorbats/GomezRoca/index.htm Saorbats: Múltiples imágenes]
+
+{{Control de autoridades}}
+{{ORDENAR:Gómez Roca (P-46), ARA}}
+[[Categoría:Corbetas MEKO-140]]
+[[Categoría:Buques de guerra de Argentina en servicio]]
+[[Categoría:División de Corbetas]]
+[[Categoría:Barcos de 2004]]
+[[Categoría:Barcos construidos en Argentina]]

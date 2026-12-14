@@ -1,0 +1,69 @@
+# ARA Bouchard (P-51)
+# https://es.wikipedia.org/wiki/ARA_Bouchard_(P-51)
+{{Ficha de barco
+|nombre    = L'Adroid (P725)<br>ARA Bouchard (P-51)
+|otros_nombres = 
+|imagen    = French Navy Offshore Patrol Ship P725 Adroit.jpg
+|título    =ARA "Bouchard" (P-51) 
+|tamaño    =87m 
+|banderas  = {{bandera|Francia|naval|tamaño=48px}}{{bandera|Argentina|naval|tamaño=48px}}
+|astillero = [[Naval Group]]
+|clase     = [[Clase Gowind|Gowind / OPV-87]]
+|tipo      = [[Buque patrullero|OPV]]
+| operador = no
+|autorizado= 
+|iniciado  = mayo de 2010
+|botado    = 
+|asignado  = {{bandera|Francia}} 2012<br>{{bandera|Argentina}} 6 de diciembre de 2019 (izado del pabellón argentino)
+|baja      = {{bandera|Francia}} 2018
+|destino   = En servicio con la [[División Patrullado Marítimo]] con asiento en la [[Base Naval Mar del Plata]]
+|desplazamiento = 1650 t
+|eslora    = 87 m
+|manga     = 11 m
+|puntal    = 
+|calado    = 3,8 m
+|calado_aéreo = 
+|propulsión= 2 [[motor diésel|motores diésel]] V12 [[Anglo Belgian Corporation]]
+|potencia  = 5,6 [[Vatio|MW]]
+|velocidad = 21 [[nudo (unidad)|nudos]]
+|sensores  = Sistema de combate Polaris<br>Radar de búsqueda de superficie banda L Terma Scanter 6002<br>Radar de búsqueda de aire y superficie banda L Terma Scanter 4102<br>Sagem EOMS (Sistema Multi-sensor Electro-Óptico) NG<br>Unidad de medida inercial Sagem SIGMA 40D<br>Sistema de ayuda de aterrizaje visual de helicóptero LinkSrechts
+|blindaje  =100 mm de acero 
+|armamento = 1 cañón automático [[MK44 Bushmaster II]] de 30 mm y 2 ametralladoras de 12,7mm.
+|guerra_electrónica = LW ESM [[Inteligencia de señales|COMINT]] Thales Altesse & Vigile<br>Thales Altesse y Vigile
+Lacroix Defensa y Seguridad Sylena
+|tripulación = 30 personas
+|aeronaves = 1 helicóptero de hasta 10 toneladas<br>UAV Schiebel Camcopter S-100, UAV tipo [[RUAS-160]]
+|equipamiento_aeronaves = Helipuerto y hangar
+|autonomía = 8000 [[Milla náutica|mn]]
+|omi         =
+|mmsi        =
+|indicativo_llamada =
+|notas     = Puede llevar 2 [[Embarcación semirrígida|botes semirrígidos]].
+}}
+El patrullero oceánico '''ARA Bouchard (P-51)''' ('''POBU'''), originalmente '''L'Adroid (P725)''',<ref name=helis /> es un OPV tipo [[Clase Gowind|Gowind]] construido en [[Francia]] en 2011 y adquirido por la [[Armada Argentina|marina de guerra de Argentina]] en 2018 junto a tres OPV: [[ARA Piedrabuena (P-52)|Piedrabuena]], [[ARA Almirante Storni (P-53)|Storni]] y [[ARA Contraalmirante Cordero (P-54)|Cordero]].
+
+Actualmente presta servicio de vigilancia del [[mar Argentino]] y la [[Zona económica exclusiva|ZEE]]<ref name=incorporación>{{Cita web|url=https://gacetamarinera.com.ar/especiales/el-patrullero-oceanico-ara-bouchard-nueva-incorporacion-a-la-armada-argentina/|título=El patrullero oceánico ARA “Bouchard”: nueva incorporación a la Armada Argentina|sitioweb=Gaceta Marinera}}</ref> con la [[División Patrullado Marítimo]] y con apostadero en la [[Base Naval Mar del Plata]], [[provincia de Buenos Aires]].<ref name=armada />
+
+== Construcción y características ==
+Fue construido y asignado a la ''[[Marine Nationale]]'' en 2012. Fue adquirido en 2018 por la [[Armada Argentina]] junto a otras tres naves de nueva construcción.<ref name=helis>{{Cita web|url=https://www.helis.com/database/unit/2037-L-Adroit/|título=P725 L'Adroid|idioma=en|sitioweb=www.helis.com}}</ref>
+
+{{Extracto|Clase Gowind|Argentina}}
+== Transferencia a Argentina ==
+[[Archivo:USS Tripoli (LHA-7) & ARA Bouchard (P-51).jpg|izquierda|miniaturadeimagen|El ARA Bouchard junto al [[USS Tripoli (LHA-7)|USS Tripoli]] (2020)]]
+Fue adquirido por la [[Armada Argentina]] en julio de 2018, afirmándose el pabellón el 6 de diciembre de 2019.<ref name=Argentina>{{cita noticia|autor1=Irene Valiente|título=Argentina cierra la compra de cuatro OPV a Francia|url=https://www.infodefensa.com/latam/2018/07/03/noticia-argentina-cierra-compra-cuatro-francia.html|fechaacceso=5 de julio de 2018|obra=Infodefensa.com|fecha=3 de julio de 2018|ref=ArgentinaOPV2018|ubicación=Buenos Aires|página=Jane's}}</ref><ref name=ambitoventa9dic>{{cita noticia|apellidos1=Aguilera|nombre1=Edgardo|título=La Armada incorporó el primer patrullero oceánico adquirido a Francia|url=https://www.ambito.com/politica/armada-argentina/la-armada-incorporo-el-primer-patrullero-oceanico-adquirido-francia-n5070308|fechaacceso=11 de diciembre de 2019|agencia=[[Ámbito Financiero]]|fecha=9 de diciembre de 2019}}</ref> El re-bautizado ARA ''Bouchard'' (en honor al capitán de navío [[Hipólito Bouchard]])<ref name=armada>{{Cita web|url=https://www.argentina.gob.ar/armada-argentina/superficie/unidades/patrullero-oceanico-ara-bouchard-p-51|título=Patrullero Oceánico ARA "Bouchard" (P-51)|sitioweb=Armada Argentina}}</ref> zarpó a Buenos Aires el 15 de enero de 2020 y se unió a la marina de guerra el 15 de febrero del mismo año.<ref name=pucara>{{Cita web|url=https://www.pucara.org/post/los-opv-de-la-armada-argentina|título=Los OPV de la Armada Argentina|apellido=Díaz|nombre=José Javier|fecha=24 de septiembre de 2021|sitioweb=Pucará Defensa}}</ref> El patrullero pertenece a la [[División Patrullado Marítimo]] (DPV) con asiento en la [[Base Naval Mar del Plata]] (BNMP).<ref name=armada />
+== Historia de servicio ==
+En mayo de 2020 el patrullero ARA Bouchard realizó su primera captura en la [[Zona económica exclusiva|ZEE]] al capturar al pesquero ''Hong Pu 16'' de bandera china.<ref>{{Cita noticia|título=El patrullero oceánico ARA “Bouchard” capturó un pesquero chino operando ilegalmente en la Zona Económica Exclusiva Argentina|url=https://gacetamarinera.com.ar/el-patrullero-oceanico-ara-bouchard-capturo-un-pesquero-chino-operando-ilegalmente-en-la-zona-economica-exclusiva-argentina/|fecha=4 de mayo de 2020|periódico=Gaceta Marinera}}</ref>
+== Véase también ==
+* [[Anexo:Buques de guerra de Argentina]]
+== Referencias ==
+{{Listaref|1}}
+== Enlaces externos ==
+* [https://web.archive.org/web/20120901232803/http://en.dcnsgroup.com/naval/programme/opv-gowind/logbook/ Logbook Dedicado a L'Hábil]
+* [https://web.archive.org/web/20110815163011/http://en.dcnsgroup.com/naval/produits/opv-gowind/ L'Hábil en DCNS]
+* [https://web.archive.org/web/20110807154807/http://fr.dcnsgroup.com/wp-content/themes/dcns_theme/videoplayer-flexblue.php?videoURL=DCNS_gowind_day.mp4&keepThis=true&TB_iframe=true&width=640&height=480 Lanzamiento de L'Hábil]
+{{ORDENAR:Bouchard (P-51), ARA}}
+{{Control de autoridades}}
+[[Categoría:Barcos de 2011]]
+[[Categoría:Buques de la clase Gowind de Argentina]]
+[[Categoría:Barcos construidos en Lorient]]
+[[Categoría:Epónimos de Hipólito Bouchard]]
