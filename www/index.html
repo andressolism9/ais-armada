@@ -75,6 +75,8 @@ main{display:grid;grid-template-columns:minmax(0,1fr) 360px;min-height:0}
 #glab{position:absolute;inset:0;z-index:440;pointer-events:none;overflow:hidden}
 #glab span{position:absolute;font-size:11px;color:var(--chblk);white-space:nowrap}
 .lbl{font:12px/16px Arial,Helvetica,sans-serif;color:var(--chblk);white-space:nowrap;pointer-events:none}
+.slbl{font:bold 12px/16px Arial,Helvetica,sans-serif;color:var(--chblk);white-space:nowrap;cursor:pointer;text-shadow:0 0 2px var(--sea),0 0 2px var(--sea),0 0 3px var(--sea),0 0 4px var(--sea)}
+.slbl.on{color:#e8572a}
 .pl{cursor:pointer}.pl svg,.ship svg{display:block;overflow:visible}
 .ship{cursor:pointer}
 .trk{stroke:var(--chblk);stroke-width:2;fill:none}
@@ -105,8 +107,6 @@ main{display:grid;grid-template-columns:minmax(0,1fr) 360px;min-height:0}
   <div id="map"></div><div id="glab"></div>
   <div id="nm"><div id="nmb"></div><span id="nmt"></span></div>
   <div id="ctl">
-    <button type="button" id="zin" aria-label="Acercar">+</button>
-    <button type="button" id="zout" aria-label="Alejar">−</button>
     <button type="button" id="home" aria-label="Ver toda la flota"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 9V4h5M15 4h5v5M20 15v5h-5M9 20H4v-5"/></svg></button>
     <button type="button" id="fol" aria-pressed="false" aria-label="Seguir blanco seleccionado" title="Seguir blanco seleccionado"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="7"/><path d="M12 2v5M12 17v5M2 12h5M17 12h5"/></svg></button>
     <button type="button" id="rul" aria-pressed="false" aria-label="Regla: distancia y demora" title="Regla (EBL/VRM)"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 17L17 3l4 4L7 21z"/><path d="M7 13l2 2M10 10l2 2M13 7l2 2"/></svg></button>
@@ -486,8 +486,19 @@ function placeLabels(){
   const z=map.getZoom(),sz=map.getSize(),bnds=map.getBounds().pad(.05),off=cs.off;
   const used=[],hit=r=>used.some(u=>r[0]<u[2]&&r[2]>u[0]&&r[1]<u[3]&&r[3]>u[1]);
   const L0=off.includes('noGrid')?4:50,T0=off.includes('noGrid')?4:20,bot=mobile()?92:34;
-  used.push([sz.x-60,0,sz.x,210],[0,sz.y-bot-($('nm').offsetHeight||40)-10,110,sz.y]);
-  for(const v of allShips()){const q=map.latLngToContainerPoint([v.lat,v.lon]);used.push([q.x-8,q.y-8,q.x+8,q.y+8])}
+  used.push([sz.x-60,0,sz.x,160],[0,sz.y-bot-($('nm').offsetHeight||40)-10,110,sz.y]);
+  const sh=allShips().filter(v=>bnds.contains([v.lat,v.lon]));
+  for(const v of sh){const q=map.latLngToContainerPoint([v.lat,v.lon]);used.push([q.x-9,q.y-9,q.x+9,q.y+9])}
+  /* nombres de las unidades: siempre visibles y con prioridad sobre los lugares */
+  sh.sort((a,b)=>(b.mmsi===selected)-(a.mmsi===selected)||moving(b)-moving(a));
+  for(const v of sh){
+    const q=map.latLngToContainerPoint([v.lat,v.lon]),t=shortOf(v),w=tw(t)+8,hh=16,opts=[[14,-hh/2],[-14-w,-hh/2],[-w/2,-18-hh],[-w/2,16]];
+    const fits=r=>!(r[0]<2||r[1]<2||r[2]>sz.x-2||r[3]>sz.y-2);
+    const box=([dx,dy])=>[q.x+dx-1,q.y+dy-1,q.x+dx+w+1,q.y+dy+hh+1];
+    const pick=opts.find(o=>fits(box(o))&&!hit(box(o)))||opts.find(o=>fits(box(o)))||opts[0];
+    used.push(box(pick));
+    L.marker([v.lat,v.lon],{keyboard:false,zIndexOffset:-100,icon:L.divIcon({className:'slbl'+(selected===v.mmsi?' on':''),iconSize:[w,hh],iconAnchor:[-pick[0],-pick[1]],html:esc(t)})}).on('click',()=>select(v.mmsi,true)).addTo(lblLayer);
+  }
   for(const p of ORDER){
     if(off.includes('no-'+p[4])||!bnds.contains([p[1],p[2]]))continue;
     const q=map.latLngToContainerPoint([p[1],p[2]]);used.push([q.x-7,q.y-7,q.x+7,q.y+7]);
@@ -565,7 +576,7 @@ function render(){
   markers.clearLayers();
   for(const v of list){
     L.marker([v.lat,v.lon],{icon:shipIcon(v),keyboard:false,zIndexOffset:selected===v.mmsi?1000:(moving(v)?500:0)})
-     .bindTooltip(shortOf(v),{direction:'top',offset:[0,-12]}).on('click',()=>select(v.mmsi,true)).addTo(markers);
+     .on('click',()=>select(v.mmsi,true)).addTo(markers);
   }
   let mv=0,pt=0,old=0;for(const v of list){if(ageS(v)>86400)old++;else if(moving(v))mv++;else pt++}
   $('cMove').textContent=mv;$('cPort').textContent=pt;$('cOld').textContent=old;
@@ -614,14 +625,13 @@ function setCursor(ll){
   cursorM=L.marker(ll,{interactive:false,keyboard:false,icon:L.divIcon({className:'',iconSize:[30,30],iconAnchor:[15,15],html:'<svg width="30" height="30" viewBox="-15 -15 30 30"><path class="curs" d="M-14,0H-4M4,0H14M0,-14V-4M0,4V14"/><circle class="curs" r="4"/></svg>'})}).addTo(map);
   showRO(ll);
 }
-map.on('click',e=>{if(rul)rulClick(e.latlng);else setCursor(e.latlng)});
+map.on('click',e=>{if(mobile()&&app.classList.contains('open')){openSheet(false);return}if(rul)rulClick(e.latlng);else setCursor(e.latlng)});
 map.on('contextmenu',()=>{cursorLL=null;if(cursorM){cursorM.remove();cursorM=null}});
 showRO(map.getCenter());
 function clock(){const d=new Date();$('clk').innerHTML=`<b>${d.toISOString().slice(11,19)}</b> UTC <span class="loc">· ${d.toLocaleTimeString('es-AR',{hour:'2-digit',minute:'2-digit'})} loc</span>`;dstat()}
 setInterval(clock,1000);clock();
 
 /* ---------- controles ---------- */
-$('zin').addEventListener('click',()=>map.zoomIn());$('zout').addEventListener('click',()=>map.zoomOut());
 $('home').addEventListener('click',fitFleet);
 function setFollow(f){follow=f&&!!selected;$('fol').setAttribute('aria-pressed',String(follow));$('bFol').setAttribute('aria-pressed',String(follow));if(follow){const v=allShips().find(s=>s.mmsi===selected);if(v)panToTarget(v)}}
 $('fol').addEventListener('click',()=>setFollow(!follow));$('bFol').addEventListener('click',()=>setFollow(!follow));
