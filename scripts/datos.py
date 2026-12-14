@@ -108,12 +108,23 @@ base = 'https://geo.vliz.be/geoserver/MarineRegions/wfs?'
 cql = "sovereign1='Argentina' OR sovereign2='Argentina' OR sovereign3='Argentina'"
 for layer in ['eez', 'eez_12nm', 'eez_24nm', 'eez_boundaries', 'ecs']:
     q = {'service': 'WFS', 'version': '1.0.0', 'request': 'GetFeature', 'typeName': f'MarineRegions:{layer}', 'outputFormat': 'application/json'}
-    if layer == 'eez_boundaries':
+    if layer in ('eez_12nm', 'eez_24nm'):
+        q['bbox'] = '-80,-82,-20,-18'
+    elif layer == 'eez_boundaries':
         q['CQL_FILTER'] = "sovereign1='Argentina' OR sovereign2='Argentina'"
     elif layer == 'ecs':
         q['CQL_FILTER'] = "sovereign1='Argentina'"
     else:
         q['CQL_FILTER'] = cql
+    if 'bbox' in q:
+        t = get(base + urllib.parse.urlencode(q))
+        try:
+            g = json.loads(t)
+            g['features'] = [f for f in g.get('features', []) if 'Argentin' in json.dumps(f.get('properties', {}))]
+            t = json.dumps(g)
+        except Exception as e:
+            L('límite', layer, 'falló', (t or '')[:600]); continue
+        open(f'data/limites/{layer}.geojson', 'w').write(t); L('límite', layer, len(g['features']), 'features'); continue
     t = get(base + urllib.parse.urlencode(q))
     if t and t.lstrip().startswith('{'):
         open(f'data/limites/{layer}.geojson', 'w').write(t)
@@ -122,5 +133,5 @@ for layer in ['eez', 'eez_12nm', 'eez_24nm', 'eez_boundaries', 'ecs']:
         except Exception as e:
             L('límite', layer, 'json inválido', e)
     else:
-        L('límite', layer, 'falló', (t or '')[:300])
+        L('límite', layer, 'falló', (t or '')[:600])
 L('fin')
