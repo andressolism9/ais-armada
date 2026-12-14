@@ -56,7 +56,7 @@ def regions():
 
 def overpass(q):
     data = urllib.parse.urlencode({'data': q}).encode()
-    for t in range(6):
+    for t in range(4):
         ep = EPS[t % len(EPS)]
         try:
             req = urllib.request.Request(ep, data=data, headers=UA)
@@ -64,7 +64,7 @@ def overpass(q):
                 return json.loads(r.read())
         except Exception as e:
             log('   reintento', ep, e)
-            time.sleep(15 + 15 * t)
+            time.sleep(20 + 20 * t)
     raise RuntimeError('Overpass no respondió')
 
 
@@ -217,24 +217,36 @@ def build(reg):
     return out
 
 
-def main():
-    regs = regions()
-    log(len(regs), 'zonas')
-    res = []
-    for i, r in enumerate(regs):
-        log(f'[{i+1}/{len(regs)}]', ' + '.join(r['n']))
-        try:
-            res.append(build(r))
-        except Exception as e:
-            log('   ERROR', e)
-        time.sleep(4)
+def save(res):
     doc = {'gen': datetime.date.today().isoformat(),
            'src': 'Datos © colaboradores de OpenStreetMap (ODbL)', 'areas': res}
     s = json.dumps(doc, ensure_ascii=False, separators=(',', ':'))
     open(f'{ROOT}/www/puertos.json', 'w', encoding='utf8').write(s)
-    log('www/puertos.json', len(s) // 1024, 'KB')
-    if not res:
-        sys.exit(1)
+    return len(s) // 1024
+
+
+def main():
+    regs = regions()
+    try:
+        prev = json.load(open(f'{ROOT}/www/puertos.json', encoding='utf8'))['areas']
+    except Exception:
+        prev = []
+    done = {a['n'][0]: a for a in prev}
+    todo = [r for r in regs if r['n'][0] not in done]
+    log(len(regs), 'zonas;', len(todo), 'por descargar')
+    t0 = time.time()
+    for i, r in enumerate(todo):
+        if time.time() - t0 > 75 * 60:
+            log('tiempo agotado: sigue en la próxima corrida'); break
+        log(f'[{i+1}/{len(todo)}]', ' + '.join(r['n']))
+        try:
+            done[r['n'][0]] = build(r)
+            log('   guardado', save([done[x['n'][0]] for x in regs if x['n'][0] in done]), 'KB')
+        except Exception as e:
+            log('   ERROR', e)
+        time.sleep(4)
+    falt = [r['n'][0] for r in regs if r['n'][0] not in done]
+    log('faltan', len(falt), falt)
 
 
 if __name__ == '__main__':
