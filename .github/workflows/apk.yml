@@ -53,11 +53,6 @@ jobs:
       - name: Renombrar
         run: cp android/app/build/outputs/apk/debug/app-debug.apk AIS-Armada.apk
 
-      - uses: actions/upload-artifact@v4
-        with:
-          name: AIS-Armada-apk
-          path: AIS-Armada.apk
-
       - uses: softprops/action-gh-release@v2
         with:
           tag_name: v1.${{ github.run_number }}
