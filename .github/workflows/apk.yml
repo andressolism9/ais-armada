@@ -3,6 +3,12 @@ name: Compilar APK
 on:
   push:
     branches: [main]
+    paths:
+      - 'www/**'
+      - 'resources/**'
+      - 'capacitor.config.json'
+      - 'package.json'
+      - '.github/workflows/apk.yml'
   workflow_dispatch:
 
 permissions:
