@@ -135,7 +135,7 @@ main{display:grid;grid-template-columns:minmax(0,1fr) 360px;min-height:0}
 #tl td{padding:6px 4px;border-bottom:1px solid var(--uibd);vertical-align:top}
 #tl tr[data-m]{cursor:pointer}
 #tl tr[data-m]:hover{background:var(--uisel)}
-#tl tr.sel{background:var(--uisel);box-shadow:inset 3px 0 var(--uiac)}
+#tl tr.sel{background:var(--uisel);box-shadow:inset 3px 0 #e8572a}
 #tl .nm{font-weight:700}
 #tl .sub{display:block;color:var(--uimu);font-size:12px}
 #tl svg{width:16px;height:16px;vertical-align:-3px;margin-right:4px}
@@ -177,6 +177,8 @@ details summary{cursor:pointer;min-height:40px;display:flex;align-items:center;f
 #mine{list-style:none;padding:0;margin:6px 0 0;display:flex;gap:6px;flex-wrap:wrap}
 #attr,.disc{font-size:12px;color:var(--uimu)}
 .pg a{color:var(--uiac)}
+.leg{display:grid;gap:6px;font-size:13px;margin:6px 0}.leg div{display:flex;align-items:center;gap:8px}.leg svg{width:20px;height:20px;flex:none}
+#app[data-pal=noche] .ship{filter:brightness(.7)}
 /* celular: carta completa + hoja inferior */
 @media(max-width:899px){
   main{grid-template-columns:minmax(0,1fr);grid-template-rows:minmax(0,1fr)}
@@ -244,7 +246,12 @@ details summary{cursor:pointer;min-height:40px;display:flex;align-items:center;f
       <div id="catbox"></div>
       <h3>Blancos AIS</h3>
       <label class="opt">Vector COG/SOG <select id="vecm" class="sel" style="width:auto"><option value="6">6 min</option><option value="12">12 min</option><option value="30">30 min</option><option value="60">60 min</option></select></label>
-      <p class="hint">Triángulo grande con línea de proa y vector discontinuo: blanco activado (navegando). Triángulo chico: dormido. Tachado: perdido (más de 24 h sin reporte).</p>
+      <div class="leg">
+<div><svg viewBox="-9 -9 18 18"><path d="M0,-8L5,6H-5Z" fill="#1fbf6a" stroke="#000" stroke-width="1.2"/></svg>Navegando: triángulo grande con línea de proa y vector</div>
+<div><svg viewBox="-9 -9 18 18"><path d="M0,-6.5L4,5H-4Z" fill="#4aa3e8" stroke="#000" stroke-width="1.2"/></svg>Detenido, amarrado o fondeado</div>
+<div><svg viewBox="-9 -9 18 18"><path d="M0,-6.5L4,5H-4Z" fill="#9aa9b3" stroke="#000" stroke-width="1.2"/><path d="M-6,-6L6,6M6,-6L-6,6" stroke="#000" stroke-width="1.2"/></svg>Perdido: más de 24 h sin reporte</div>
+<div><svg viewBox="-10 -10 20 20"><path d="M-9,-4V-9H-4M4,-9H9V-4M9,4V9H4M-4,9H-9V4" fill="none" stroke="#e8572a" stroke-width="2"/></svg>Seleccionado</div>
+</div>
       <h3>Ir a</h3>
       <select id="gop" class="sel" aria-label="Ir a una instalación"><option value="">Elegí una base, puerto o puesto…</option></select>
       <p><a id="osm" href="https://map.openseamap.org/" target="_blank" rel="noopener">Abrir esta zona en OpenSeaMap ↗</a> <span class="hint">(muelles y balizamiento al detalle)</span></p>
@@ -484,21 +491,27 @@ function osmLink(){const c=map.getCenter(),z=Math.min(17,Math.max(6,Math.round(m
 map.on('moveend',osmLink);
 
 /* ---------- blancos AIS (IEC 62288 / S-52) ---------- */
+/* código de colores por condición: verde navegando, celeste detenido/en puerto, gris perdido; naranja = seleccionado */
+const SC={mv:'#1fbf6a',st:'#4aa3e8',lo:'#9aa9b3'};
+function stOf(v){const a=ageS(v);return a>86400?'lo':(moving(v)&&a<3600?'mv':(moving(v)?'mv':'st'))}
 function shipIcon(v){
-  const a=ageS(v),lost=a>86400,act=!lost&&moving(v)&&a<3600,sel=selected===v.mmsi;
+  const a=ageS(v),lost=a>86400,act=!lost&&moving(v)&&a<3600,sel=selected===v.mmsi,c=SC[stOf(v)];
   const hd=(v.heading!=null&&v.heading<360)?v.heading:null,cog=(v.cog!=null&&v.cog<360)?v.cog:null,rot=hd??cog??0;let s='';
+  const halo='stroke="#fff" stroke-width="5" stroke-linejoin="round" opacity=".9"',edge='stroke="#000" stroke-width="1.6" stroke-linejoin="round"';
   if(act){
-    s+=`<g transform="rotate(${rot})"><path d="M0,-12L6.5,8H-6.5Z" fill="none" stroke="var(--chblk)" stroke-width="2"/>`+(hd!=null?'<path d="M0,-12V-30" stroke="var(--chblk)" stroke-width="1.6"/>':'')+'</g>';
     const len=Math.min(500,(v.sog||0)*VEC_MIN/60*pxPerNm(v.lat));
-    if(cog!=null&&len>3)s+=`<g transform="rotate(${cog})"><path d="M0,0V${(-len).toFixed(1)}" stroke="var(--chblk)" stroke-width="1.6" stroke-dasharray="5 3"/></g>`;
+    if(cog!=null&&len>3)s+=`<g transform="rotate(${cog})"><path d="M0,0V${(-len).toFixed(1)}" stroke="#fff" stroke-width="4" opacity=".8"/><path d="M0,0V${(-len).toFixed(1)}" stroke="${c}" stroke-width="2.4" stroke-dasharray="6 4"/></g>`;
+    const tri='M0,-15L8.5,10H-8.5Z';
+    s+=`<g transform="rotate(${rot})">`+(hd!=null?`<path d="M0,-15V-34" stroke="#fff" stroke-width="4.5"/><path d="M0,-15V-34" stroke="#000" stroke-width="2"/>`:'')+`<path d="${tri}" fill="none" ${halo}/><path d="${tri}" fill="${c}" ${edge}/></g>`;
   }else{
-    s+=`<g transform="rotate(${rot})"><path d="M0,-8L4.5,5.5H-4.5Z" fill="none" stroke="var(--chblk)" stroke-width="1.6"/></g>`;
-    if(lost)s+='<path d="M-8,-8L8,8M8,-8L-8,8" stroke="var(--chblk)" stroke-width="1.4"/>';
+    const tri='M0,-11L6.5,8H-6.5Z';
+    s+=`<g transform="rotate(${rot})"><path d="${tri}" fill="none" ${halo}/><path d="${tri}" fill="${c}" ${edge}/></g>`;
+    if(lost)s+='<path d="M-10,-10L10,10M10,-10L-10,10" stroke="#fff" stroke-width="4"/><path d="M-10,-10L10,10M10,-10L-10,10" stroke="#000" stroke-width="1.8"/>';
   }
-  if(sel)s+='<path d="M-15,-9V-15H-9M9,-15H15V-9M15,9V15H9M-9,15H-15V9" fill="none" stroke="var(--chblk)" stroke-width="2"/>';
-  return L.divIcon({className:'ship',iconSize:[28,28],iconAnchor:[14,14],html:`<svg width="28" height="28" viewBox="-14 -14 28 28">${s}</svg>`});
+  if(sel)s+='<path d="M-19,-11V-19H-11M11,-19H19V-11M19,11V19H11M-11,19H-19V11" fill="none" stroke="#fff" stroke-width="5"/><path d="M-19,-11V-19H-11M11,-19H19V-11M19,11V19H11M-11,19H-19V11" fill="none" stroke="#e8572a" stroke-width="2.6"/>';
+  return L.divIcon({className:'ship',iconSize:[32,32],iconAnchor:[16,16],html:`<svg width="32" height="32" viewBox="-16 -16 32 32">${s}</svg>`});
 }
-function miniIcon(v){const a=ageS(v),lost=a>86400,act=!lost&&moving(v)&&a<3600;return `<svg viewBox="-9 -9 18 18" aria-hidden="true"><path d="${act?'M0,-8L5,6H-5Z':'M0,-6L3.6,4.5H-3.6Z'}" fill="none" stroke="currentColor" stroke-width="1.6"/>${lost?'<path d="M-6,-6L6,6M6,-6L-6,6" stroke="currentColor" stroke-width="1.3"/>':''}</svg>`}
+function miniIcon(v){const k=stOf(v);return `<svg viewBox="-9 -9 18 18" aria-hidden="true"><path d="${k==='mv'?'M0,-8L5,6H-5Z':'M0,-6.5L4,5H-4Z'}" fill="${SC[k]}" stroke="#000" stroke-width="1.2" stroke-linejoin="round"/>${k==='lo'?'<path d="M-6,-6L6,6M6,-6L-6,6" stroke="#000" stroke-width="1.2"/>':''}</svg>`}
 function allShips(){return [...ships.values()].filter(v=>v.lat!=null&&!EXCL.has(v.mmsi))}
 
 let fitted=false;
