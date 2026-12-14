@@ -1,0 +1,65 @@
+name: Compilar APK
+
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  apk:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 20
+
+      - uses: actions/setup-java@v4
+        with:
+          distribution: temurin
+          java-version: 21
+
+      - uses: android-actions/setup-android@v3
+
+      - name: Dependencias
+        run: npm install
+
+      - name: Proyecto Android
+        run: npx cap add android
+
+      - name: Ícono, versión y firma fija
+        run: |
+          for d in mdpi hdpi xhdpi xxhdpi xxxhdpi; do
+            cp resources/android/mipmap-$d/*.png android/app/src/main/res/mipmap-$d/
+          done
+          rm -f android/app/src/main/res/mipmap-anydpi-v26/ic_launcher.xml android/app/src/main/res/mipmap-anydpi-v26/ic_launcher_round.xml
+          for f in android/app/src/main/res/drawable*/splash.png; do cp resources/android/splash.png "$f"; done
+          sed -i -E "s/versionCode [0-9]+/versionCode ${{ github.run_number }}/; s/versionName \"[^\"]*\"/versionName \"1.${{ github.run_number }}\"/" android/app/build.gradle
+          mkdir -p ~/.android
+          cp resources/android/debug.keystore ~/.android/debug.keystore
+
+      - name: Sincronizar web
+        run: npx cap sync android
+
+      - name: Compilar
+        working-directory: android
+        run: ./gradlew assembleDebug --no-daemon
+
+      - name: Renombrar
+        run: cp android/app/build/outputs/apk/debug/app-debug.apk AIS-Armada.apk
+
+      - uses: actions/upload-artifact@v4
+        with:
+          name: AIS-Armada-apk
+          path: AIS-Armada.apk
+
+      - uses: softprops/action-gh-release@v2
+        with:
+          tag_name: v1.${{ github.run_number }}
+          name: AIS Armada 1.${{ github.run_number }}
+          body: APK para Android. Descargalo e instalalo (hay que permitir "instalar apps desconocidas").
+          files: AIS-Armada.apk

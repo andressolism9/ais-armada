@@ -1,0 +1,11 @@
+{
+  "appId": "ar.ais.armada",
+  "appName": "AIS Armada",
+  "webDir": "www",
+  "plugins": {
+    "CapacitorHttp": { "enabled": true }
+  },
+  "android": {
+    "backgroundColor": "#1b2124"
+  }
+}
