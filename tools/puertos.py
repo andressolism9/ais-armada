@@ -1,19 +1,16 @@
 """Descarga de OpenStreetMap los contornos de detalle de cada base y puerto
 (línea de costa, ríos, dársenas, muelles y escolleras) y arma www/puertos.json.
 
-Corre en GitHub Actions (necesita salida a internet): pip install shapely
+Uso: python tools/puertos.py filtrado1.osm.pbf [filtrado2.osm.pbf ...]\n(GitHub Actions baja los extractos de Geofabrik y los filtra con osmium-tool)
 Datos © colaboradores de OpenStreetMap, licencia ODbL.
 """
-import json, math, re, sys, time, urllib.parse, urllib.request, datetime
+import json, math, re, sys, datetime
 from shapely.geometry import LineString, Polygon, MultiPolygon, Point, box, mapping
 from shapely.ops import unary_union, polygonize, linemerge
 from shapely.validation import make_valid
 
-ROOT = __file__.rsplit('/tools/', 1)[0]
-EPS = ['https://overpass-api.de/api/interpreter',
-       'https://overpass.kumi.systems/api/interpreter',
-       'https://overpass.private.coffee/api/interpreter']
-UA = {'User-Agent': 'ais-armada/1.0 (visor personal; github.com/andressolism9)'}
+import os
+ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 
 
 def log(*a):
@@ -52,20 +49,6 @@ def regions():
             if changed:
                 break
     return regs
-
-
-def overpass(q):
-    data = urllib.parse.urlencode({'data': q}).encode()
-    for t in range(4):
-        ep = EPS[t % len(EPS)]
-        try:
-            req = urllib.request.Request(ep, data=data, headers=UA)
-            with urllib.request.urlopen(req, timeout=300) as r:
-                return json.loads(r.read())
-        except Exception as e:
-            log('   reintento', ep, e)
-            time.sleep(20 + 20 * t)
-    raise RuntimeError('Overpass no respondió')
 
 
 def coords(el):
@@ -157,44 +140,77 @@ def only_polys(g):
     return unary_union(ps) if ps else None
 
 
-Q = """[out:json][timeout:240];
-(
-  way["natural"="coastline"]({bb});
-  way["natural"="water"]({bb}); rel["natural"="water"]({bb});
-  way["waterway"~"^(riverbank|dock|canal)$"]({bb}); rel["waterway"="riverbank"]({bb});
-  way["landuse"~"^(basin|reservoir)$"]({bb});
-  way["man_made"~"^(pier|breakwater|groyne|quay)$"]({bb});
-  rel["man_made"~"^(pier|breakwater)$"]({bb});
-);
-out geom;"""
+WATER = lambda t: (t.get('natural') == 'water' or t.get('waterway') in ('riverbank', 'dock', 'canal')
+                   or t.get('landuse') in ('basin', 'reservoir'))
+STRUCT = ('pier', 'breakwater', 'groyne', 'quay')
 
 
-def build(reg):
+def load(pbfs, regs):
+    """Lee los .pbf ya filtrados y guarda solo lo que toca alguna zona."""
+    import osmium
+    from shapely import wkb as W
+    boxes = [box(r['b'][1], r['b'][0], r['b'][3], r['b'][2]) for r in regs]
+    zone = unary_union(boxes)
+    fab = osmium.geom.WKBFactory()
+    D = {'coast': [], 'water': [], 'sa': [], 'sl': []}
+
+    class H(osmium.SimpleHandler):
+        def way(self, w):
+            t = {k.k: k.v for k in w.tags}
+            mm = t.get('man_made')
+            if t.get('natural') != 'coastline' and mm not in STRUCT:
+                return
+            try:
+                c = [(n.lon, n.lat) for n in w.nodes]
+            except Exception:
+                return
+            if len(c) < 2:
+                return
+            l = LineString(c)
+            if not l.intersects(zone):
+                return
+            if t.get('natural') == 'coastline':
+                D['coast'].append(c)
+            elif mm == 'quay' or c[0] != c[-1] or t.get('area') == 'no':
+                D['sl'].append((mm, l))
+
+        def area(self, a):
+            t = {k.k: k.v for k in a.tags}
+            isw = WATER(t)
+            iss = t.get('man_made') in STRUCT and t.get('man_made') != 'quay'
+            if not (isw or iss):
+                return
+            try:
+                g = make_valid(W.loads(fab.create_multipolygon(a), hex=True))
+            except Exception:
+                return
+            if g.is_empty or not g.intersects(zone):
+                return
+            g = g.intersection(zone)
+            (D['water'] if isw else D['sa']).append(g)
+
+    for f in pbfs:
+        log('leyendo', f)
+        H().apply_file(f, locations=True, idx='flex_mem')
+    log('costa', len(D['coast']), 'agua', len(D['water']), 'estructuras', len(D['sa']), '+', len(D['sl']))
+    return D
+
+
+def build(reg, D):
     s, w, n, e = reg['b']
     bb = box(w, s, e, n)
-    d = overpass(Q.format(bb=f'{s},{w},{n},{e}'))
-    coast, waters, piers_a, piers_l = [], [], [], []
-    for el in d['elements']:
-        t = el.get('tags', {})
-        if t.get('natural') == 'coastline':
-            coast.append(coords(el)); continue
-        if t.get('man_made') in ('pier', 'breakwater', 'groyne', 'quay'):
-            a = area_of(el) if (t.get('area') != 'no' and t.get('man_made') != 'quay') else None
-            if a is not None and not a.is_empty and a.area > 0:
-                piers_a.append(a)
-            elif el['type'] == 'way' and len(coords(el)) >= 2:
-                piers_l.append((t.get('man_made'), LineString(coords(el))))
-            continue
-        a = area_of(el)
-        if a is not None and not a.is_empty:
-            waters.append(a)
+    coast = [c for c in D['coast'] if LineString(c).intersects(bb)]
+    waters = [g.intersection(bb) for g in D['water'] if g.intersects(bb)]
+    piers_a = [g.intersection(bb) for g in D['sa'] if g.intersects(bb)]
+    piers_l = [(k, l) for k, l in D['sl'] if l.intersects(bb)]
+    if not coast and not waters:
+        raise ValueError('sin costa ni agua en el recuadro')
     sea = sea_from_coast(coast, bb)
-    water = unary_union([g for g in [sea] + waters if g is not None])
+    water = unary_union([g for g in [sea] + waters if g is not None and not g.is_empty])
     water = only_polys(make_valid(water).intersection(bb)) if not water.is_empty else None
     land = bb if water is None else make_valid(bb.difference(water))
-    # muelles y escolleras: áreas tal cual; líneas como franja angosta
     k = 1 / 111000
-    struct = [p for p in piers_a]
+    struct = [only_polys(p) for p in piers_a if only_polys(p) is not None]
     for kind, l in piers_l:
         if kind != 'quay':
             struct.append(l.buffer((4 if kind == 'pier' else 5) * k, cap_style=2, join_style=2))
@@ -203,7 +219,6 @@ def build(reg):
         land = unary_union([land, st])
     land = only_polys(make_valid(land.simplify(1.2e-5, preserve_topology=True)))
     out = {'n': reg['n'], 'b': [round(x, 4) for x in reg['b']], 'land': rnd(land) if land else []}
-    # contornos de muelles para el trazo (líneas y bordes de áreas)
     lines = []
     for kind, l in piers_l:
         if kind != 'quay':
@@ -227,26 +242,17 @@ def save(res):
 
 def main():
     regs = regions()
-    try:
-        prev = json.load(open(f'{ROOT}/www/puertos.json', encoding='utf8'))['areas']
-    except Exception:
-        prev = []
-    done = {a['n'][0]: a for a in prev}
-    todo = [r for r in regs if r['n'][0] not in done]
-    log(len(regs), 'zonas;', len(todo), 'por descargar')
-    t0 = time.time()
-    for i, r in enumerate(todo):
-        if time.time() - t0 > 75 * 60:
-            log('tiempo agotado: sigue en la próxima corrida'); break
-        log(f'[{i+1}/{len(todo)}]', ' + '.join(r['n']))
+    D = load(sys.argv[1:], regs)
+    res = []
+    for i, r in enumerate(regs):
+        log(f'[{i+1}/{len(regs)}]', ' + '.join(r['n']))
         try:
-            done[r['n'][0]] = build(r)
-            log('   guardado', save([done[x['n'][0]] for x in regs if x['n'][0] in done]), 'KB')
+            res.append(build(r, D))
         except Exception as e:
             log('   ERROR', e)
-        time.sleep(4)
-    falt = [r['n'][0] for r in regs if r['n'][0] not in done]
-    log('faltan', len(falt), falt)
+    log('www/puertos.json', save(res), 'KB')
+    if not res:
+        sys.exit(1)
 
 
 if __name__ == '__main__':
