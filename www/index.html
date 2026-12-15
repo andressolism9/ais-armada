@@ -4,7 +4,13 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <title>Buques de la Armada por AIS</title>
-<meta name="theme-color" content="#1b2124">
+<meta name="theme-color" content="#0b3550">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" type="image/png" href="icon-192.png">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="AIS Armada">
 <link rel="stylesheet" href="leaflet.css">
 <style>
 :root{color-scheme:light dark}
@@ -141,6 +147,14 @@ main{display:grid;grid-template-columns:minmax(0,1fr) 360px;min-height:0}
 #tl tr[data-m]:hover{background:var(--uisel)}
 #tl tr.sel{background:var(--uisel);box-shadow:inset 3px 0 #e8572a}
 #tl .nm{font-weight:700}
+#tl tr.grp td{background:var(--ui);color:var(--uimu);font-size:11px;font-weight:700;letter-spacing:.04em;text-transform:uppercase;padding:5px 4px;border-bottom:1px solid var(--uibd);position:sticky;top:0}
+#selD{margin:0 0 8px;border:1px solid var(--uibd);border-radius:4px;background:var(--btn)}
+#selD>summary{padding:0 10px;min-height:40px}
+#selB{padding:0 10px 10px}
+#selB .row{margin:4px 0 8px}
+#selB .cls{font-weight:700;border-top:1px solid var(--uibd);margin-top:4px;padding-top:2px}
+#selB .opt{min-height:34px}
+#selB .sh{padding-left:26px}
 #tl .sub{display:block;color:var(--uimu);font-size:12px}
 #tl svg{width:16px;height:16px;vertical-align:-3px;margin-right:4px}
 details summary{cursor:pointer;min-height:40px;display:flex;align-items:center;font-weight:700;font-size:13px}
@@ -235,6 +249,7 @@ details summary{cursor:pointer;min-height:40px;display:flex;align-items:center;f
     <button type="button" id="grab" aria-label="Agrandar o achicar el panel"></button>
 
     <div class="pg" id="p-bl">
+      <details id="selD"><summary id="selS">Elegir buques a mostrar</summary><div id="selB"><div class="row"><button type="button" class="btn" id="selAll">Todos</button><button type="button" class="btn" id="selNone">Ninguno</button></div><div id="selL"></div></div></details>
       <input id="flt" type="search" placeholder="Filtrar por nombre o MMSI" aria-label="Filtrar blancos">
       <table id="tl"><thead><tr><th>Blanco</th><th class="r">SOG</th><th class="r">COG</th><th class="r">Últ.</th></tr></thead><tbody id="tlb"><tr><td colspan="4" class="hint">Esperando datos…</td></tr></tbody></table>
       <details><summary id="noaisS">Unidades sin señal AIS</summary><p class="hint">Figuran en el listado oficial pero no aparecen en la red AIS: navegan con el AIS apagado o no lo emiten. Tocá una para ver su ficha.</p><div class="noais" id="noais"></div></details>
@@ -403,7 +418,7 @@ const OFF={
 701840000:['ARA "Petrel"','','Lancha hidrográfica']
 };
 const FIXED=[701808000,701000011];
-const EXCL=new Set([701842000,701542000]); /* no son de la Armada: Sirius, Adhara II */
+const EXCL=new Set([701842000,701542000,255915572]); /* no son de la Armada: Sirius, Adhara II, ARA Rotterdam (carguero portugués) */
 const NOAIS=[
 ['Destructor ARA "Sarandí"','D-13'],['Corbeta ARA "Rosales"','P-42'],['Corbeta ARA "Spiro"','P-43'],['Corbeta ARA "Parker"','P-44'],['Corbeta ARA "Robinson"','P-45'],['Corbeta ARA "Gómez Roca"','P-46'],
 ['Patrullero Oceánico ARA "Bouchard"','P-51'],['Buque Logístico ARA "Patagonia"','B-1'],['Aviso ARA "Estrecho de San Carlos"','A-22'],['Aviso ARA "Islas Malvinas"','A-24'],
@@ -585,6 +600,14 @@ function shipIcon(v){
   return L.divIcon({className:'ship',iconSize:[32,32],iconAnchor:[16,16],html:`<svg width="32" height="32" viewBox="-16 -16 32 32">${s}</svg>`});
 }
 function miniIcon(v){const k=stOf(v);return `<svg viewBox="-9 -9 18 18" aria-hidden="true"><path d="${k==='mv'?'M0,-8L5,6H-5Z':'M0,-6.5L4,5H-4Z'}" fill="${SC[k]}" stroke="#000" stroke-width="1.2" stroke-linejoin="round"/>${k==='lo'?'<path d="M-6,-6L6,6M6,-6L-6,6" stroke="#000" stroke-width="1.2"/>':''}</svg>`}
+/* clases de buque, en el orden en que se listan */
+const CLS=[['Destructor','Destructores'],['Corbeta','Corbetas'],['Patrullero oceánico','Patrulleros oceánicos'],['Patrullero','Patrulleros'],['Aviso','Avisos'],['Lancha rápida','Lanchas rápidas'],['Lancha patrullera','Lanchas patrulleras'],['Rompehielos','Rompehielos'],['Buque escuela','Buques escuela'],['Buque escuela de pesca','Buques escuela de pesca'],['Buque oceanográfico','Buques oceanográficos'],['Buque multipropósito','Buques multipropósito'],['Lancha de instrucción','Lanchas de instrucción'],['Lancha hidrográfica','Lanchas hidrográficas'],['Otros','Otros']];
+function claseOf(v){const o=OFF[v.mmsi];const t=o&&o[2];return CLS.some(c=>c[0]===t)?t:'Otros'}
+function cascoOf(v){const o=OFF[v.mmsi];return o&&o[1]||''}
+function cmpClase(a,b){const i=CLS.findIndex(c=>c[0]===claseOf(a)),j=CLS.findIndex(c=>c[0]===claseOf(b));
+  return (i-j)||String(cascoOf(a)||'~').localeCompare(String(cascoOf(b)||'~'),'es',{numeric:true})||nameOf(a).localeCompare(nameOf(b),'es')}
+let hid=new Set(ls.get('hid',[]));
+function shown(){return allShips().filter(v=>!hid.has(v.mmsi))}
 function allShips(){return [...ships.values()].filter(v=>v.lat!=null&&!EXCL.has(v.mmsi))}
 let ctx=new Map(),selUnit=null,cpaWith=null,trkPos=[],repI=0,repT=null,dl=null;
 const ctxLayer=L.layerGroup().addTo(map),toolG=L.layerGroup().addTo(map),repM=L.circleMarker([0,0],{radius:7,color:'#000',weight:2,fillColor:'#e8572a',fillOpacity:1,interactive:false});
@@ -594,7 +617,7 @@ const FOTOS=window.EXTRA&&EXTRA.fotos||{},FICHAS=window.EXTRA&&EXTRA.fichas||{};
 
 let fitted=false;
 function render(){
-  const list=allShips().sort((a,b)=>(moving(b)-moving(a))||(ageS(a)-ageS(b)));
+  const list=shown().sort((a,b)=>(moving(b)-moving(a))||(ageS(a)-ageS(b)));
   markers.clearLayers();
   for(const v of list){
     L.marker([v.lat,v.lon],{icon:shipIcon(v),keyboard:false,zIndexOffset:selected===v.mmsi?1000:(moving(v)?500:0)})
@@ -603,21 +626,40 @@ function render(){
   let mv=0,pt=0,old=0;for(const v of list){if(ageS(v)>86400)old++;else if(moving(v))mv++;else pt++}
   $('cMove').textContent=mv;$('cPort').textContent=pt;$('cOld').textContent=old;
   const f=$('flt').value.trim().toLowerCase();
-  const rows=list.filter(v=>!f||nameOf(v).toLowerCase().includes(f)||clean(v.name).toLowerCase().includes(f)||String(v.mmsi).includes(f));
+  const rows=list.filter(v=>!f||nameOf(v).toLowerCase().includes(f)||clean(v.name).toLowerCase().includes(f)||String(v.mmsi).includes(f)).sort(cmpClase);
+  let lastC=null;const cn={};for(const v of rows)cn[claseOf(v)]=(cn[claseOf(v)]||0)+1;
   $('tlb').innerHTML=rows.length?rows.map(v=>{
+    const c=claseOf(v);let head='';if(c!==lastC){lastC=c;head=`<tr class="grp"><td colspan="4">${esc(CLS.find(x=>x[0]===c)[1])} (${cn[c]})</td></tr>`}
     const z=zoneOf(v),mvg=moving(v);
     const st=mvg?(v.destination&&v.destination!=='0'?'→ '+v.destination:'Navegando'):(z||NAV[v.nav_status]||'Detenido');
-    return `<tr data-m="${esc(v.mmsi)}" class="${selected===v.mmsi?'sel':''}" tabindex="0"><td><span class="nm">${miniIcon(v)}${esc(shortOf(v))}</span><span class="sub">${esc(st)}</span></td><td class="r">${v.sog!=null?esc(v.sog.toFixed(1)):'—'}</td><td class="r">${v.cog!=null&&v.cog<360?esc(Math.round(v.cog))+'°':'—'}</td><td class="r">${esc(ago(ageS(v)))}</td></tr>`;
+    return head+`<tr data-m="${esc(v.mmsi)}" class="${selected===v.mmsi?'sel':''}" tabindex="0"><td><span class="nm">${miniIcon(v)}${esc(shortOf(v))}</span><span class="sub">${esc(st)}</span></td><td class="r">${v.sog!=null?esc(v.sog.toFixed(1)):'—'}</td><td class="r">${v.cog!=null&&v.cog<360?esc(Math.round(v.cog))+'°':'—'}</td><td class="r">${esc(ago(ageS(v)))}</td></tr>`;
   }).join(''):`<tr><td colspan="4" class="hint">${ships.size?'Ningún blanco coincide con el filtro.':'Esperando datos…'}</td></tr>`;
-  renderCtx();placeLabels();
+  renderSel();renderCtx();placeLabels();
   if(!fitted&&list.length){fitted=true;fitFleet()}
   if(selected){renderInfo();if(follow){const v=list.find(s=>s.mmsi===selected);if(v)panToTarget(v)}}
 }
-function fitFleet(){const b=L.latLngBounds(allShips().filter(v=>ageS(v)<30*86400&&v.lat>-60).map(v=>[v.lat,v.lon]));if(b.isValid())map.fitBounds(b.pad(.2),{maxZoom:6,paddingBottomRight:[0,mobile()?110:30]})}
+function fitFleet(){const b=L.latLngBounds(shown().filter(v=>ageS(v)<30*86400&&v.lat>-60).map(v=>[v.lat,v.lon]));if(b.isValid())map.fitBounds(b.pad(.2),{maxZoom:6,paddingBottomRight:[0,mobile()?110:30]})}
 $('noais').innerHTML=NOAIS.map(u=>`<button type="button" data-u="${esc(u[1])}">${esc(u[0])} (${esc(u[1])})</button>`).join('');
 $('noais').addEventListener('click',e=>{const b=e.target.closest('[data-u]');if(!b)return;const u=NOAIS.find(x=>x[1]===b.dataset.u);if(!u)return;
   selected=null;selData=null;cpaWith=null;trackG.clearLayers();toolG.clearLayers();selUnit={id:u[1],name:u[0]};showTab('in');if(mobile())openSheet(true);render();renderInfo()});$('noaisS').textContent=`Unidades sin señal AIS (${NOAIS.length})`;
 $('flt').addEventListener('input',render);
+let selSig='';
+function renderSel(){
+  const all=allShips().sort(cmpClase),sig=all.map(v=>v.mmsi+(hid.has(v.mmsi)?'0':'1')).join();
+  $('selS').textContent=`Elegir buques a mostrar (${all.length-all.filter(v=>hid.has(v.mmsi)).length} de ${all.length})`;
+  if(sig===selSig)return;selSig=sig;
+  let h='';for(const [k,pl] of CLS){const g=all.filter(v=>claseOf(v)===k);if(!g.length)continue;const on=g.filter(v=>!hid.has(v.mmsi)).length;
+    h+=`<label class="opt cls"><input type="checkbox" data-cl="${esc(k)}" ${on===g.length?'checked':''}><span>${esc(pl)} (${on}/${g.length})</span></label>`;
+    for(const v of g)h+=`<label class="opt sh"><input type="checkbox" data-sm="${esc(v.mmsi)}" ${hid.has(v.mmsi)?'':'checked'}><span>${esc(shortOf(v))}</span></label>`}
+  $('selL').innerHTML=h;
+  for(const i of $('selL').querySelectorAll('[data-cl]')){const g=all.filter(v=>claseOf(v)===i.dataset.cl);i.indeterminate=g.some(v=>!hid.has(v.mmsi))&&g.some(v=>hid.has(v.mmsi))}
+}
+function setHid(ids,hide){for(const m of ids)hide?hid.add(m):hid.delete(m);ls.set('hid',[...hid]);if(selected&&hid.has(selected))deselect();selSig='';render()}
+$('selL').addEventListener('change',e=>{const t=e.target;
+  if(t.dataset.sm)setHid([+t.dataset.sm],!t.checked);
+  else if(t.dataset.cl)setHid(allShips().filter(v=>claseOf(v)===t.dataset.cl).map(v=>v.mmsi),!t.checked)});
+$('selAll').addEventListener('click',()=>setHid(allShips().map(v=>v.mmsi),false));
+$('selNone').addEventListener('click',()=>setHid(allShips().map(v=>v.mmsi),true));
 $('tlb').addEventListener('click',e=>{const tr=e.target.closest('tr[data-m]');if(tr)select(+tr.dataset.m,true)});
 $('tlb').addEventListener('keydown',e=>{if(e.key==='Enter'){const tr=e.target.closest('tr[data-m]');if(tr)select(+tr.dataset.m,true)}});
 
@@ -856,7 +898,7 @@ async function rget(path){
 function feat(f){if(!f)return null;const p=f.properties||{},g=f.geometry,v=Object.assign({},p);v.mmsi=+(p.mmsi??f.id);if(g&&g.type==='Point'){v.lon=g.coordinates[0];v.lat=g.coordinates[1]}return v}
 const API={
   async fleet(){
-    const keep=v=>v&&v.kind!=='aton'&&!EXCL.has(v.mmsi)&&(OFF[v.mmsi]||ARA.test(v.name||'')||mine.includes(v.mmsi));
+    const keep=v=>v&&v.kind!=='aton'&&!EXCL.has(v.mmsi)&&(OFF[v.mmsi]||mine.includes(v.mmsi)||(ARA.test(v.name||'')&&String(v.mmsi).startsWith('701')));
     const out=new Map();
     if(MODE==='mcp'){
       const s=await mcpCall('search_vessels_by_name',{name:'ARA',flag:'AR',limit:200},30000);setAttr(s.attribution);
