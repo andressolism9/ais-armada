@@ -95,7 +95,6 @@ main{display:grid;grid-template-columns:minmax(0,1fr) 360px;min-height:0}
 #app.noRiv .riv{display:none}
 #app.noGrid .grat,#app.noGrid #glab{display:none}
 .pland{fill:var(--land);fill-opacity:1;stroke:none}.psea{fill:var(--sea);fill-opacity:1;stroke:none}.pcst{stroke:var(--coast);stroke-width:1.2;fill:none}.pqy{stroke:var(--chblk);stroke-width:1.4;fill:none}
-#app.noPto .leaflet-pto-pane{display:none}
 #app.no-bn .c-bn,#app.no-ban .c-ban,#app.no-ap .c-ap,#app.no-pv .c-pv,#app.no-ant .c-ant,#app.no-pu .c-pu{display:none!important}
 /* escala S-52 */
 #nm{position:absolute;left:52px;bottom:40px;z-index:450;font-size:11px;color:var(--chblk);display:flex;align-items:flex-end;gap:4px;pointer-events:none}
@@ -289,7 +288,6 @@ details summary{cursor:pointer;min-height:40px;display:flex;align-items:center;f
       <h3>Capas</h3>
       <label class="opt"><input type="checkbox" data-c="noDepth">Profundidades (isóbatas 200, 1000 y 3000 m)</label>
       <label class="opt"><input type="checkbox" data-c="noRiv">Ríos y lagos</label>
-      <label class="opt"><input type="checkbox" data-c="noPto"><span>Detalle de puertos<small>Muelles, dársenas y escolleras de OpenStreetMap; aparece al acercarse</small></span></label>
       <label class="opt"><input type="checkbox" data-c="noGrid">Grilla de latitud y longitud</label>
       <label class="opt"><input type="checkbox" data-c="noLim">Límites marítimos (líneas de base, 12, 24 y 200 mn, plataforma)</label>
       <label class="opt"><input type="checkbox" data-c="noCtx">Otros buques de la zona (en gris, desde zoom regional)</label>
@@ -548,7 +546,7 @@ function placeLabels(){
 map.on('zoomend moveend resize',placeLabels);
 
 /* ---------- paleta y capas ---------- */
-const CL=['noDepth','noRiv','noGrid','noPto','noLim','noCtx','no-bn','no-ban','no-ap','no-pv','no-ant','no-pu'];
+const CL=['noDepth','noRiv','noGrid','noLim','noCtx','no-bn','no-ban','no-ap','no-pv','no-ant','no-pu'];
 let cs=Object.assign({style:'auto',off:[]},ls.get('chart',{}));if(!['auto','dia','crep','noche'].includes(cs.style))cs.style='auto';
 const mq=matchMedia('(prefers-color-scheme: dark)');
 function resolvePal(){if(cs.style!=='auto')return cs.style;const t=document.documentElement.dataset.theme;return t==='dark'?'noche':t==='light'?'dia':(mq.matches?'noche':'dia')}
