@@ -38,7 +38,7 @@ jobs:
       - name: Proyecto Android
         run: npx cap add android
 
-      - name: Ícono, versión y firma fija
+      - name: Ícono y versión
         run: |
           for d in mdpi hdpi xhdpi xxhdpi xxxhdpi; do
             cp resources/android/mipmap-$d/*.png android/app/src/main/res/mipmap-$d/
@@ -46,8 +46,6 @@ jobs:
           rm -f android/app/src/main/res/mipmap-anydpi-v26/ic_launcher.xml android/app/src/main/res/mipmap-anydpi-v26/ic_launcher_round.xml
           for f in android/app/src/main/res/drawable*/splash.png; do cp resources/android/splash.png "$f"; done
           sed -i -E "s/versionCode [0-9]+/versionCode ${{ github.run_number }}/; s/versionName \"[^\"]*\"/versionName \"1.${{ github.run_number }}\"/" android/app/build.gradle
-          mkdir -p ~/.android
-          cp resources/android/debug.keystore ~/.android/debug.keystore
 
       - name: Sincronizar web
         run: npx cap sync android
@@ -56,8 +54,14 @@ jobs:
         working-directory: android
         run: ./gradlew assembleDebug --no-daemon
 
-      - name: Renombrar
-        run: cp android/app/build/outputs/apk/debug/app-debug.apk AIS-Armada.apk
+      - name: Firmar con la clave fija
+        run: |
+          APKSIGNER="$(ls -d "$ANDROID_HOME"/build-tools/* | sort -V | tail -1)/apksigner"
+          "$APKSIGNER" sign --ks resources/android/debug.keystore --ks-pass pass:android \
+            --ks-key-alias androiddebugkey --key-pass pass:android \
+            --out AIS-Armada.apk android/app/build/outputs/apk/debug/app-debug.apk
+          # corta la compilación si la firma no es la esperada
+          "$APKSIGNER" verify --print-certs AIS-Armada.apk | grep -i 7fa0844d403f86e0fd57a8f6cdcc73721a1ad72fe7bdb357945e6e1add76645c
 
       - uses: softprops/action-gh-release@v2
         with:
