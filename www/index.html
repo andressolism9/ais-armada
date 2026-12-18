@@ -163,7 +163,9 @@ details summary{cursor:pointer;min-height:40px;display:flex;align-items:center;f
 #ih span{color:var(--uimu);font-size:13px}
 #live{display:flex;align-items:center;gap:6px;font-size:12px;color:var(--uimu);margin:6px 0 8px}
 #live i{width:9px;height:9px;border-radius:50%;background:var(--uimu)}
-#live.on i{background:var(--go)}
+#live.on i{background:var(--go)}#live.old i{background:var(--warn)}#live.lost i{background:var(--alarm)}
+#stale{margin:0 0 8px;padding:6px 8px;border-left:3px solid var(--warn);background:var(--ui2);font-size:13px}
+#tl td.a1{color:var(--warn);font-weight:700}#tl td.a2,#tl td.a3{color:var(--alarm);font-weight:700}
 .big{display:grid;grid-template-columns:repeat(3,1fr);border:1px solid var(--uibd);border-radius:4px;margin-bottom:8px}
 .big div{padding:6px 8px}
 .big div+div{border-left:1px solid var(--uibd)}
@@ -208,8 +210,8 @@ details summary{cursor:pointer;min-height:40px;display:flex;align-items:center;f
 .opt small{display:block;color:var(--uimu);font-size:11px}
 .opt svg{flex:none;border-radius:3px}
 .sel{width:100%;min-height:40px;border:1px solid var(--uibd);border-radius:4px;background:var(--btn);padding:0 8px}
-#extra{display:flex;gap:6px}
-#extra input{flex:1;min-height:40px;border:1px solid var(--uibd);border-radius:4px;background:var(--btn);padding:0 10px}
+#extra,#tokF{display:flex;gap:6px}
+#extra input,#tokF input{flex:1;min-width:0;min-height:40px;border:1px solid var(--uibd);border-radius:4px;background:var(--btn);padding:0 10px}
 #mine{list-style:none;padding:0;margin:6px 0 0;display:flex;gap:6px;flex-wrap:wrap}
 #attr,.disc{font-size:12px;color:var(--uimu)}
 .pg a{color:var(--uiac)}
@@ -256,6 +258,7 @@ details summary{cursor:pointer;min-height:40px;display:flex;align-items:center;f
         <div id="ih"><b id="iname"></b><span id="isub"></span></div>
                 <div id="liveblk">
         <div id="live"><i></i><span id="livet"></span></div>
+        <p id="stale" hidden></p>
         <dl class="big num"><div><dt>SOG</dt><dd id="bSog">—</dd></div><div><dt>COG</dt><dd id="bCog">—</dd></div><div><dt>HDG</dt><dd id="bHdg">—</dd></div></dl>
         <dl id="idata" class="num"></dl>
         <h3>CPA / TCPA</h3>
@@ -299,6 +302,7 @@ details summary{cursor:pointer;min-height:40px;display:flex;align-items:center;f
 <div><svg viewBox="-9 -9 18 18"><path d="M0,-8L5,6H-5Z" fill="#1fbf6a" stroke="#000" stroke-width="1.2"/></svg>Navegando: triángulo grande con línea de proa y vector</div>
 <div><svg viewBox="-9 -9 18 18"><path d="M0,-6.5L4,5H-4Z" fill="#4aa3e8" stroke="#000" stroke-width="1.2"/></svg>Detenido, amarrado o fondeado</div>
 <div><svg viewBox="-9 -9 18 18"><path d="M0,-6.5L4,5H-4Z" fill="#9aa9b3" stroke="#000" stroke-width="1.2"/><path d="M-6,-6L6,6M6,-6L-6,6" stroke="#000" stroke-width="1.2"/></svg>Perdido: más de 24 h sin reporte</div>
+<div><svg viewBox="-9 -9 18 18"><text x="0" y="5" text-anchor="middle" font-size="11" font-weight="700" font-family="sans-serif" fill="#7a5200">3 h</text></svg>Etiqueta con la antigüedad del último reporte (más de 1 h); el símbolo se atenúa pasadas 6 h</div>
 <div><svg viewBox="-10 -10 20 20"><path d="M-9,-4V-9H-4M4,-9H9V-4M9,4V9H4M-4,9H-9V4" fill="none" stroke="#e8572a" stroke-width="2"/></svg>Seleccionado</div>
 </div>
       <h3>Ir a</h3>
@@ -307,6 +311,9 @@ details summary{cursor:pointer;min-height:40px;display:flex;align-items:center;f
       <h3>Agregar buques por MMSI</h3>
       <form id="extra"><input id="mmsiIn" inputmode="numeric" pattern="[0-9]{9}" placeholder="9 dígitos, ej. 701000001" aria-label="MMSI"><button type="submit" class="btn">Agregar</button></form>
       <ul id="mine"></ul>
+      <div id="tokS"><h3>Token de Open Waters</h3>
+      <form id="tokF"><input id="tokIn" type="password" autocomplete="off" autocapitalize="off" spellcheck="false" placeholder="Pegá tu token" aria-label="Token de Open Waters"><button type="submit" class="btn">Guardar</button><button type="button" class="btn" id="tokX">Quitar</button></form>
+      <p class="hint" id="tokH"></p></div>
       <h3>Fuente</h3>
       <p id="attr">Datos: Open Waters AIS. Contornos de puertos: © colaboradores de OpenStreetMap (ODbL).</p>
       <p class="disc">Posiciones de estaciones costeras: mar adentro hay huecos y muchos buques navegan con el AIS apagado. Colores y símbolos aproximados a IHO S-52. No apto para navegación.</p>
@@ -435,6 +442,8 @@ function brg(a,b,c,d){const t=Math.PI/180,y=Math.sin((d-b)*t)*Math.cos(c*t),x=Ma
 function dms(v,p,n,w){const a=Math.abs(v),d=Math.floor(a),m=(a-d)*60;return `${String(d).padStart(w,'0')}°${m.toFixed(2).padStart(5,'0')}' ${v<0?n:p}`}
 const lat=v=>dms(v,'N','S',2),lon=v=>dms(v,'E','O',3);
 function ageS(v){return v&&v.seen?(Date.now()-Date.parse(v.seen))/1000:Infinity}
+/* 0 reciente (<1 h) · 1 desactualizado (>1 h) · 2 viejo (>6 h) · 3 perdido (>24 h) */
+function staleOf(v){const a=ageS(v);return a>86400?3:a>21600?2:a>3600?1:0}
 function moving(v){return (v.sog??0)>=2&&v.nav_status!==5}
 function ago(s){if(!isFinite(s))return '—';if(s<90)return Math.round(s)+' s';if(s<3600)return Math.round(s/60)+' min';if(s<86400*2)return Math.round(s/3600)+' h';return Math.round(s/86400)+' d'}
 function fmtT(iso){const d=new Date(iso);return isNaN(d)?'—':d.toLocaleString('es-AR',{day:'2-digit',month:'2-digit',hour:'2-digit',minute:'2-digit'})}
@@ -590,6 +599,9 @@ function shipIcon(v){
     if(lost)s+='<path d="M-10,-10L10,10M10,-10L-10,10" stroke="#fff" stroke-width="4"/><path d="M-10,-10L10,10M10,-10L-10,10" stroke="#000" stroke-width="1.8"/>';
   }
   if(sel)s+='<path d="M-19,-11V-19H-11M11,-19H19V-11M19,11V19H11M-11,19H-19V11" fill="none" stroke="#fff" stroke-width="5"/><path d="M-19,-11V-19H-11M11,-19H19V-11M19,11V19H11M-11,19H-19V11" fill="none" stroke="#e8572a" stroke-width="2.6"/>';
+  const sl=staleOf(v);
+  if(sl>=2)s=`<g opacity="${sl===2?.6:.5}">${s}</g>`;
+  if(sl>=1)s+=`<text x="0" y="28" text-anchor="middle" font-size="11" font-weight="700" font-family="sans-serif" fill="${sl===1?'#7a5200':'#7a0010'}" stroke="#fff" stroke-width="3" paint-order="stroke">${esc(ago(ageS(v)))}</text>`;
   return L.divIcon({className:'ship',iconSize:[32,32],iconAnchor:[16,16],html:`<svg width="32" height="32" viewBox="-16 -16 32 32">${s}</svg>`});
 }
 function miniIcon(v){const k=stOf(v);return `<svg viewBox="-9 -9 18 18" aria-hidden="true"><path d="${k==='mv'?'M0,-8L5,6H-5Z':'M0,-6.5L4,5H-4Z'}" fill="${SC[k]}" stroke="#000" stroke-width="1.2" stroke-linejoin="round"/>${k==='lo'?'<path d="M-6,-6L6,6M6,-6L-6,6" stroke="#000" stroke-width="1.2"/>':''}</svg>`}
@@ -625,7 +637,7 @@ function render(){
     const c=claseOf(v);let head='';if(c!==lastC){lastC=c;head=`<tr class="grp"><td colspan="4">${esc(CLS.find(x=>x[0]===c)[1])} (${cn[c]})</td></tr>`}
     const z=zoneOf(v),mvg=moving(v);
     const st=mvg?(v.destination&&v.destination!=='0'?'→ '+v.destination:'Navegando'):(z||NAV[v.nav_status]||'Detenido');
-    return head+`<tr data-m="${esc(v.mmsi)}" class="${selected===v.mmsi?'sel':''}" tabindex="0"><td><span class="nm">${miniIcon(v)}${esc(shortOf(v))}</span><span class="sub">${esc(st)}</span></td><td class="r">${v.sog!=null?esc(v.sog.toFixed(1)):'—'}</td><td class="r">${v.cog!=null&&v.cog<360?esc(Math.round(v.cog))+'°':'—'}</td><td class="r">${esc(ago(ageS(v)))}</td></tr>`;
+    return head+`<tr data-m="${esc(v.mmsi)}" class="${selected===v.mmsi?'sel':''}" tabindex="0"><td><span class="nm">${miniIcon(v)}${esc(shortOf(v))}</span><span class="sub">${esc(st)}</span></td><td class="r">${v.sog!=null?esc(v.sog.toFixed(1)):'—'}</td><td class="r">${v.cog!=null&&v.cog<360?esc(Math.round(v.cog))+'°':'—'}</td><td class="r a${staleOf(v)}">${esc(ago(ageS(v)))}</td></tr>`;
   }).join(''):`<tr><td colspan="4" class="hint">${ships.size?'Ningún blanco coincide con el filtro.':'Esperando datos…'}</td></tr>`;
   renderSel();renderCtx();placeLabels();
   if(!fitted&&list.length){fitted=true;fitFleet()}
@@ -715,7 +727,7 @@ function renderInfo(){
   if(!v){if(selUnit){$('iname').textContent=selUnit.name+' ('+selUnit.id+')';$('isub').textContent='Sin señal AIS'}return}
   const o=OFF[v.mmsi],pt=v.particulars||{},a=ageS(v),live=a<900;
   $('iname').textContent=nameOf(v);$('isub').textContent=[o?o[2]:'',`AIS: ${clean(v.name)}`].filter(Boolean).join(' · ');
-  $('live').className=live?'on':'';$('livet').textContent=(live?'En vivo · ':'Último reporte · ')+fmtT(v.seen)+' (hace '+ago(a)+')'+(v.source?' · '+v.source:'');
+  const sl=staleOf(v);$('live').className=live?'on':(sl>=2?'lost':(sl===1?'old':''));$('stale').hidden=sl<1;$('stale').textContent=sl<1?'':'Posición con '+ago(a)+' de antigüedad: el buque pudo moverse desde entonces o estar fuera del alcance de las estaciones AIS que alimentan la red.';$('livet').textContent=(live?'En vivo · ':'Último reporte · ')+fmtT(v.seen)+' (hace '+ago(a)+')'+(v.source?' · '+v.source:'');
   const hd=(v.heading!=null&&v.heading<360)?v.heading:null;
   $('bSog').textContent=v.sog!=null?v.sog.toFixed(1)+' kn':'—';$('bCog').textContent=v.cog!=null&&v.cog<360?String(Math.round(v.cog)).padStart(3,'0')+'°':'—';$('bHdg').textContent=hd!=null?String(hd).padStart(3,'0')+'°':'—';
   const z=zoneOf(v),nr=nearest(v);
@@ -865,7 +877,8 @@ function showMsg(t){$('msg').textContent=t||'';$('msg').hidden=!t}
 function dstat(){
   const el=$('dstat'),a=lastOk?(Date.now()-lastOk)/1000:Infinity;
   el.className='pill '+(lastErr&&a>180?'err':a<150?'ok':a<900?'st':'err');
-  el.lastChild.textContent=!lastOk?(lastErr?(cachedAt?'Sin conexión · guardado '+ago((Date.now()-cachedAt)/1000):'Sin datos'):(cachedAt?'Conectando · guardado':'Conectando…')):'Datos · hace '+ago(a);
+  el.title='Última consulta al servidor. Cada buque muestra la hora de su último reporte AIS, que puede ser mucho más vieja.';
+  el.lastChild.textContent=!lastOk?(lastErr?(cachedAt?'Sin conexión · guardado '+ago((Date.now()-cachedAt)/1000):'Sin datos'):(cachedAt?'Conectando · guardado':'Conectando…')):'Consulta · hace '+ago(a);
 }
 function errText(e){
   const c=e&&e.code;
@@ -875,13 +888,19 @@ function errText(e){
   if(c==='blocked_by_policy')return 'El conector no está disponible para esta página.';
   if(c==='server_unavailable'||c==='http')return 'Open Waters AIS no responde en este momento. Se reintenta solo.';
   if(c==='net')return 'Sin conexión a internet. Se reintenta solo.';
+  if(c==='rate')return 'Open Waters limitó las consultas por un rato. Se reintenta solo; un token gratuito (en Ajustes) sube el límite.';
   if(c==='held_export')return e.message||'Los conectores no funcionan en esta vista.';
   return 'No se pudieron traer los datos'+(e&&e.message?': '+e.message:'.');
 }
 async function mcpCall(tool,input,stale){const r=await mcp.callTool(SRV,tool,input,{cache:{staleTime:stale,gcTime:3600000}});return r.payload||{}}
-async function rget(path){
-  let r;try{r=await fetch(API_BASE+path,{headers:{accept:'application/json'}})}catch(e){throw {code:'net',message:String(e&&e.message||e)}}
-  if(!r.ok)throw {code:'http',message:'HTTP '+r.status};return r.json();
+let tokBad=false;
+async function rget(path,anon){
+  const t=anon?'':ls.get('token',''),h={accept:'application/json'};if(t)h.Authorization='Bearer '+t;
+  let r;try{r=await fetch(API_BASE+path,{headers:h})}catch(e){throw {code:'net',message:String(e&&e.message||e)}}
+  if(t&&(r.status===401||r.status===403)){tokBad=true;return rget(path,true)}
+  if(r.status===429)throw {code:'rate',message:'HTTP 429'};
+  if(!r.ok)throw {code:'http',message:'HTTP '+r.status};
+  if(t)tokBad=false;return r.json();
 }
 function feat(f){if(!f)return null;const p=f.properties||{},g=f.geometry,v=Object.assign({},p);v.mmsi=+(p.mmsi??f.id);if(g&&g.type==='Point'){v.lon=g.coordinates[0];v.lat=g.coordinates[1]}return v}
 const API={
@@ -894,12 +913,12 @@ const API={
       const ids=[...new Set([...FIXED,...mine])].slice(0,10);
       if(ids.length){const g=await mcpCall('get_vessels',{mmsi:ids},30000);setAttr(g.attribution);for(const v of g.vessels||[])if(keep(v))out.set(v.mmsi,v)}
     }else{
-      try{const s=await rget('/v1/vessels?q=ARA');setAttr(s.attribution);for(const f of s.features||[]){const v=feat(f);if(keep(v))out.set(v.mmsi,v)}}catch(e){lastErr=e}
+      try{const s=await rget('/v1/vessels?q=ARA');setAttr(s.attribution);for(const f of s.features||[]){const v=feat(f);if(keep(v))out.set(v.mmsi,v)}}catch(e){if(e&&e.code==='rate')throw e;lastErr=e}
       const ids=[...new Set([...Object.keys(OFF).map(Number),...FIXED,...mine])];
       for(const m of ids){
         const prev=ships.get(m);if(out.has(m))continue;
         if(prev&&ageS(prev)>3600&&(pollN%5)!==0){out.set(m,prev);continue}
-        try{const f=await rget('/v1/vessels/'+m);setAttr(f.attribution);const v=feat(f);if(v&&v.lat!=null)out.set(m,v)}catch(e){if(prev)out.set(m,prev);lastErr=e}
+        try{const f=await rget('/v1/vessels/'+m);setAttr(f.attribution);const v=feat(f);if(v&&v.lat!=null)out.set(m,v)}catch(e){if(e&&e.code==='rate')throw e;if(prev)out.set(m,prev);lastErr=e}
       }
       if(!out.size&&lastErr)throw lastErr;
     }
@@ -928,7 +947,7 @@ async function poll(){
   try{
     const out=await API.fleet();
     for(const [k,v] of out)ships.set(k,Object.assign({},ships.get(k),v));
-    lastOk=Date.now();lastErr=null;showMsg('');render();detect();
+    lastOk=Date.now();lastErr=null;showMsg(tokBad?'El token de Open Waters no es válido o venció: se consultó sin token. Revisalo en Ajustes.':'');render();detect();
     ls.set('fleet',{t:lastOk,v:[...ships.values()]});
   }catch(e){lastErr=e;showMsg(errText(e)+(cachedAt?' Mostrando datos guardados del '+fmtT(new Date(cachedAt).toISOString())+'.':''));if(['needs_reauth','server_not_connected','blocked_by_policy','not_in_manifest'].includes(e&&e.code)){ships.clear();render()}}
   finally{polling=false;pollN++;dstat()}
@@ -967,6 +986,10 @@ function renderMine(){$('mine').innerHTML=mine.map(m=>`<li><button type="button"
 $('mine').addEventListener('click',e=>{const b=e.target.closest('[data-x]');if(!b)return;const m=+b.dataset.x;mine=mine.filter(x=>x!==m);ls.set('mine',mine);if(!OFF[m])ships.delete(m);renderMine();render();poll()});
 $('extra').addEventListener('submit',e=>{e.preventDefault();const v=$('mmsiIn').value.trim();if(!/^\d{9}$/.test(v))return;if(!mine.includes(+v)&&mine.length<10){mine.push(+v);ls.set('mine',mine)}$('mmsiIn').value='';renderMine();poll()});
 renderMine();
+function tokInfo(){const t=ls.get('token','');$('tokIn').value='';$('tokIn').placeholder=t?'Token guardado (…'+String(t).slice(-4)+')':'Pegá tu token';$('tokH').innerHTML='Gratis en <a href="https://openwaters.io/ais/token" target="_blank" rel="noopener">openwaters.io/ais/token</a>. Sube los límites de consulta de la app. Se guarda solo en este dispositivo.'+(t?' <b>Activo.</b>':'')}
+$('tokF').addEventListener('submit',e=>{e.preventDefault();const t=$('tokIn').value.trim();if(t.length<8||/\s/.test(t))return;ls.set('token',t);tokBad=false;tokInfo();showMsg('');poll()});
+$('tokX').addEventListener('click',()=>{try{localStorage.removeItem('aisArmada.token')}catch(e){}tokBad=false;tokInfo();showMsg('');poll()});
+tokInfo();
 
 /* ---------- arranque ---------- */
 applyChart();renderAlerts();renderInfo();drawGrid();osmLink();
@@ -977,7 +1000,7 @@ var cachedAt=0;
   const inApp=!!window.Capacitor;
   if(!inApp&&window.claude){try{dl=await window.claude.use('downloads')}catch(e){dl=null}}
   if(!inApp&&window.claude){try{mcp=await window.claude.use('mcp')}catch(e){mcp=null}}
-  if(mcp){MODE='mcp'}
+  if(mcp){MODE='mcp';$('tokS').hidden=true}
   else if(!inApp&&window.claude){showMsg('Este visor trae los datos con el conector "Open Waters AIS". Abrilo desde claude.ai con ese conector agregado.');lastErr={code:'x'};dstat();return}
   else MODE='rest';
   poll();
