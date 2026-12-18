@@ -112,6 +112,7 @@ main{display:grid;grid-template-columns:minmax(0,1fr) 360px;min-height:0}
 <main>
 <section id="mapw" aria-label="Carta">
   <div id="map"></div><div id="glab"></div>
+  <div id="synbar" hidden><button type="button" id="synPrev" aria-label="Pronóstico anterior">◀</button><span id="synT"></span><button type="button" id="synNext" aria-label="Pronóstico siguiente">▶</button></div>
   <div id="nm"><div id="nmb"></div><span id="nmt"></span></div>
   <div id="ctl">
     <button type="button" id="home" aria-label="Ver toda la flota"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 9V4h5M15 4h5v5M20 15v5h-5M9 20H4v-5"/></svg></button>
@@ -232,6 +233,16 @@ details summary{cursor:pointer;min-height:40px;display:flex;align-items:center;f
   #nm{bottom:96px;left:48px}
   #app #grab{display:block}
 }
+/* carta sinóptica */
+.iso{fill:none;stroke:var(--chblk);stroke-width:1;opacity:.8}.iso.maj{stroke-width:1.9}
+.wb{fill:none;stroke:var(--chblk);stroke-width:1.3;opacity:.85;stroke-linecap:round}
+.isol{font:700 10px/14px sans-serif;color:var(--chblk);text-align:center;white-space:nowrap;pointer-events:none}
+.isol span{background:var(--sea);padding:0 2px;border-radius:2px}
+.hl{text-align:center;font:700 22px/20px sans-serif;text-shadow:0 0 3px var(--sea),0 0 3px var(--sea),0 0 3px var(--sea);pointer-events:none}
+.hl small{display:block;font-size:11px;line-height:11px;color:var(--chblk)}.hl.A{color:#1d5fd1}.hl.B{color:#d0021b}
+#synbar{position:absolute;left:36px;top:26px;z-index:455;display:flex;align-items:center;gap:6px;background:var(--ui);border:1px solid var(--uibd);border-radius:4px;padding:2px 6px;font-size:12px;color:var(--uitx);max-width:calc(100% - 110px)}
+#synbar[hidden]{display:none}
+#synbar button{min-height:28px;min-width:28px;border:1px solid var(--uibd);background:var(--btn);border-radius:4px;color:inherit;font-size:12px;padding:0}
 #grab{display:none;width:100%;border:0;background:transparent;height:18px;padding:0;position:sticky;top:0;z-index:2}
 #grab::before{content:"";display:block;width:40px;height:4px;border-radius:2px;background:var(--uibd);margin:7px auto}
 </style>
@@ -294,6 +305,10 @@ details summary{cursor:pointer;min-height:40px;display:flex;align-items:center;f
       <label class="opt"><input type="checkbox" data-c="noGrid">Grilla de latitud y longitud</label>
       <label class="opt"><input type="checkbox" data-c="noLim">Límites marítimos (líneas de base, 12, 24 y 200 mn, plataforma)</label>
       <label class="opt"><input type="checkbox" data-c="noCtx">Otros buques de la zona (en gris, desde zoom regional)</label>
+      <h3>Carta sinóptica</h3>
+      <label class="opt"><input type="checkbox" id="synOn">Isobaras, altas/bajas y viento (modelo numérico)</label>
+      <label class="opt">Hora <select id="synH" class="sel" style="width:auto"></select></label>
+      <p class="hint">Presión a nivel del mar cada 4 hPa (línea gruesa cada 20), A = alta, B = baja, y barbas de viento a 10 m en nudos (barba larga 10 kn, corta 5 kn, bandera 50 kn). Es una carta de pronóstico del modelo (Open-Meteo), no el análisis oficial con frentes del SMN ni del SHN. Requiere conexión y se actualiza cada 3 h.</p>
       <h3>Instalaciones</h3>
       <div id="catbox"></div>
       <h3>Blancos AIS</h3>
@@ -980,6 +995,126 @@ async function loadTrack(){
     if(!follow)map.fitBounds(L.latLngBounds(pos.map(q=>[q.lat,q.lon])).pad(.2),{maxZoom:11,paddingBottomRight:[mobile()?0:20,mobile()&&app.classList.contains('open')?$('panel').offsetHeight:30]});
   }catch(e){if(want===selected)$('trkmsg').textContent=errText(e)}
 }
+
+/* ---------- carta sinóptica (modelo numérico, Open-Meteo) ---------- */
+const SYN={steps:[0,6,12,18,24,36,48,72],lat0:-76,la1:-16,lon0:-88,lo1:-28,d:4,f:4,TTL:3*3600e3,K:'syn.d'};
+SYN.nI=(SYN.la1-SYN.lat0)/SYN.d+1;SYN.nJ=(SYN.lo1-SYN.lon0)/SYN.d+1;
+let syn=Object.assign({on:false,h:0},ls.get('syn',{})),synD=null;
+if(!SYN.steps.includes(+syn.h))syn.h=0;
+const synG=L.layerGroup(),synW=L.layerGroup();
+map.createPane('syn').style.zIndex=392;
+async function synLoad(force){
+  if(!force&&synD&&Date.now()-synD.t<SYN.TTL)return synD;
+  const c=ls.get(SYN.K,null);
+  if(!force&&c&&c.v===1&&c.n===SYN.nI*SYN.nJ&&Date.now()-c.t<SYN.TTL){synD=c;return c}
+  const la=[],lo=[];for(let i=0;i<SYN.nI;i++)for(let j=0;j<SYN.nJ;j++){la.push(SYN.lat0+i*SYN.d);lo.push(SYN.lon0+j*SYN.d)}
+  const url='https://api.open-meteo.com/v1/forecast?latitude='+la.join(',')+'&longitude='+lo.join(',')+'&hourly=pressure_msl,wind_speed_10m,wind_direction_10m&wind_speed_unit=kn&forecast_days=4&timezone=UTC';
+  let r;try{r=await fetch(url,{headers:{accept:'application/json'}})}catch(e){throw new Error('sin conexión')}
+  if(!r.ok)throw new Error('HTTP '+r.status);
+  const j=await r.json();if(!Array.isArray(j)||j.length!==la.length)throw new Error('respuesta inesperada');
+  const t0=new Date();t0.setUTCMinutes(0,0,0);const key=t0.toISOString().slice(0,13)+':00';
+  const P=SYN.steps.map(()=>[]),S=SYN.steps.map(()=>[]),D=SYN.steps.map(()=>[]);let i0=-1;
+  for(const loc of j){const h=loc&&loc.hourly;if(!h||!h.time)throw new Error('respuesta inesperada');
+    if(i0<0){i0=h.time.indexOf(key);if(i0<0)throw new Error('hora no disponible')}
+    SYN.steps.forEach((s,k)=>{const p=h.pressure_msl[i0+s],w=h.wind_speed_10m[i0+s],d=h.wind_direction_10m[i0+s];
+      P[k].push(p==null?NaN:Math.round(p*10)/10);S[k].push(w==null?NaN:Math.round(w*10)/10);D[k].push(d==null?NaN:Math.round(d))})}
+  for(const a of P){const ok=a.filter(Number.isFinite);if(ok.length<a.length/2)throw new Error('datos incompletos');const m=ok.reduce((x,y)=>x+y,0)/ok.length;for(let i=0;i<a.length;i++)if(!Number.isFinite(a[i]))a[i]=m}
+  synD={v:1,t:Date.now(),t0:t0.getTime(),n:la.length,P,S,D};ls.set(SYN.K,synD);return synD;
+}
+/* contornos por marching squares; devuelve cadenas de [fila,columna] fraccionarias */
+function synContour(G,nI,nJ,lv){
+  const segs=[],TB={1:['L','B'],2:['B','R'],3:['L','R'],4:['T','R'],6:['T','B'],7:['T','L'],8:['T','L'],9:['T','B'],11:['T','R'],12:['L','R'],13:['B','R'],14:['L','B']};
+  for(let i=0;i<nI-1;i++)for(let j=0;j<nJ-1;j++){
+    const a=G[i*nJ+j],b=G[i*nJ+j+1],c=G[(i+1)*nJ+j+1],d=G[(i+1)*nJ+j];
+    const ix=(a>=lv?8:0)|(b>=lv?4:0)|(c>=lv?2:0)|(d>=lv?1:0);if(ix===0||ix===15)continue;
+    const E={T:()=>['h'+i+','+j,[i,j+(lv-a)/(b-a)]],R:()=>['v'+i+','+(j+1),[i+(lv-b)/(c-b),j+1]],B:()=>['h'+(i+1)+','+j,[i+1,j+(lv-d)/(c-d)]],L:()=>['v'+i+','+j,[i+(lv-a)/(d-a),j]]};
+    let pr;
+    if(ix===5)pr=(a+b+c+d)/4>=lv?[['T','L'],['B','R']]:[['T','R'],['L','B']];
+    else if(ix===10)pr=(a+b+c+d)/4>=lv?[['T','R'],['L','B']]:[['T','L'],['B','R']];
+    else pr=[TB[ix]];
+    for(const [e1,e2] of pr){const p=E[e1](),q=E[e2]();segs.push([p[0],p[1],q[0],q[1]])}
+  }
+  const adj=new Map();segs.forEach((s,n)=>{for(const k of [s[0],s[2]]){let l=adj.get(k);if(!l){l=[];adj.set(k,l)}l.push(n)}});
+  const used=new Uint8Array(segs.length),out=[];
+  for(let n=0;n<segs.length;n++){
+    if(used[n])continue;used[n]=1;const s=segs[n],ch=[s[1],s[3]];let kf=s[2],kb=s[0];
+    for(;;){const m=(adj.get(kf)||[]).find(x=>!used[x]);if(m===undefined)break;used[m]=1;const t=segs[m];if(t[0]===kf){ch.push(t[3]);kf=t[2]}else{ch.push(t[1]);kf=t[0]}}
+    for(;;){const m=(adj.get(kb)||[]).find(x=>!used[x]);if(m===undefined)break;used[m]=1;const t=segs[m];if(t[0]===kb){ch.unshift(t[3]);kb=t[2]}else{ch.unshift(t[1]);kb=t[0]}}
+    out.push(ch);
+  }
+  return out;
+}
+function synDraw(){
+  synG.clearLayers();if(!syn.on||!synD)return;
+  const k=Math.max(0,SYN.steps.indexOf(+syn.h)),P=synD.P[k],nI=SYN.nI,nJ=SYN.nJ,f=SYN.f,mI=(nI-1)*f+1,mJ=(nJ-1)*f+1,dd=SYN.d/f,G=new Float32Array(mI*mJ);
+  const cr=(p0,p1,p2,p3,t)=>p1+.5*t*(p2-p0+t*(2*p0-5*p1+4*p2-p3+t*(3*(p1-p2)+p3-p0)));
+  const at=(i,j)=>P[Math.max(0,Math.min(nI-1,i))*nJ+Math.max(0,Math.min(nJ-1,j))];
+  for(let I=0;I<mI;I++){const i=Math.floor(I/f),ty=(I%f)/f;
+    for(let J=0;J<mJ;J++){const j=Math.floor(J/f),tx=(J%f)/f;
+      const rw=[-1,0,1,2].map(di=>cr(at(i+di,j-1),at(i+di,j),at(i+di,j+1),at(i+di,j+2),tx));
+      G[I*mJ+J]=cr(rw[0],rw[1],rw[2],rw[3],ty)}}
+  let mn=1e9,mx=-1e9;for(const v of G){if(v<mn)mn=v;if(v>mx)mx=v}
+  const ll=([y,x])=>[SYN.lat0+y*dd,SYN.lon0+x*dd];
+  for(let lv=Math.ceil(mn/4)*4;lv<=mx;lv+=4){
+    for(const ch of synContour(G,mI,mJ,lv)){
+      const pts=ch.map(ll);
+      L.polyline(pts,{pane:'syn',className:'iso'+(lv%20===0?' maj':''),interactive:false,smoothFactor:1}).addTo(synG);
+      if(ch.length>=16)L.marker(pts[Math.floor(pts.length/2)],{icon:L.divIcon({className:'isol',html:'<span>'+lv+'</span>',iconSize:[34,14],iconAnchor:[17,7]}),interactive:false,keyboard:false,zIndexOffset:-1000}).addTo(synG);
+    }
+  }
+  /* centros de alta (A) y baja (B): extremos locales en ±8° */
+  const R=8;
+  for(let I=R/2;I<mI-R/2;I++)for(let J=R/2;J<mJ-R/2;J++){
+    const v=G[I*mJ+J];let hi=true,lo=true;
+    for(let a=Math.max(0,I-R);a<=Math.min(mI-1,I+R)&&(hi||lo);a++)for(let b=Math.max(0,J-R);b<=Math.min(mJ-1,J+R);b++){if(a===I&&b===J)continue;const w=G[a*mJ+b];if(w>=v)hi=false;if(w<=v)lo=false;if(!hi&&!lo)break}
+    if(hi||lo)L.marker(ll([I,J]),{icon:L.divIcon({className:'',html:'<div class="hl '+(hi?'A':'B')+'">'+(hi?'A':'B')+'<small>'+Math.round(v)+'</small></div>',iconSize:[44,34],iconAnchor:[22,17]}),interactive:false,keyboard:false,zIndexOffset:-900}).addTo(synG);
+  }
+}
+/* barbas de viento (ángulo = de dónde sopla), dibujadas en píxeles */
+function synBarbs(){
+  synW.clearLayers();if(!syn.on||!synD)return;const z=map.getZoom();if(z>=9)return;
+  const k=Math.max(0,SYN.steps.indexOf(+syn.h)),S=synD.S[k],D=synD.D[k],sk=z<4?2:1,b=map.getBounds().pad(.1),lines=[];
+  const L0=24,toLL=p=>map.layerPointToLatLng(p);
+  for(let i=0;i<SYN.nI;i+=sk)for(let j=0;j<SYN.nJ;j+=sk){
+    const la=SYN.lat0+i*SYN.d,lo=SYN.lon0+j*SYN.d;if(!b.contains([la,lo]))continue;
+    const sp=S[i*SYN.nJ+j],th=D[i*SYN.nJ+j]*Math.PI/180;if(!Number.isFinite(sp)||!Number.isFinite(th))continue;
+    const c=map.latLngToLayerPoint([la,lo]),u=L.point(Math.sin(th),-Math.cos(th)),n=L.point(Math.cos(th),Math.sin(th)),P=(a,bb)=>L.point(c.x+u.x*a+n.x*bb,c.y+u.y*a+n.y*bb);
+    if(sp<2.5){const r=3,ring=[];for(let q=0;q<=12;q++){const an=q/12*2*Math.PI;ring.push(toLL(L.point(c.x+Math.cos(an)*r,c.y+Math.sin(an)*r)))}lines.push(ring);continue}
+    lines.push([toLL(c),toLL(P(L0,0))]);
+    let rest=Math.round(sp/5)*5,pos=L0;
+    while(rest>=50){lines.push([toLL(P(pos,0)),toLL(P(pos-3,9)),toLL(P(pos-6,0))]);rest-=50;pos-=7}
+    while(rest>=10){lines.push([toLL(P(pos,0)),toLL(P(pos+3,10))]);rest-=10;pos-=4}
+    if(rest>=5){if(pos===L0)pos-=4;lines.push([toLL(P(pos,0)),toLL(P(pos+1.5,5))])}
+  }
+  if(lines.length)L.polyline(lines,{pane:'syn',className:'wb',interactive:false,smoothFactor:0}).addTo(synW);
+}
+function synInfo(){
+  const k=Math.max(0,SYN.steps.indexOf(+syn.h));
+  if(!synD){return}
+  const d=new Date(synD.t0+SYN.steps[k]*3600e3);
+  $('synT').textContent='Sinóptica · '+d.toLocaleString('es-AR',{weekday:'short',day:'2-digit',month:'2-digit',hour:'2-digit',minute:'2-digit',timeZone:'UTC'})+' UTC'+(SYN.steps[k]?' (+'+SYN.steps[k]+' h)':'');
+  $('synT').title='Isobaras cada 4 hPa y viento a 10 m (kn). Modelo numérico, no es el análisis oficial.';
+}
+async function synRefresh(force){
+  $('synOn').checked=syn.on;$('synH').value=String(syn.h);$('synbar').hidden=!syn.on;
+  if(!syn.on){map.removeLayer(synG);map.removeLayer(synW);return}
+  synG.addTo(map);synW.addTo(map);
+  if(!synD||force){
+    $('synT').textContent='Cargando carta sinóptica…';$('synT').title='';
+    try{await synLoad(force)}catch(e){$('synT').textContent='Sin datos de Open-Meteo ('+String(e&&e.message||e)+')';return}
+  }
+  if(!syn.on)return;
+  synDraw();synBarbs();synInfo();setAttr({openmeteo:'Meteo: Open-Meteo.com (CC BY 4.0)'});
+}
+function synSave(){ls.set('syn',{on:syn.on,h:syn.h})}
+$('synH').innerHTML=SYN.steps.map(s=>`<option value="${s}">${s?'+'+s+' h':'Ahora'}</option>`).join('');
+$('synOn').addEventListener('change',e=>{syn.on=e.target.checked;synSave();synRefresh()});
+$('synH').addEventListener('change',e=>{syn.h=+e.target.value;synSave();synRefresh()});
+$('synPrev').addEventListener('click',()=>{const i=SYN.steps.indexOf(+syn.h);syn.h=SYN.steps[Math.max(0,i-1)];synSave();synRefresh()});
+$('synNext').addEventListener('click',()=>{const i=SYN.steps.indexOf(+syn.h);syn.h=SYN.steps[Math.min(SYN.steps.length-1,i+1)];synSave();synRefresh()});
+map.on('zoomend moveend',()=>{if(syn.on&&synD)synBarbs()});
+setInterval(()=>{if(syn.on&&!document.hidden&&(!synD||Date.now()-synD.t>=SYN.TTL))synRefresh(true)},600000);
+synRefresh();
 
 /* ---------- buques agregados por MMSI ---------- */
 function renderMine(){$('mine').innerHTML=mine.map(m=>`<li><button type="button" class="btn" data-x="${esc(m)}" aria-label="Quitar ${esc(m)}">${esc(m)} ✕</button></li>`).join('')}
